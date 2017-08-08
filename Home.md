@@ -15,3 +15,5 @@ The key functions include:
 - Visual (manual) unit-cell parameter fitting
 
 - Peak fitting
+
+`Peakpo` is not designed to replace `DIOPTAS`.  It is designed for complementing the functions in `DIOPTAS`.  
