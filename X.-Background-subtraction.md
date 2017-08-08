@@ -1,0 +1,1 @@
+Show the bad case and good case.  Show the background subtracted and unsubtracted versions in images.
