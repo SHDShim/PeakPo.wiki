@@ -1,7 +1,8 @@
-## Run PeakPo
+## Activate PeakPo environment
 
+1. Open `Terminal.app` or `Anaconda Prompt`.
 
-1. Activate the `py36pkpo` environment.
+2. Activate the `py36pkpo` environment.
 
     For Mac and Linux:
 
@@ -9,13 +10,17 @@
     $ source activate py36pkpo
     ```
 
-    For windows:
+    For Windows:
 
     ```
     $ activate py36pkpo
     ```
 
-2. Go into the `PeakPo-v7/peakpo` folder and run:
+## Run PeakPo
+
+1. Change directory to the `PeakPo-V7/peakpo` folder in `Terminal.app` or `Anaconda Prompt`.
+
+2. Run:
 
     ```
     $ python -m peakpo
@@ -26,7 +31,6 @@
     ```
     $ sudo python -m peakpo
     ```
-
 
 ## Run differently (for Mac users)
 
