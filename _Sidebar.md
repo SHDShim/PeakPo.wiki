@@ -9,3 +9,5 @@
 [Overview for PeakPo](https://github.com/SHDShim/peakpo-v7/wiki/Overview-for-PeakPo)
 
 [User interface](https://github.com/SHDShim/peakpo-v7/wiki/User-interface)
+
+[Base pattern](https://github.com/SHDShim/peakpo-v7/wiki/Base-pattern)
