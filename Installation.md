@@ -1,0 +1,81 @@
+`PeakPo` is programmed with Python 3.x. 
+
+We do not provide compiled versions. Instead the best way to run `PeakPo` is to install `Python`. We have tested `PeakPo` in both Windows and Mac OS X and confirmed `PeakPo` works under the OSs. Given similarity between OS X and Linux, it should work fine in Linux, too.
+
+## Install Python
+
+We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Please download Python version 3.x for your OS.  Installation should be straightforward with their graphical installer.
+
+## Download PeakPo from GitHub
+
+1. Download zipped file from the [github](https://github.com/SHDShim/peakpo-v7) site.
+
+2. Make a folder for python stuff under your home folder, such as `~/Python` (Mac and Linux).  For Windows, `C:\Users\[Your_User_Name]\Python`.
+
+3.  Under the `~/Python` folder, unzip the downloaded file.  It will create a folder named `~/Python/PeakPo-V7-Master`.  This name is rather long, so rename it to `~/Python/PeakPo-V7`.  Do not change the directory structure below `~/Python/PeakPo-V7`.  Of course, you may locate `peakpo` somewhere else.  For simplicity, in this instruction we assume that `PeakPo` is installed in `~/Python/PeakPo-v7`.
+
+4. Under the `PeakPo-v7` folder, you should be able to see a few folders and one of them is `PeakPo`.
+
+
+## Create a conda environment for PeakPo
+
+`Conda` in Anaconda distribution provides you with virtual environment.  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6.  But you may do the same for `Python` 3.5.
+
+Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
+
+1. Create a `conda` environment for `PeakPo` named `py36pkpo`:
+
+    ```
+    $ conda create --name py36pkpo python=3.6
+    ```
+
+2. Switch to the environment:
+
+    For Windows:
+
+    ```
+    $ activate py36pkpo
+    ```
+
+    For Linux and Mac:
+
+    ```
+    $ source activate py36pkpo
+    ```
+
+3. Install the `anaconda` meta-package.  
+
+    ```
+    $ conda install anaconda
+    ```
+
+4. Install `pytheos`, `periodictable`, and `qdarkstyle`.  For example:
+
+    ```
+    $ pip install pytheos
+    ```
+
+5. Install `pymatgen`:
+
+    ```
+    $ conda install -c matsci pymatgen
+    ```
+
+6. Install `pyfai`:
+
+    ```
+    $ conda install -c cprescher pyfai
+    ```
+
+7. Install some packages from `conda-forge`, such as `uncertainties` and `lmfit`.  For example:
+
+    ```
+    $ conda install -c conda-forge lmfit
+    ```
+
+8. Also, install `dill` and `pyopencl`:
+
+    ```
+    $ conda install dill
+    ```
+You are ready to run `PeakPo`.
