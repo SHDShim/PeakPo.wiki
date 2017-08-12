@@ -8,13 +8,13 @@ Together with `PeakPo`, I provide a python script to convert CIF files to JCPDS.
 
 CIF files of candidate phases can be downloaded from web database, such as:
 
-[American Mineralogist Crystal Structure Database](http://rruff.geo.arizona.edu/AMS/amcsd.php)
+    [American Mineralogist Crystal Structure Database](http://rruff.geo.arizona.edu/AMS/amcsd.php)
 
-[Inorganic Crystal Structure Database](http://icsd.ill.fr/icsd/index.php)
+    [Inorganic Crystal Structure Database](http://icsd.ill.fr/icsd/index.php)
 
-[Crystallography Open Database](http://www.crystallography.net/cod/index.php)
+    [Crystallography Open Database](http://www.crystallography.net/cod/index.php)
 
-[Crystallographic and Crystallochemical Database for Minerals and their Structural Analogues](http://database.iem.ac.ru/mincryst/index.php)
+    [Crystallographic and Crystallochemical Database for Minerals and their Structural Analogues](http://database.iem.ac.ru/mincryst/index.php)
 
 
 ## cif2jcpds
