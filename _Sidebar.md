@@ -3,3 +3,5 @@
 [Installation](https://github.com/SHDShim/peakpo-v7/wiki/00.-How-to-install)
 
 [Update PeakPo](https://github.com/SHDShim/peakpo-v7/wiki/Update-PeakPo)
+
+[Run PeakPo](https://github.com/SHDShim/peakpo-v7/wiki/Run-PeakPo)
