@@ -16,4 +16,10 @@ The key functions include:
 
 - Peak fitting
 
-`PeakPo` is not designed to replace `DIOPTAS`.  It is designed for complementing the functions in `DIOPTAS`.  
+`PeakPo` is not designed to replace `DIOPTAS`.  It is designed for complementing the functions in `DIOPTAS`.
+
+## About this Wiki
+
+- This wiki is to provide introduction on basic functionality of `PeakPo` together with installation and execution of the software.
+
+- The screen shots in this wiki may not be up-to-date, but should still guide you enough about the user interface.  
