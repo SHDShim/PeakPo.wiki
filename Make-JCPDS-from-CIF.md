@@ -2,9 +2,20 @@ In order to overlay the expected peak positions of candidate phases, you should 
 
 At the moment, the `jcpds` PeakPo use is a simple text with crystallographic parameters and equation of state parameters.  
 
-Together with `PeakPo`, I provide a python script to convert CIF files to JCPDS.  CIF files of candidate phases can be downloaded from web database, such as:
+Together with `PeakPo`, I provide a python script to convert CIF files to JCPDS.  
+
+## Where to get CIF files
+
+CIF files of candidate phases can be downloaded from web database, such as:
 
 [American Mineralogist Crystal Structure Database](http://rruff.geo.arizona.edu/AMS/amcsd.php)
+
+[Inorganic Crystal Structure Database](http://icsd.ill.fr/icsd/index.php)
+
+[Crystallography Open Database](http://www.crystallography.net/cod/index.php)
+
+[Crystallographic and Crystallochemical Database for Minerals and their Structural Analogues](http://database.iem.ac.ru/mincryst/index.php)
+
 
 ## cif2jcpds
 
