@@ -13,3 +13,5 @@
 [Base pattern](https://github.com/SHDShim/peakpo-v7/wiki/Base-pattern)
 
 [Cake image](https://github.com/SHDShim/peakpo-v7/wiki/Cake-image)
+
+[Waterfall patterns](https://github.com/SHDShim/peakpo-v7/wiki/Waterfall-patterns)
