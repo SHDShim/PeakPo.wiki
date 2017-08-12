@@ -17,3 +17,5 @@
 [Waterfall patterns](https://github.com/SHDShim/peakpo-v7/wiki/Waterfall-patterns)
 
 [Peak positions of candidate phases](https://github.com/SHDShim/peakpo-v7/wiki/Jlist)
+
+[Make a jcpds from cif](https://github.com/SHDShim/peakpo-v7/wiki/Make-PeakPo-compatible-JCPDS-from-CIF)
