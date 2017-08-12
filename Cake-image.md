@@ -2,6 +2,8 @@
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake.png]]
 
+Cake image is the unrolled diffraction image.  Therefore it is not truly raw data but contains important information which cannot be obtained just by diffraction pattern.  
+
 `PeakPo` plots a cake image of your base pattern directly above the base pattern, assisting accurate peak identification.  In order to process a `tif` image file to a `cake` image, `PeakPo` needs to know the calibration parameters.  Therefore, a `poni` file should be provided first.
 
 You may input a `poni` file by pressing the `Get PONI` push button in the `Cake` tab.
