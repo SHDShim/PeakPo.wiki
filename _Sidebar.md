@@ -11,3 +11,5 @@
 [User interface](https://github.com/SHDShim/peakpo-v7/wiki/User-interface)
 
 [Base pattern](https://github.com/SHDShim/peakpo-v7/wiki/Base-pattern)
+
+[Cake image](https://github.com/SHDShim/peakpo-v7/wiki/Cake-image)
