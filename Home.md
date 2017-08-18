@@ -1,4 +1,4 @@
-`PeakPo` provides some key functions to conduct rapid analysis of X-ray diffraction data.  Its main emphasis is synchrotron diffraction data measured in the diamond-anvil cell.
+`PeakPo` provides useful functions to conduct rapid analysis of X-ray diffraction data.  Its main emphasis is synchrotron diffraction data measured in the diamond-anvil cell.
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Main.png]]
 
@@ -15,8 +15,6 @@ The key functions include:
 - Visual (manual) unit-cell parameter fitting
 
 - Peak fitting
-
-`PeakPo` is not designed to replace `DIOPTAS`.  It is designed for complementing the functions in `DIOPTAS`.
 
 ## About this Wiki
 
