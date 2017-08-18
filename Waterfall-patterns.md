@@ -6,9 +6,13 @@ Often you need to compare your base pattern with other diffraction patterns.  Fo
 
 `Peakpo` can plot your base patterns together with other diffraction patterns.  The functions are available in the `Waterfall` tab.  To add patterns for waterfall plot, press the `Add wf` push button in the `Selected` box of the `Waterfall` tab.  The pop-up window will allow you to choose `chi` files for waterfall.  __I strongly recommend you to place chi files to waterfall in the same directory as the base pattern, if possible.__  This is particularly important if you want to share the `dpp` and `ppss` files with others.  
 
+## Edit your waterfall list
+
 Other buttons in the `Selected` box allow you to make changes in the list shown in the excel style box in the `Waterfall` tab.  You can remove, move up, and move down using the `Remove wf`, `Up wf`, and `Down wf` push buttons, respectively.  To make these actions, you first have to highlight the row you want to make change.
 
 The excel style list allow you to change the colors of individual waterfall patterns and their X-ray energies.  The checkboxes in the list allow you to show/unshow individual diffraction patterns in the list.
+
+The `Check` and `Uncheck` in the `All items` box allow you to select and deselect all the waterfall files in the excel style list in once, respectively.
 
 ## Clean up your list
 
@@ -16,7 +20,11 @@ By pressing the `Clean up` push button, you may erase the current waterfall list
 
 ## Control the gap between the patterns
 
-The spin box in the `List` box of the `Waterfall` tab increases or decreases the gap between the patters in the waterfall plot.
+The horizontal slider in the `List` box of the `Waterfall` tab increases or decreases the gap between the patters in the waterfall plot.
+
+## Set as a base ptn
+
+Sometime it is useful to swap one of your patterns in waterfall with base pattern.  This is particularly useful if you want to quickly check the `cake` image of a waterfall pattern.  You should first highlight the waterfall pattern to make base pattern and press the `Set as a base ptn` push button.  This will swap the highlighted waterfall and your base pattern.
 
 ## Other controls
 
