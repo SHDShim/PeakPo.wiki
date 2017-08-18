@@ -2,9 +2,9 @@
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake.png]]
 
-Cake image is the unrolled diffraction image.  Therefore it is not truly raw data but contains important information which cannot be obtained just by diffraction pattern.  
+Cake image is the unrolled diffraction image.  Therefore it is not truly raw data but contains important information which cannot be obtained just from a diffraction pattern.  
 
-`PeakPo` plots a cake image of your base pattern directly above the base pattern, assisting accurate peak identification.  In order to process a `tif` image file to a `cake` image, `PeakPo` needs to know the calibration parameters.  Therefore, a `poni` file should be provided first.
+`PeakPo` plots a `cake` image of your base pattern directly above the base pattern, assisting accurate peak identification.  In order to process a `tif` image file to a `cake` image, `PeakPo` needs to know the calibration parameters.  Therefore, a `poni` file should be provided first.
 
 You may input a `poni` file by pressing the `Get PONI` push button in the `Cake` tab.
 
@@ -14,9 +14,11 @@ You may input a `poni` file by pressing the `Get PONI` push button in the `Cake`
 
 ## Control a cake image
 
-`Peakpo` provides slide bars and a spin box to control the contrast of the `cake` image.  In the `View` box of the `Cake` tab, you can find the slide bars to control the intensities for the white and black colors in the `cake` image.  You cannot invert the gray scale, meaning that you cannot assign the white color to the high intensity.  Black is always for the high intensity.  
+`Peakpo` provides sliders to control the contrast of the `cake` image.  In the `View` box of the `Cake` tab, you can find the sliders to control the intensities for the white and black colors in the `cake` image. 
 
-Sometimes a few intense diffraction spots can dominate the intensity distribution of a `cake` image.  In this case, the gray scale changes a lot with small changes in the horizontal slide bars.  In order to prevent this issue, `PeakPo` provides a spin box where you can set the maximum value of the slide bar for black.  The number in the spin box is in percentage of the maximum intensity in your `cake` image.  
+Sometimes a few intense diffraction spots can dominate the intensity distribution of a `cake` image.  In this case, the gray scale changes a lot with small changes in the horizontal sliders.  In order to prevent this issue, `PeakPo` provides two sliders for the black side of the `cake` image: `coarse` and `fine` controls.  
+
+You cannot invert the gray scale, meaning that you cannot assign the white color to the high intensity.  Black is always for the high intensity.  
 
 In order to apply the changes you made, you need to press the `Apply` push button in the box.
 
