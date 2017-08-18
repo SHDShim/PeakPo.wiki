@@ -4,7 +4,7 @@
 
 `PeakPo` has several tabs for different functions.
 
-- __Main__: This tab has most commonly used functions with some quick plot controls. One of the most useful function is load/save sessions.
+- __Main__: This tab has most commonly used functions with some quick plot controls. 
 
 - __Waterfall__: Users can make a list for waterfall patterns and control the waterfall plot in this tab.
 
@@ -12,7 +12,7 @@
 
 - __JCPDS__: Users can create a `jcpds` list in this tab and control plots of `jcpds`.
 
-- __UnitCellFit__: Users can conduct visual unit-cell parameter fitting.
+- __UCFit__: Users can conduct visual unit-cell parameter fitting.
 
 - __Output__: This tab has an output box for various information available in `PeakPo`.
 
@@ -28,11 +28,11 @@
 
 `PeakPo` makes plot using the `matplotlib` package.  Although slow, `matplotlib` provides high quality publication ready plots.  
 
-`PeakPo` provides basic plot control through some functions provided by `matplotlib`.  Detail information on the functions (or navigator toolbar) supported by these icons can be found in [this website](https://matplotlib.org/users/navigation_toolbar.html?highlight=navigator).
+`PeakPo` provides basic plot control through some functions provided by `matplotlib`.  Detailed information on the navigator toolbar supported by the icons above can be found in [this website](https://matplotlib.org/users/navigation_toolbar.html?highlight=navigator).
 
 `PeakPo` adds one more function in the toolbar, which is the `Zoom out` push button.  By pressing this button, users can view the entire two theta range of the diffraction patterns and images. 
 
-Explain day/night modes ....
+The three numbers shown in the toolbar are the two theta, intensity, and d-spacing at the current cursor location.
 
 ## Plot control box
 
@@ -40,11 +40,15 @@ Explain day/night modes ....
 
 In the `Main` tab, `PeakPo` provides the `Plot control` box with several checkboxes.  These checkboxes provide shortcuts to control the plot.  
 
-If the `Cake` and `Waterfall` checkboxes are checked, `PeakPo` will plot those components if the setup for a `cake` image and `waterfall` patterns has been already made in the `Cake` and `Waterfall` tabs.
+If the `Cake` and `Waterfall` checkboxes are checked, `PeakPo` will plot those components if the setup for a `cake` image and `waterfall` patterns already exist in the `Cake` and `Waterfall` tabs.
+
+`Vert. cursor` changes the shape of cursor to red-dashed vertical line.  This line goes from the bottom of the base pattern plot to the top of the cake image plot, facilitating the comparison between cake image and 1D diffraction patterns.  The cursor move may be slow if you are using a slow computer.
 
 If the `jcpds in ptn` and `jcpds in cake` checkboxes are checked, the colored vertical bars for `jcpds` will be plotted in the base pattern and cake views, respectively.  Of course, setup for `jcpds` should exist in the `jcpds` tab, in order for `PeakPo` to show these.
 
-If `Auto Y` is checked, when you trigger the change in the plot, y-axis of diffraction pattern plot will be automatically adjusted to the maximum intensity.  
+If the `jcpds by int.` checkbox is checked, the intensity information from `jcpds` files will be plotted.  If not, vertical bars will be plotted at diffraction peak positions.
+
+If `Auto Y scale` is checked, when you trigger the change in the plot, y-axis of diffraction pattern plot will be automatically adjusted to the maximum intensity.  
 
 If `Bg sub` is checked, background subtracted diffraction patterns will be shown in the plot.  If not checked, `PeakPo` will show raw diffraction pattern with calculated background.
 
