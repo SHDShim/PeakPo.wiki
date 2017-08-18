@@ -10,7 +10,7 @@ The minimum requirement for `PeakPo` is 1D diffraction patterns in the `chi` for
 
 ## Where to save data files
 
-The best practice for `PeakPo` is to copy the `chi`, `tif`, and `poni` files of your dataset all in the same data folder.  This data folder can be located anywhere in your hard drive.  You do not have locate the data folder under the `PeakPo-V7` folder.  In fact, I strongly recommend not to locate the data files there because you do not want to mix the `PeakPo` files with your data files.  Note that you will overwrite files in the `PeakPo-V7` folder when you update `PeakPo`.
+The best practice for `PeakPo` is to copy the `chi`, `tif`, and `poni` files of your dataset all in the same data folder.  This data folder can be located anywhere in your hard drive.  You do not have to have the data folder under the `PeakPo-V7` folder.  In fact, I strongly recommend not to save any data files there because you do not want to mix the `PeakPo` files with your data files.  Note that you will overwrite files in the `PeakPo-V7` folder when you update `PeakPo`.
 
 ## What does it plot
 
