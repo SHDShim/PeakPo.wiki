@@ -8,7 +8,7 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 ## Download PeakPo from GitHub
 
-1. Download zipped file from the [github](https://github.com/SHDShim/peakpo-v7) site.
+1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo-v7/releases).  Choose the latest stable version from the website.
 
 2. Make a folder for python stuff under your home folder, such as `~/Python` (Mac and Linux).  For Windows, `C:\Users\[Your_User_Name]\Python`.
 
