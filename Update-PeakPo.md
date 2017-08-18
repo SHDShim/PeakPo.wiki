@@ -3,3 +3,5 @@ We update `PeakPo` occasionally (or quite frequently particularly during Shim gr
 1. Download the zip file from the [GitHub repo](https://github.com/SHDShim/peakpo-v7) by clicking `Clone or download` (the green push button). 
 
 2. Unzip the file and then and overwrite the existing `PeakPo-v7` folder.
+
+* If you want to keep multiples of different versions of `PeakPo` in your hard drive (which is in fact recommended), you may use different folder name, such as `PeakPo-v7.6.2`.  
