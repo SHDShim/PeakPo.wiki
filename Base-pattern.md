@@ -6,13 +6,13 @@ A __base pattern__ is an 1D diffraction pattern in the `chi` format.  A base pat
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Main.png]]
 
-You may set a base pattern by opening a `chi` file using the `...` push button near the base pattern name box in the `base pattern` box of the `Main` tab.  As discussed earlier, it is the best if you can locate the `chi`, `tif`, and `poni` files all in one folder.
+You may set a base pattern by opening a `chi` file using the `Open` push button near the base pattern name box in the `base pattern` box of the `Main` tab.  As discussed earlier, it is the best if you have the `chi`, `tif`, and `poni` files all in one folder.
 
 When you open a base pattern in this way, `PeakPo` sets the folder of the base pattern file as the working folder. 
 
 ## Navigate a large dataset
 
-Once you load a base pattern, you can navigate a large dataset by using the buttons in the `File Navigation` box of the `Main` tab.  The spin box in the middle of the `File Navigation` box provides the step size for the forward and backward buttons (`<` and `>`).  `PeakPo` also provides push button to go to the first and last files of the dataset (`|<` and `>|`).  By using the radio buttons in the `Sort` box below the `File Navigation` box, you may control the behavior during the file navigation.  
+Once you load a base pattern, you can navigate a large dataset by using the buttons in the `File Navigation` box of the `Main` tab.  The spin box in the middle of the `File Navigation` box provides the step size for the forward and backward buttons (`<` and `>`).  `PeakPo` also provides push buttons to go to the first and last files of the dataset (`|<` and `>|`).  By using the radio buttons in the `Sort` box below the `File Navigation` box, you may control the behavior during the file navigation.  
 
 ## Other ways to change base pattern
 
