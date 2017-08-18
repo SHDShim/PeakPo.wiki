@@ -4,9 +4,7 @@
 
 `PeakPo` has several tabs for different functions.
 
-- __Main__: This tab has most commonly used functions with some quick plot controls.
-
-- __Session__: You can save data analysis results in `PeakPo` as session files. This tab provides functions to load/save the session files (`dpp` or `ppss` files).  `PeakPo` is not a commercial software and has some bugs.  Sometimes it crashes.  To prevent you from loosing the work by the crash, I strongly recommend you to save session files frequently.
+- __Main__: This tab has most commonly used functions with some quick plot controls. One of the most useful function is load/save sessions.
 
 - __Waterfall__: Users can make a list for waterfall patterns and control the waterfall plot in this tab.
 
