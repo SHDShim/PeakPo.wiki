@@ -21,3 +21,7 @@ The key functions include:
 - This wiki is to provide introduction on basic functionality of `PeakPo` together with installation and execution of the software.
 
 - The screen shots in this wiki may not be up-to-date, but should still guide you enough about the user interface.  
+
+## Comments, recommendations, and bug report
+
+- Please feel free to [email me](<mailto:shdshim@gmail.com>) comments, recommendations, and bug report.
