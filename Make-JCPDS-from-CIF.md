@@ -28,7 +28,7 @@ CIF files of candidate phases can be downloaded from web database, such as:
 3. Run:
 
    ```
-   $ cif2jcpds -i file_name.cif -o file_name.jcpds
+   $ python cif2jcpds.py -i file_name.cif -o file_name.jcpds
    ```
 
 4. Open the newly created `jcpds` file with a text editor and change lines for the equation of state parameters.  A new jcpds file has: k0=200, k0p=4, and alpha=1e-5.
