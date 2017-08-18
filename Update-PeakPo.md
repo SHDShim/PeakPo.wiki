@@ -4,4 +4,4 @@ We update `PeakPo` occasionally (or quite frequently particularly during Shim gr
 
 2. Unzip the file and then and overwrite the existing `PeakPo-v7` folder.
 
-* If you want to keep multiples of different versions of `PeakPo` in your hard drive (which is in fact recommended), you may use different folder name, such as `PeakPo-v7.6.2`.  
+If you want to keep multiples of different versions of `PeakPo` in your hard drive (which is in fact recommended), you may use different folder name, such as `PeakPo-v7.6.2`.  
