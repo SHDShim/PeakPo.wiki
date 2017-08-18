@@ -22,4 +22,6 @@
 
 [Background subtraction](https://github.com/SHDShim/peakpo-v7/wiki/Background-subtraction)
 
+[Visual unit-cell fitting](https://github.com/SHDShim/peakpo-v7/wiki/Visual-unit-cell-fitting)
+
 Peak fitting
