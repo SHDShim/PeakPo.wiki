@@ -24,4 +24,4 @@
 
 [Visual unit-cell fitting](https://github.com/SHDShim/peakpo-v7/wiki/Visual-unit-cell-fitting)
 
-Peak fitting
+[Peak fitting](https://github.com/SHDShim/peakpo-v7/wiki/Peak-fitting)
