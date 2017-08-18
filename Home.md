@@ -27,3 +27,5 @@ The key functions include:
 - Please feel free to [email me](<mailto:shdshim@gmail.com>) comments, recommendations, and bug report.
 
 - `PeakPo` sometimes issues error message.  You may copy the error message text and email to me, I am happy to try to fix them.  Note that `PeakPo` is not perfect.
+
+- Also feel free to email me, if you want to see wiki on particular subjects on `PeakPo`.
