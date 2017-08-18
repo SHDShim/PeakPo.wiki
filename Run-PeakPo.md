@@ -48,4 +48,4 @@
 
 Now try step 3 again.  It should work.
 
-The `peakpo.command` file assumes that you have `PeakPo` in `~/Python/PeakPo-v7/peakpo`.  If not, you should either locate `PeakPo` in the same path or you should modify the second line of the script.
+The `peakpo.command` file assumes that you have `PeakPo` in `~/Python/PeakPo-v7/peakpo`.  If not, you should either move `PeakPo` in the same path or you should modify the second line of the `peakpo.command` script.
