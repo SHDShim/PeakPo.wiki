@@ -2,7 +2,7 @@ In order to overlay the expected peak positions of candidate phases, you should 
 
 At the moment, the `jcpds` PeakPo use is a simple text with crystallographic parameters and equation of state parameters.  
 
-Together with `PeakPo`, I provide a python script to convert CIF files to JCPDS.  
+Together with `PeakPo`, I provide a python script to convert `cif` files to `jcpds`.  
 
 ## Where to get CIF files
 
