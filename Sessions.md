@@ -1,1 +1,0 @@
- You can save data analysis results in `PeakPo` as session files. This tab provides functions to load/save the session files (`dpp` or `ppss` files).  `PeakPo` is not a commercial software and has some bugs.  Sometimes it crashes.  To prevent you from loosing the work by the crash, I strongly recommend you to save session files frequently.
