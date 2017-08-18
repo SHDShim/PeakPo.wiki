@@ -16,13 +16,11 @@ The `ucfit` push button in the `Selected` box of the `JCPDS` tab moves the highl
 
 ## Change properties for all
 
-The `All items` box of the `JCPDS` tab contains functions to control all the `JCPDS` files together. 
-
-The `Intensity` check box switches between `JCPDS` intensity vs position mode.  In the `JCPDS` position plot (when the check box is unchecked), the vertical bars will be plotted from the minimum to the maximum values of the base pattern plot.  Instead, in the `intensity` mode, the `jcpds` bars have lengths proportional to the diffraction intensity.
+The `List` box of the `JCPDS` tab contains functions to control all the `JCPDS` files together. 
 
 The `Min. int. for display` spin box receives input for the minimum intensity peak positions to plot in the base pattern and cake image views.
 
-The `Scale` spin box receives fraction of the max intensity of `jcpds`'s with respect to the y-scale of the base pattern plot.
+The `Bar vertical scale` slider let you change the height of the `jcpds` bars in the base pattern plot. 
 
 ## Load/Save jlist
 
