@@ -4,8 +4,6 @@
 
 ## Control ucfit
 
-spin box
-
 ## Remove ucfit
 
 ## Save to XLS
