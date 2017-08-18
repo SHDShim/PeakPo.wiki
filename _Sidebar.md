@@ -20,6 +20,6 @@
 
 [Make a jcpds from cif](https://github.com/SHDShim/peakpo-v7/wiki/Make-JCPDS-from-CIF)
 
-Background subtraction
+[Background subtraction](https://github.com/SHDShim/peakpo-v7/wiki/Background-subtraction)
 
 Peak fitting
