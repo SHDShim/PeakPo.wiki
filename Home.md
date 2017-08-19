@@ -1,4 +1,4 @@
-`PeakPo` provides useful functions to conduct rapid analysis of X-ray diffraction data.  Its main emphasis is synchrotron diffraction data measured in the diamond-anvil cell.
+`PeakPo` provides useful functions to conduct rapid analysis of powder X-ray diffraction data.  It is designed particularly for synchrotron diffraction data measured in the diamond-anvil cell.
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Main.png]]
 
