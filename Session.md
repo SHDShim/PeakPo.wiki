@@ -10,8 +10,8 @@ The `ppss` files have been session format for the previous versions of `PeakPo`.
 
 __(Recommendation)__ I suggest to save your sessions in both `dpp` and `ppss` files.  I provide a push button which enables you to save both formats at the same time.  It is available in the `Main` tab.
 
-## Other ways to change base pattern
+## Where are the buttons
 
-You can save data analysis results in `PeakPo` as session files. This tab provides functions to load/save the session files (`dpp` or `ppss` files).  `PeakPo` is not a commercial software and has some bugs.  Sometimes it crashes.  To prevent you from loosing your work by the crash, I strongly recommend you to save session files frequently.  `ppss` is stable and tested extensively.  However, it does not save information on `cake` and peak fitting.  
+You may find push buttons for loading/saving sessions in the `Main` tab.  
 
-The `dpp` format is newly introduced to save peak fitting results and `cake` information.  However, it is currently bit unstable.  I recommend to save your sessions in both `ppss` and `dpp`.  In fact, I provide `Save dpp,ppss` push button to save them simultaneously.
+__(Recommendation)__ `PeakPo` is not a commercial software and has some bugs.  Sometimes it crashes.  To prevent you from loosing your work by the crash, I strongly recommend you to save session files frequently.  
