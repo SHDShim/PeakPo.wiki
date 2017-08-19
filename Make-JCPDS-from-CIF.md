@@ -1,12 +1,12 @@
-In order to overlay the expected peak positions of candidate phases, you should provide data in a `jcpds` file format.  
+In order to overlay the expected peak positions of candidate phases, you should `jcpds` files.  
 
-At the moment, the `jcpds` PeakPo use is a simple text with crystallographic parameters and equation of state parameters.  
+At the moment, the `jcpds` format which `PeakPo` uses is a simple text with crystallographic parameters and equation of state parameters.  
 
-Together with `PeakPo`, I provide a python script to convert `cif` files to `jcpds`.  
+Together with `PeakPo`, I provide a python script to convert `cif` files to `jcpds` files.  
 
 ## Where to get CIF files
 
-CIF files of candidate phases can be downloaded from web database, such as:
+CIF files for a wide range of materials can be downloaded from web databases, such as:
 
 - [American Mineralogist Crystal Structure Database](http://rruff.geo.arizona.edu/AMS/amcsd.php)
 
@@ -19,7 +19,7 @@ CIF files of candidate phases can be downloaded from web database, such as:
 
 ## cif2jcpds
 
-`cif2jcpds` script converts `cif` files to `jcpds` files.  It exists under `PeakPo-V7/jcpds_from_cif`.  
+`cif2jcpds` script converts `cif` files to `jcpds` files.  It exists under the `PeakPo-V7/jcpds_from_cif` directory.  
 
 1. Download `cif` files from the databases above.
 
@@ -33,8 +33,8 @@ CIF files of candidate phases can be downloaded from web database, such as:
    $ python cif2jcpds.py -i file_name.cif -o file_name.jcpds
    ```
 
-5. Open the newly created `jcpds` file with a text editor and change lines for the equation of state parameters.  A new jcpds file has: k0=200, k0p=4, and alpha=1e-5.
+5. Open the newly created `jcpds` file with a text editor and change lines for the equation of state parameters.  A new `jcpds` file has: k0=200, k0p=4, and alpha=1e-5 as default values.
 
-Do not move this script out of this folder. If you do so, you need to modify the script.  
+__(Warning)__ Do not move this script out of this folder. If you do so, you need to modify the script.  
 
-You should feel free to move `jcpds` and `cif` files from the `PeakPo-V7/jcpds_from_cif` folder.  In fact, I strongly recommend you to move them out once you convert them, because when you update PeakPo, these files can be overwritten.  
+__(Recommendation)__ I strongly recommend to move `jcpds` and `cif` files from the `PeakPo-V7/jcpds_from_cif` folder to elsewhere.  Note that when you update `PeakPo`, these files could be deleted if they remain inside the `PeakPo-V7` directory.  
