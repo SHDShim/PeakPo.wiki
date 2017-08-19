@@ -12,3 +12,5 @@ When the `Bg sub` checkbox is not checked, you will find a raw base pattern plot
 
 __(Recommendation)__ When you begin a new dataset, play with the background parameters in the `Process` tab.  The most important parameters to optimize for your diffraction pattern are `ROI Min` and `ROI max`.  Once you find satisfactory results you can perhaps use the same background fitting parameters for the rest of your dataset as long as the background and the two theta range remain similar.
 
+__(Tip)__ For better result, it is a good idea to set ROI min and max values at an area without peaks.  This way you can avoid strange structures near the edge of the ROI.
+
