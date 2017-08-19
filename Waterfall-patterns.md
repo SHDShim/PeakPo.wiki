@@ -22,12 +22,14 @@ By pressing the `Clean up` push button, you may erase the current waterfall list
 
 The horizontal slider in the `List` box of the `Waterfall` tab increases or decreases the gap between the patters in the waterfall plot.
 
-## Set as a base ptn
+## Make a pattern in the waterfall as base pattern
 
 Sometime it is useful to swap one of your patterns in waterfall with base pattern.  This is particularly useful if you want to quickly check the `cake` image of a waterfall pattern.  You should first highlight the waterfall pattern to make base pattern and press the `Set as a base ptn` push button.  This will swap the highlighted waterfall and your base pattern.
 
-## Other controls
+## Waterfall of diffraction patterns measured with different X-ray energies
 
 When you make waterfall from diffraction patterns measured with different X-ray energies, it is handy if you can convert the two theta of the diffraction patterns to the same energy.  This can be achieved by checking the `Convert to base pattern wavelength` check box in the `View` box.
+
+## Normalize diffraction intensities of waterfall patterns
 
 Some diffraction patterns may have very different intensity scales.  In this case, it is helpful to normalize the intensity, so that the different diffraction patterns in the waterfall can be scaled comparably.  This can be achieved by checking the `Intensity normalization` check box.
