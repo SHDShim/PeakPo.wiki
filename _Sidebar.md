@@ -1,27 +1,27 @@
-[Home](https://github.com/SHDShim/peakpo-v7/wiki)
+[Home](https://github.com/SHDShim/peakpo/wiki)
 
-[Installation](https://github.com/SHDShim/peakpo-v7/wiki/Installation)
+[Installation](https://github.com/SHDShim/peakpo/wiki/Installation)
 
-[Update PeakPo](https://github.com/SHDShim/peakpo-v7/wiki/Update-PeakPo)
+[Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)
 
-[Run PeakPo](https://github.com/SHDShim/peakpo-v7/wiki/Run-PeakPo)
+[Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)
 
-[Overview for PeakPo](https://github.com/SHDShim/peakpo-v7/wiki/Overview-for-PeakPo)
+[Overview for PeakPo](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)
 
-[User interface](https://github.com/SHDShim/peakpo-v7/wiki/User-interface)
+[User interface](https://github.com/SHDShim/peakpo/wiki/User-interface)
 
-[Base pattern](https://github.com/SHDShim/peakpo-v7/wiki/Base-pattern)
+[Base pattern](https://github.com/SHDShim/peakpo/wiki/Base-pattern)
 
-[Cake image](https://github.com/SHDShim/peakpo-v7/wiki/Cake-image)
+[Cake image](https://github.com/SHDShim/peakpo/wiki/Cake-image)
 
-[Waterfall patterns](https://github.com/SHDShim/peakpo-v7/wiki/Waterfall-patterns)
+[Waterfall patterns](https://github.com/SHDShim/peakpo/wiki/Waterfall-patterns)
 
-[Peak positions of candidate phases](https://github.com/SHDShim/peakpo-v7/wiki/Jlist)
+[Peak positions of candidate phases](https://github.com/SHDShim/peakpo/wiki/Jlist)
 
-[Make a jcpds from cif](https://github.com/SHDShim/peakpo-v7/wiki/Make-JCPDS-from-CIF)
+[Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)
 
-[Background subtraction](https://github.com/SHDShim/peakpo-v7/wiki/Background-subtraction)
+[Background subtraction](https://github.com/SHDShim/peakpo/wiki/Background-subtraction)
 
-[Visual unit-cell fitting](https://github.com/SHDShim/peakpo-v7/wiki/Visual-unit-cell-fitting)
+[Visual unit-cell fitting](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)
 
-[Peak fitting](https://github.com/SHDShim/peakpo-v7/wiki/Peak-fitting)
+[Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)
