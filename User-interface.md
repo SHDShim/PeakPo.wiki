@@ -34,6 +34,10 @@
 
 The three numbers shown in the toolbar are the two theta, intensity, and d-spacing at the current cursor location.
 
+The `Pan` and `Zoom` icons let you change the behavior of mouse.  If any of these are selected (in blue), you cannot read the position.  If you want to escape from these modes, you need to click the icon in blue once more.  
+
+If you hold `y` key while you draw `zoom` box in the `Zoom` mode, you will fix the x range the same while you only change the y axis.
+
 ## Plot control box
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PlotControl.png]]
