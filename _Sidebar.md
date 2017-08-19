@@ -16,7 +16,7 @@
 
 [Waterfall patterns](https://github.com/SHDShim/peakpo/wiki/Waterfall-patterns)
 
-[JCPDSs](https://github.com/SHDShim/peakpo/wiki/Jlist)
+[JCPDSs](https://github.com/SHDShim/PeakPo/wiki/JCPDSs)
 
 [Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)
 
