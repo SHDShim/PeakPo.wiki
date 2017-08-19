@@ -14,14 +14,6 @@ When you open a base pattern in this way, `PeakPo` sets the folder of the base p
 
 Once you load a base pattern, you can navigate a large dataset by using the buttons in the `File Navigation` box of the `Main` tab.  The spin box in the middle of the `File Navigation` box provides the step size for the forward and backward buttons (`<` and `>`).  `PeakPo` also provides push buttons to go to the first and last files of the dataset (`|<` and `>|`).  By using the radio buttons in the `Sort` box below the `File Navigation` box, you may control the behavior during the file navigation.  
 
-## Other ways to change base pattern
-
-When you open a new session file in either `dpp` or `ppss` format, `PeaPo` will update the base pattern to the one in the session files.  Therefore, it is important to save your data analysis to a session file (`dpp` or `ppss`) before you load a new base pattern file or session file.
-
-You can save data analysis results in `PeakPo` as session files. This tab provides functions to load/save the session files (`dpp` or `ppss` files).  `PeakPo` is not a commercial software and has some bugs.  Sometimes it crashes.  To prevent you from loosing your work by the crash, I strongly recommend you to save session files frequently.  `ppss` is stable and tested extensively.  However, it does not save information on `cake` and peak fitting.  
-
-The `dpp` format is newly introduced to save peak fitting results and `cake` information.  However, it is currently bit unstable.  I recommend to save your sessions in both `ppss` and `dpp`.  In fact, I provide `Save dpp,ppss` push button to save them simultaneously.
-
 ## Make PeakPo faster
 
 `PeakPo` can be quite slow because of the several factors.  `Matplotlib` is not the fastest plotting package and it is quite the opposite.  Background subtraction takes some time.  Making cake image is slow.  In order for fast navigation through a large dataset using `PeakPo`, it saves background and background subtracted 1D patterns and cake images in the `temporary-pkpo` folder.  The folder is a subfolder of the folder where you have `chi` and `tif` files.  
