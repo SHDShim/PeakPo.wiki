@@ -6,7 +6,7 @@
 
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)
 
-[Overview for PeakPo](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)
+[Overview](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)
 
 [User interface](https://github.com/SHDShim/peakpo/wiki/User-interface)
 
