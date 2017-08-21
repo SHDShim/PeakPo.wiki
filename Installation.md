@@ -8,13 +8,13 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 ## Download PeakPo from GitHub
 
-1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo-v7/releases).  Choose the latest stable version from the website.
+1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.
 
 2. Make a folder for python stuff under your home folder, such as `~/Python` (Mac and Linux).  For Windows, `C:\Users\[Your_User_Name]\Python`.
 
-3.  Under the `~/Python` folder, unzip the downloaded file.  It will create a folder named `~/Python/PeakPo-V7-Master`.  This name is rather long, so rename it to `~/Python/PeakPo-V7`.  Do not change the directory structure below `~/Python/PeakPo-V7`.  Of course, you may copy the `PeakPo` folder to somewhere else.  For this instruction I assume that `PeakPo` is installed in `~/Python/PeakPo-v7`.
+3.  Under the `~/Python` folder, unzip the downloaded file.  It will create a folder named `~/Python/PeakPo-Master`.  This name is rather long, so rename it to `~/Python/PeakPo`.  Do not change the directory structure below `~/Python/PeakPo`.  Of course, you may copy the `PeakPo` folder to somewhere else.  For this instruction I assume that `PeakPo` is installed in `~/Python/PeakPo`.
 
-4. Under the `PeakPo-v7` folder, you should be able to see a few folders and one of them is `PeakPo`.
+4. Under the `PeakPo` folder, you should be able to see a few folders and one of them is `PeakPo`.
 
 ## Create a conda environment for PeakPo
 
