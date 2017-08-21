@@ -8,13 +8,13 @@ In `PeakPo`:
 
 1. Open `cake` image.
 
-2. Conduct azimuthal integration and generate `chi` files using the `Write ` push button.  You repeat this for different azimuthal ranges where peak of interest is clearly observed.
+2. Conduct azimuthal integration and generate `chi` files using the `Write CHI from current azimuthal range` push button.  You repeat this for different azimuthal ranges where peak of interest is clearly observed.
 
 ## Merge chi files
 
 At this moment, you will have a number of `chi` files.  The next step is to add them to a single `chi` file.  This cannot be done in `PeakPo`.  But I provide a script to do this in the `script` folder of the `PeakPo` package.
 
-1. Copy all the `chi` files to add to `/scripts/chi` folder.
+1. Copy all the `chi` file to the `PeakPo/scripts/chi` folder.
 
 2. Run:
 
