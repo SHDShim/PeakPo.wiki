@@ -19,11 +19,11 @@ CIF files for a wide range of materials can be downloaded from web databases, su
 
 ## cif2jcpds
 
-`cif2jcpds` script converts `cif` files to `jcpds` files.  It exists under the `PeakPo-V7/jcpds_from_cif` directory.  
+`cif2jcpds` script converts `cif` files to `jcpds` files.  It exists under the `PeakPo/scripts` directory.  
 
 1. Download `cif` files from the databases above.
 
-2. Copy your `cif` files to the `PeakPo-V7/jcpds_from_cif` folder.
+2. Copy your `cif` files to the `PeakPo/scripts` folder.
 
 3. In `Terminal.app` or `Anaconda Prompt`, navigate to the folder.
 
@@ -37,4 +37,4 @@ CIF files for a wide range of materials can be downloaded from web databases, su
 
 __(Warning)__ Do not move this script out of this folder. If you do so, you need to modify the script.  
 
-__(Recommendation)__ I strongly recommend to move `jcpds` and `cif` files from the `PeakPo-V7/jcpds_from_cif` folder to elsewhere.  Note that when you update `PeakPo`, these files could be deleted if they remain inside the `PeakPo-V7` directory.  
+__(Recommendation)__ I strongly recommend to move `jcpds` and `cif` files from the `PeakPo/scripts` folder to elsewhere.  Note that when you update `PeakPo`, these files could be deleted if they remain inside the `PeakPo` directory.  
