@@ -33,7 +33,7 @@ CIF files for a wide range of materials can be downloaded from web databases, su
    $ python cif2jcpds.py -i file_name.cif -o file_name.jcpds
    ```
 
-5. Open the newly created `jcpds` file with a text editor and change lines for the equation of state parameters.  A new `jcpds` file has: k0=200, k0p=4, and alpha=1e-5 as default values.
+5. Open the newly created `jcpds` file with a text editor and change lines for the equation of state parameters.  A new `jcpds` file has: k0 = 200 GPa, k0p = 4, and alpha = 1e-5 as default values.
 
 __(Warning)__ Do not move this script out of this folder. If you do so, you need to modify the script.  
 
