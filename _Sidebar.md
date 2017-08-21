@@ -14,6 +14,8 @@
 
 [Cake image](https://github.com/SHDShim/peakpo/wiki/Cake-image)
 
+[Some cake tricks](https://github.com/SHDShim/PeakPo/wiki/Merge-chi-files)
+
 [Waterfall patterns](https://github.com/SHDShim/peakpo/wiki/Waterfall-patterns)
 
 [JCPDSs](https://github.com/SHDShim/PeakPo/wiki/JCPDSs)
