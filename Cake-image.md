@@ -28,7 +28,7 @@ Under development.
 
 Sometimes you have a few diffraction spots from a course grained polycrystalline samples.  Although they are intense locally in the `cake` image, if you have only a few of them, the integration for the entire azimuthal angle range is not ideal because those peaks will become very weak in the 1D pattern. In this case, it is desirable to integrate for a narrow azimuthal angle range where the diffraction spots exist.  
 
-`PeakPo` provides a push button, called `Wright CHI from current azimuthal range`, in the `Cake` tab for this.  First, you should zoom in the area in the `cake` image.  Then you can press the button.  In this case, `PeakPo` reads azimuthal angle range from the zoom in image you made, but integrates over the entire two theta range.
+`PeakPo` provides a push button, called `Write CHI from current azimuthal range`, in the `Cake` tab for this.  First, you should zoom in the area in the `cake` image.  Then you can press the button.  In this case, `PeakPo` reads azimuthal angle range from the zoom in image you made, but integrates over the entire two theta range.
 
 ## Change the vertical size of a cake image
 
