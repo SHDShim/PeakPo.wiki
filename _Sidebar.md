@@ -40,6 +40,6 @@
 
 [Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)
 
-### Load/Save analysis results
+### Analysis results
 
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
