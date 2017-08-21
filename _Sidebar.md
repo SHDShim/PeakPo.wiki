@@ -1,31 +1,45 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)
 
-[Installation](https://github.com/SHDShim/peakpo/wiki/Installation)
+Setup
 
-[Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)
+    [Installation](https://github.com/SHDShim/peakpo/wiki/Installation)
 
-[Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)
+    [Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)
 
-[Overview](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)
+    [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)
 
-[User interface](https://github.com/SHDShim/peakpo/wiki/User-interface)
+Introduction
 
-[Base pattern](https://github.com/SHDShim/peakpo/wiki/Base-pattern)
+    [Overview](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)
 
-[Cake image](https://github.com/SHDShim/peakpo/wiki/Cake-image)
+    [User interface](https://github.com/SHDShim/peakpo/wiki/User-interface)
 
-[Some cake tricks](https://github.com/SHDShim/PeakPo/wiki/Merge-chi-files)
+Diffraction patterns
 
-[Waterfall patterns](https://github.com/SHDShim/peakpo/wiki/Waterfall-patterns)
+    [Base pattern](https://github.com/SHDShim/peakpo/wiki/Base-pattern)
 
-[JCPDSs](https://github.com/SHDShim/PeakPo/wiki/JCPDSs)
+    [Waterfall patterns](https://github.com/SHDShim/peakpo/wiki/Waterfall-patterns)
 
-[Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)
+    [Background subtraction](https://github.com/SHDShim/peakpo/wiki/Background-subtraction)
 
-[Background subtraction](https://github.com/SHDShim/peakpo/wiki/Background-subtraction)
+Diffraction images
 
-[Visual unit-cell fitting](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)
+    [Cake image](https://github.com/SHDShim/peakpo/wiki/Cake-image)
 
-[Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)
+    [Some cake tricks](https://github.com/SHDShim/PeakPo/wiki/Merge-chi-files)
 
-[Session](https://github.com/SHDShim/PeakPo/wiki/Session)
+JCPDS
+
+    [JCPDSs](https://github.com/SHDShim/PeakPo/wiki/JCPDSs)
+
+    [Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)
+
+    [Visual unit-cell fitting](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)
+
+Peak fitting
+
+     [Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)
+
+Load/Save analysis results
+
+    [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
