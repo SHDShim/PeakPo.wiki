@@ -43,3 +43,7 @@
 ### Analysis results
 
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
+
+### Others
+
+[FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
