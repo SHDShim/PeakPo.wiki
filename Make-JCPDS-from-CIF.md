@@ -38,3 +38,5 @@ CIF files for a wide range of materials can be downloaded from web databases, su
 __(Warning)__ Do not move this script out of this folder. If you do so, you need to modify the script.  
 
 __(Recommendation)__ I strongly recommend to move `jcpds` and `cif` files from the `PeakPo/scripts` folder to elsewhere.  Note that when you update `PeakPo`, these files could be deleted if they remain inside the `PeakPo` directory.  
+
+The `ds_jcpds` module and the `cif_to_jcpds` script have been used for making more user friendly version of the converter:  https://github.com/willsunustc/pyJCPDS.
