@@ -39,4 +39,4 @@ __(Warning)__ Do not move this script out of this folder. If you do so, you need
 
 __(Recommendation)__ I strongly recommend to move `jcpds` and `cif` files from the `PeakPo/scripts` folder to elsewhere.  Note that when you update `PeakPo`, these files could be deleted if they remain inside the `PeakPo` directory.  
 
-The `ds_jcpds` module and the `cif_to_jcpds` script have been used for making more user friendly version of the converter:  https://github.com/willsunustc/pyJCPDS.
+A user friendly version of the converter can be found [here](https://github.com/willsunustc/pyJCPDS).  The code uses the `ds_jcpds` module and parts in the `cif_to_jcpds` script, so the `jcpds` made from the converter should be compatible with `PeakPo`.
