@@ -1,6 +1,6 @@
-While I strongly recommend to install `PeakPo` with `Python` as discussed in the previous section, I also provide executables.  
+While I strongly recommend to install `PeakPo` with `Python` as discussed in the [previous section](https://github.com/SHDShim/peakpo/wiki/Installation), I also provide executables.  
 
-The executables can be downloaded from [here](https://drive.google.com/open?id=0B0kkQLbYpQDYfnlZZ09wcXltTjhRUDMydkx4R3o4TTUxcXlsTHJHOGlsNXo1ZkJUZ2JlWFk).  
+The executables can be downloaded from [my google drive folder](https://drive.google.com/open?id=0B0kkQLbYpQDYfnlZZ09wcXltTjhRUDMydkx4R3o4TTUxcXlsTHJHOGlsNXo1ZkJUZ2JlWFk).  
 
 ## How to use
 
