@@ -60,10 +60,16 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     $ conda install -c matsci pymatgen
     ```
 
-6. Install `pyfai`:
+6. Install `pyfai` (2017/09/16 I have an error if I do the following):
 
     ```
     $ conda install -c cprescher pyfai
+    ```
+
+   Instead:
+  
+    ```
+    $ pip install pyfai
     ```
 
 7. Install some packages from `conda-forge`, such as `uncertainties` and `lmfit`.  For example:
