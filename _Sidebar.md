@@ -8,7 +8,7 @@
 
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)
 
-[Standalone executables](https://github.com/SHDShim/PeakPo/wiki/Install-executables)
+[Standalone executables](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)
 
 ### Introduction
 
