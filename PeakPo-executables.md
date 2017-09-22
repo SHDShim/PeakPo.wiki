@@ -18,6 +18,6 @@ The executables can be downloaded from [my google drive folder](https://drive.go
 
 - These executables would take some time to start.  So be patient.  Note that I do not see that problem when I run `PeakPo` in `Python`.
 
-- Once it shows the windows, it should not be slow unless your computer is quite up-to-date.
+- Once it shows the windows, it should not be slow.
 
 - Good luck.
