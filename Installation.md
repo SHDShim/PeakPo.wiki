@@ -1,6 +1,6 @@
 `PeakPo` is programmed with Python 3.x. 
 
-Although I provide executables (see Install executables), the best way to run `PeakPo` is to install `Python` and run with it. We have tested `PeakPo` in both Windows and Mac OS X. We did not test for Linux, but it should be fine.
+Although I provide executables (see install without Python), the best way to run `PeakPo` is to install `Python` and run with it. We have tested `PeakPo` in both Windows and Mac OS X. We did not test for Linux, but it should be fine.
 
 ## Install Python
 
