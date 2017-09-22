@@ -6,21 +6,23 @@
 
 - __Main__: This tab has most commonly used functions with some quick plot controls. 
 
-- __Waterfall__: Users can make a list for waterfall patterns and control the waterfall plot in this tab.
+- __Waterfall__: You can make a list for waterfall patterns and control the waterfall plot in this tab.
 
-- __cake__: Users can control cake image view in this tab.
+- __Cake__: You can control cake image view in this tab.
 
-- __JCPDS__: Users can create a `jcpds` list in this tab and control plots of `jcpds`.
+- __JCPDS__: You can create a `jcpds` list in this tab and control plots of `jcpds`.
 
-- __UCFit__: Users can conduct visual unit-cell parameter fitting.
+- __UCFit__: You can conduct visual unit-cell parameter fitting.
 
 - __Output__: This tab has an output box for various information available in `PeakPo`.
 
-- __Process__: This tab contains background control and other configuration controls.
+- __Bkgn__: You can control the two theta range and fit parameters for the background subtraction.
+
+- __Utils__: This tab contains configuration controls and tools.
 
 - __PeakFit__: This tab contains three sub tabs to conduct peak fitting.
 
-- __Files__: This tab provides information on the files being used in current `PeakPo` session.
+- __Info__: This tab provides information on `PeakPo`.
 
 ## Toolbar for the plot
 
