@@ -5,3 +5,12 @@
 You want to uncheck the box if you want to change your background.  Once you go through entire dataset without the box checked, you can check the box back.
 
 A simpler way is to delete the `temporary_pkpo` folder in your data folder.
+
+
+### How to save/print the plots?
+
+If you click the floppy diskettes icon, it will ask you various file formats which you can save the plot to.  I recommend to save plots in pdf.  If so, you can open the file in illustrator and edit it if necessary.  If you need white background, you make uncheck the `Night view` checkbox.  You will have white background.
+
+Before such output, you may change the window size until you achieve the best result.  You can also tweak the plot by clicking the equalizer icon.  There you can find sliders to control margins and spacings.
+
+The graph with arrow icon allows you to tweak the axis individually.
