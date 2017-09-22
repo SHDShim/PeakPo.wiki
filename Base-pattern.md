@@ -12,7 +12,9 @@ When you open a base pattern in this way, `PeakPo` sets the folder of the base p
 
 ## Navigate a large dataset
 
-Once you load a base pattern, you can navigate a large dataset by using the buttons in the `File Navigation` box of the `Main` tab.  The spin box in the middle of the `File Navigation` box provides the step size for the forward and backward buttons (`<` and `>`).  `PeakPo` also provides push buttons to go to the first and last files of the dataset (`|<` and `>|`).  By using the radio buttons in the `Sort` box below the `File Navigation` box, you may control the behavior during the file navigation.  
+Once you load a base pattern, you can navigate a large dataset by using the buttons in the `File Navigation` box of the `Main` tab.  The spin box in the middle of the `File Navigation` box provides the step size for the forward and backward buttons (`<` and `>`).  
+
+`PeakPo` also provides push buttons to go to the first and last files of the dataset (`|<` and `>|`).  By using the radio buttons in the `Sort` box below the `File Navigation` box, you may control the behavior during the file navigation.  For example, with the `Time` radio button chosen, clicking the `>|` push button will open the latest XRD pattern in your folder.
 
 ## Make PeakPo faster
 
