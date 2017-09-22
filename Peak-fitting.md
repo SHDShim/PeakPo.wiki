@@ -1,1 +1,1 @@
-Under construction
+Peak fitting is currently working.  However, I did not finish writing manuscript for the function just yet.
