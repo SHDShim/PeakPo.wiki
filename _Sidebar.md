@@ -28,7 +28,7 @@
 
 [Cake image](https://github.com/SHDShim/peakpo/wiki/Cake-image)
 
-[Some cake tricks](https://github.com/SHDShim/PeakPo/wiki/Merge-chi-files)
+[Selective integration](https://github.com/SHDShim/PeakPo/wiki/Merge-chi-files)
 
 ### JCPDS
 
