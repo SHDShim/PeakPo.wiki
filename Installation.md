@@ -6,13 +6,19 @@ I do not provide executables, unfortunately. Instead the best way to run `PeakPo
 
 We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Please download Python version 3.x for your OS.  Installation should be straightforward with their graphical installer.
 
-## Download PeakPo from GitHub
+## Download latest PeakPo from GitHub (stability not guaranteed)
 
-1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.  Or if you want to use up-to-date version (stability not guaranteed), please open a terminal and go to the folder where you want to install `PeakPo` and run the following command:
+1. Please open a terminal and navigate to the folder where you want to install `PeakPo`.
+
+2. Run the following command in the folder:
 
     ```
     $ git clone https://github.com/SHDShim/PeakPo
     ```
+
+## Download PeakPo from GitHub
+
+1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.  
 
 2. Make a folder for python stuff under your home folder, such as `~/Python` (Mac and Linux).  For Windows, `C:\Users\[Your_User_Name]\Python`.
 
