@@ -2,13 +2,13 @@
 
 ### Setup
 
-[Installation](https://github.com/SHDShim/peakpo/wiki/Installation)
+[Install](https://github.com/SHDShim/peakpo/wiki/Installation)
 
 [Update](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)
 
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)
 
-[Standalone executables](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)
+[Install without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)
 
 ### Introduction
 
