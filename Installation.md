@@ -18,6 +18,8 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 ## Create a conda environment for PeakPo
 
+__Note__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
+
 `Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6.  But you may do the same for `Python` 3.5.
 
 Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
