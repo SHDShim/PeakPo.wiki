@@ -32,7 +32,7 @@
 
 `PeakPo` provides basic plot control through some functions provided by `matplotlib`.  Detailed information on the navigator toolbar supported by the icons above can be found in [this website](https://matplotlib.org/users/navigation_toolbar.html?highlight=navigator).
 
-`PeakPo` adds one more function in the toolbar, which is the `Zoom out` push button.  By pressing this button, users can view the entire two theta range of the diffraction patterns and images. 
+`PeakPo` adds two more icons in the toolbar.  By pushing the `Z` icon (zoom out), users can view the entire two theta range of the diffraction patterns and images.  The `S` icon is for quick save of the sessions.
 
 The three numbers shown in the toolbar are the two theta, intensity, and d-spacing at the current cursor location.
 
