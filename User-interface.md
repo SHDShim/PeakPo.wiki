@@ -12,7 +12,7 @@ The `PeakPo` user interface consists of a plot window (left) and a sidebar (righ
 
 - __Waterfall__: You can make a list for waterfall patterns and control the waterfall plot in this tab.
 
-- __Cake__: You can control cake image view in this tab.
+- __Cake__: You can control cake image view in this tab.  It also provides tools to conduct selective integration.
 
 - __JCPDS__: You can create a `jcpds` list in this tab and control plots of `jcpds`.
 
