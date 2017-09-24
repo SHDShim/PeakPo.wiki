@@ -4,9 +4,11 @@ The minimum requirement for `PeakPo` is 1D diffraction patterns in the `chi` for
 
 - __`chi` files__  For example, `chi` files integrated from `DIOPTAS`.
 
-- __`tif` files__  Diffraction images files.  Basically the raw data files.
+- __`tif` or `mar345` files__  Diffraction images files.  Basically the raw data files.
 
 - __`poni` file__  This is the calibration file you make in `DIOPTAS`.  
+
+- __`jcpds` files__ Diffraction peak position files.  Some files are provided in my [JCODS GitHub repo](https://github.com/SHDShim/JCPDS).
 
 ## Where to save data files
 
