@@ -22,16 +22,16 @@ For the `jcpds` files, I recommend to have them in a folder separate from data f
 
 `PeakPo` has the following plot components.
 
-- __Base pattern__ is a 1D diffraction file in the `chi` format.  This is the minimum required component to run `PeakPo`.  It is shown in the bottom half of the `PeakPo` window image above.
+- __Base pattern__ is a 1D diffraction file in the `chi` format.  This is the minimum required component to run `PeakPo`.  
 
-- __Cake__ is a processed 2D diffraction image.  `PeakPo` reads the `tif` file (associated with your base pattern) and the `poni` file to make cake images and plot them directly above the associated base pattern. 
+- __Cake__ is a processed 2D diffraction image.  `PeakPo` reads a `tif` or `mar345` file (associated with your base pattern) and a `poni` file to make cake images and plot them directly above the associated base pattern. 
 
-- __Waterfall patterns__ are diffraction files you want to compare with the base pattern.  These patterns are stacked above the base pattern in `PeakPo`. It is shown at the bottom half of the `PeakPo` window together with your base pattern.
+- __Waterfall patterns__ are diffraction files you want to compare with the base pattern.  These patterns are stacked above the base pattern in `PeakPo`.
 
-- __Jlist__ is a list of the `JCPDS` files which have information on the peak positions and intensities together with the Miller indices of different materials.  `JCPDS` also contains information on equation of state and therefore allow `PeakPo` to calculate changes in the lattice constants at different pressures and temperatures.  `Peakpo` enables you to tweak the peak positions by changing the axial ratios of the candidate phases.  This is particularly important for lower symmetry phases with strong sensitivity of the axial ratios to pressure and temperature.  It is shown in both bottom and top half of the plot.
+- __Jlist__ is a list of the `JCPDS` files which have information on the peak positions and intensities together with the Miller indices of different materials.  `JCPDS` also contains information on equation of state and therefore allow `PeakPo` to calculate changes in the lattice constants at different pressures and temperatures.  `Peakpo` enables you to tweak the peak positions by changing the axial ratios of the candidate phases.  This is particularly important for lower symmetry phases with strong sensitivity of the axial ratios to pressure and temperature. 
 
 - __Ucfit__ is also shown as vertical bars as `JCPDS`.  The relative peak positions of `JCPDS` can be changed by tweaking the axial ratios. The reason axial ratios are tweaked instead of the individual unit-cell axes is because the unit-cell volume is constrained by the equation of state.  However, this restriction can be inconvenient in some cases.  `Ucfit` allows you to control directly the axial lengths, instead of their ratios.  However, keep in mind that the unit-cell volume can be no longer correct for the equation of state and the pressure-temperature conditions.  Otherwise, the way `Ucfit` behaves is the same as `JCPDS`.  
 
-- __Background__ is the internally fitted results to subtract large backgrounds in some diffraction patterns.  Although the background subtraction is convenient and powerful, you should be very careful not to overfit or underfit the background, which can lead to mis-interpretation of peak positions and peak existence. If you choose raw diffraction pattern plotting (unchecking the `Bg sub` checkbox in the `Main` tab), `PeakPo` shows fitted background for your inspection.
+- __Background__ is the internally fitted results to subtract backgrounds in diffraction patterns.  Although the background subtraction is convenient and powerful, you should be very careful not to overfit or underfit the background, which can lead to mis-interpretation of peak positions and peak existence. If you uncheck the `Bg sub` checkbox in the `Main` tab, `PeakPo` shows fitted background in dashed line for your inspection.
 
-- __Peak fitting__ allows you to conduct least-square fitting of the diffraction peaks.  It can take advantage of `jlist` for finding initial values for peak positions and assigning the Miller indices.
+- __Peak fitting__ allows you to conduct least-square fitting of diffraction peaks.  It can take advantage of `jlist` for finding initial values for peak positions and assigning the Miller indices.
