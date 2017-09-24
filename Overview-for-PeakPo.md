@@ -20,7 +20,7 @@ For the `jcpds` files, I recommend to have them in a folder separate from data f
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Waterfall.png]]
 
-`PeakPo` has the following components for plotting.
+`PeakPo` has the following plot components.
 
 - __Base pattern__ is a 1D diffraction file in the `chi` format.  This is the minimum required component to run `PeakPo`.  It is shown in the bottom half of the `PeakPo` window image above.
 
