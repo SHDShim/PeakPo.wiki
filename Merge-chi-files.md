@@ -2,17 +2,23 @@
 
 For spotty diffraction patterns, it is useful to integrate diffraction image for azimuthal ranges where spots are more clear.  For weak peaks, if you integrate over the entire azimuthal range, these weak diffraction lines cannot be clearly resolved in 1D diffraction pattern.
 
-## Azimuthal integration
+## Selective integration
 
 In `PeakPo`:
 
-1. Open `cake` image.
+1. Open a `cake` image.
 
-2. Conduct azimuthal integration and generate `chi` files using the `Write CHI from current azimuthal range` push button.  You repeat this for different azimuthal ranges where peak of interest is clearly observed.
+2. Zoom in an area in the `cake` image you want to choose for selective integration and then click `Add` button near the bottom of the `cake` tab.  Repeat this until you include all the areas for selective integration.
+
+3. If you have areas to delete from the list, highlight rows to delete in the excel style table in the `cake` tab.  If you click the `Remove` button, `PeakPo` will highlight the areas you chose for delete in the `cake` image and ask your permission to delete them from the list.  
+
+4. Once you are finished, click the `Integrate` button.
+
+__(Note)__ I strongly recommend to maintain `your_original_chi_filename.process_info.chi` format for any processed data from an original chi file.  If you do so, later when you open these files and make them to base pattern, `PeakPo` will still open the correct image file: `your_original_chi_filename.tif` for example.
 
 ## Merge chi files
 
-At this moment, you will have a number of `chi` files.  The next step is to add them to a single `chi` file.  This cannot be done in `PeakPo`.  But I provide a script to do this in the `script` folder of the `PeakPo` package.
+If you have a number of `chi` files with the same two theta angles, you can add multiples of `chi` files and generate a single `chi` file.  This is similar to the concept of accumulation in spectroscopy measurements. Although this merging cannot be done in `PeakPo`, I provide a script to do this in the `script` folder of the `PeakPo` package.
 
 1. Copy all the `chi` file to the `PeakPo/scripts/chi` folder.
 
