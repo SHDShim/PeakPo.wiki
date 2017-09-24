@@ -14,6 +14,8 @@ In `PeakPo`:
 
 4. Once you are finished, click the `Integrate` button.
 
+__(Note)__ If you have more areas to pick than block, it may be more efficient to choose areas to block rather than integrate.  In this case, first pick the areas you want to block and then click the `Invert` push button.  You will see that the selected areas are inverted.  
+
 __(Note)__ I strongly recommend to maintain `your_original_chi_filename.process_info.chi` format for any processed data from an original chi file.  If you do so, later when you open these files and make them to base pattern, `PeakPo` will still open the correct image file: `your_original_chi_filename.tif` for example.
 
 ## Merge chi files
