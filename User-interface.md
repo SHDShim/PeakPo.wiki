@@ -1,4 +1,8 @@
-## Tabs
+## Plot and sidebar
+
+The `PeakPo` user interface consists of plot window (left) and sidebar (right).  By adjusting the size of `PeakPo` window you can adjust the size of of the plot window and the sidebar.  In addition, between the plot window and the sidebar, you may find a thin line.  If you can grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  You can even remove the side bar.
+
+## Tabs in the sidebar
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Tabs.png]]
 
