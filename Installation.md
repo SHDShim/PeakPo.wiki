@@ -15,6 +15,8 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
     ```
     $ git clone https://github.com/SHDShim/PeakPo
     ```
+
+
 One downside of this is that it will create `PeakPo` folder and install other things.  If you want to install just contents without creating a new `PeakPo` folder:
 
     ```
