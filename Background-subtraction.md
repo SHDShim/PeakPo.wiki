@@ -1,5 +1,7 @@
 ## Background subtraction in PeakPo
 
+[[https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Background.png]]
+
 X-ray patterns measured through diamond-anvil cell often have very intense background.  `PeakPo` provides background subtraction function to reveal weak peaks better.  However, the function should be used very carefully.
 
 ## Background parameters
@@ -15,4 +17,3 @@ __(Recommendation)__ When you begin a new dataset, play with the background para
 __(Tip)__ For better result, it is a good idea to set ROI min and max values at an area without peaks.  This way you can avoid strange structures near the edge of the ROI.
 
 __(Note)__ If your min or max values for two theta is outside of the range of the data, you will see that `PeakPo` tries to make background fitting for the entire two theta range.  Please make sure your min and max values are within the two theta range of your data.
-
