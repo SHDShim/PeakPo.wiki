@@ -25,14 +25,14 @@ $ git clone https://github.com/SHDShim/PeakPo .
 
 Or if you want to create a new folder with particular name and install there.  For example, if you want to organize different versions of peakpo in your hard drive:
 
-    ```
-    $ cd /Python/Peakpo
-    ```
+```
+$ cd /Python/Peakpo
+```
 Then,
 
-    ```
-    $ git clone https://github.com/SHDShim/PeakPo version_7_7_3
-    ```
+```
+$ git clone https://github.com/SHDShim/PeakPo version_7_7_3
+```
 ## Download a stable version
 
 1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.  
