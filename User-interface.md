@@ -2,7 +2,7 @@
 
 [[https://github.com/SHDShim/peakpo-v7/raw/master/screenshots_for_wiki/Waterfall.png]]
 
-The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you can grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation mode.
+The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  The sidebar has controllers (buttons, checkboxes, and inputs) for the plot.  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you can grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation mode.
 
 ## Tabs in the sidebar
 
