@@ -23,7 +23,7 @@ However, it is not always helpful to have the fixed volume constraints in the un
 
 ## Convert Ucfit result to JCPDS
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Output_conversion.png]]
+[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Output_for_conversion.png]]
 
 Often you want to convert the Ucfit result, unconstrained direct fit for individual unit cell parameters, to JCPDS, constrained fit for axial ratios.  
 
