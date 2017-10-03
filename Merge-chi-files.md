@@ -18,6 +18,10 @@ __(Note)__ If you have more areas to pick than block, it may be more efficient t
 
 __(Note)__ I strongly recommend to maintain `your_original_chi_filename.process_info.chi` format for any processed data from an original chi file.  If you do so, later when you open these files and make them to base pattern, `PeakPo` will still open the correct image file: `your_original_chi_filename.tif` for example.
 
+## Cake markers
+
+From version 7.7.8, users can save the selected areas for the integration as a marker file.  In the marker list, you may add text to the markers in the excel style table.  You can save the markers and later load from other cake images to compare.  
+
 ## Merge chi files
 
 If you have a number of `chi` files with the same two theta angles, you can add multiples of `chi` files and generate a single `chi` file.  This is similar to the concept of accumulation in spectroscopy measurements. Although this merging cannot be done in `PeakPo`, I provide a script to do this in the `script` folder of the `PeakPo` package.
