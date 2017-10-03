@@ -1,3 +1,7 @@
+When you have a multi-phase sample, the peak overlaps become a serious problem in phase identification.  In fact, accurate assignments of different peaks are very important for the successful unit-cell refinements and Rietveld refinement.  
+
+`PeakPo` provides visual tool to conduct unit-cell fitting for multiples of phases simultaneously.  You can use this tool before you conduct unit-cell refinement and Rietveld refinements.  `PeakPo` provides two tools to conduct visual unit-cell fitting.
+
 ## Tweak in JCPDS
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Jlist_tweak.png]]
