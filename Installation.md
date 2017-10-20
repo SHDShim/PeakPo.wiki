@@ -68,6 +68,8 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     $ conda install anaconda
     ```
 
+__(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1.
+
 4. Install `pytheos`, `periodictable`, and `qdarkstyle`.  For example:
 
     ```
