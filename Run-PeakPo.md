@@ -7,29 +7,29 @@
     For Mac and Linux:
 
     ```
-    $ source activate py36pkpo
+    source activate py36pkpo
     ```
 
     For Windows:
 
     ```
-    $ activate py36pkpo
+    activate py36pkpo
     ```
 
 ## Run PeakPo
 
-1. Change directory to the `PeakPo-V7/peakpo` folder in `Terminal.app` or `Anaconda Prompt`.
+1. Change directory to the `peakpo` folder.  If you installed `PeakPo` in `/MyFolder/PeakPo-7.7.16/`, for example, navigate to the folder and then find subfolder `peakpo` in `Terminal.app` or `Anaconda Prompt`.  In other words, you should be in `/MyFolder/PeakPo-7.7.16/peakpo/`.
 
 2. Run:
 
     ```
-    $ python -m peakpo
+    python -m peakpo
     ```
 
     In a very rare case, you might have to do `sudo`:
 
     ```
-    $ sudo python -m peakpo
+    sudo python -m peakpo
     ```
 
 ## Run differently (for Mac users)
