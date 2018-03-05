@@ -8,21 +8,17 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 ## Download the latest version (less stable but with more features)
 
-1. Open a terminal and navigate to the folder where you want to install `PeakPo`.
+1. Make a folder to install `PeakPo`, such as `peakpo-7.7.16`.
 
-2. Run the following command in the folder:
+2. Open a terminal and navigate to the folder.
 
-    ```
-    $ git clone https://github.com/SHDShim/PeakPo
-    ```
-
-
-One downside of this is that it will create `PeakPo` folder and install other things.  If you want to install just contents without creating a new `PeakPo` folder:
+3. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
 ```
 $ git clone https://github.com/SHDShim/PeakPo .
 ```
 
+(Note) Don't forget the period at the end of the line above.
 
 ## Download a stable version
 
