@@ -1,10 +1,8 @@
-`PeakPo` is programmed with Python version >= 3.5. 
-
 Although I provide executables (see [install without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)), the best way to run `PeakPo` is to install `Python` and run with it. We have tested `PeakPo` in both Windows and Mac OS X. We did not test for Linux, but it should be fine.
 
 ## Install Python
 
-We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Please download Python version 3.x for your OS.  Installation should be straightforward with their graphical installer.
+We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Please download Python version 3.5 or higher for your OS.  Installation should be straightforward with their graphical installer.
 
 ## Download the latest version (less stable but with more features)
 
@@ -14,9 +12,9 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 3. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
-```
-$ git clone https://github.com/SHDShim/PeakPo .
-```
+    ```
+    git clone https://github.com/SHDShim/PeakPo .
+    ```
 
 (Note) Don't forget the period at the end of the line above.
 
@@ -24,11 +22,7 @@ $ git clone https://github.com/SHDShim/PeakPo .
 
 1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.  
 
-2. Make a folder for python stuff under your home folder, such as `~/Python` (Mac and Linux).  For Windows, `C:\Users\[Your_User_Name]\Python`.
-
-3.  Under the `~/Python` folder, unzip the downloaded file.  It will create a folder named `~/Python/PeakPo-Master`.  This name is rather long, so rename it to `~/Python/PeakPo`.  Do not change the directory structure below `~/Python/PeakPo`.  Of course, you may copy the `PeakPo` folder to somewhere else.  For this instruction I assume that `PeakPo` is installed in `~/Python/PeakPo`.
-
-4. Under the `PeakPo` folder, you should be able to see a few folders and one of them is `PeakPo`.
+2.  Under a folder you want to install `PeakPo`, unzip the downloaded file.
 
 ## Create a conda environment for PeakPo
 
@@ -41,7 +35,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 1. Create a `conda` environment for `PeakPo` named `py36pkpo`:
 
     ```
-    $ conda create --name py36pkpo python=3.6
+    conda create --name py36pkpo python=3.6
     ```
 
 2. Switch to the environment:
@@ -49,56 +43,52 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     For Windows:
 
     ```
-    $ activate py36pkpo
+    activate py36pkpo
     ```
 
     For Linux and Mac:
 
     ```
-    $ source activate py36pkpo
+    source activate py36pkpo
     ```
 
 3. Install the `anaconda` meta-package.  
 
     ```
-    $ conda install anaconda
+    conda install anaconda
     ```
 
-__(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1.
+__(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1 and pyqt5.
 
-4. Install `pytheos`, `periodictable`, and `qdarkstyle`.  For example:
-
-    ```
-    $ pip install pytheos
-    ```
-
-5. Install `pymatgen`:
+4. Add `conda-forge` channel.
 
     ```
-    $ conda install -c matsci pymatgen
+    conda config --add channels conda-forge
     ```
 
-6. Install `pyfai` (2017/09/16 I have an error if I do the following):
+5. Install `pytheos`, `periodictable`, and `qdarkstyle`.
 
     ```
-    $ conda install -c cprescher pyfai
+    pip install pytheos, periodictable, qdarkstyle
     ```
 
-   Instead:
-  
-    ```
-    $ pip install pyfai
-    ```
-
-7. Install some packages from `conda-forge`, such as `uncertainties` and `lmfit`.  For example:
+6. Install `pyfai`
 
     ```
-    $ conda install -c conda-forge lmfit
+    pip install pyfai
     ```
 
-8. Also, install `dill` and `pyopencl`:
+ (2017/09/16 I have an error, when I try 'conda install -c cprescher pyfai'
+
+7. Install `pymatgen`:
 
     ```
-    $ conda install dill
+    conda install -c matsci pymatgen
+    ```
+
+8. Run the following line.
+
+    ```
+    conda install lmfit, uncertainties, dill, pyopencl
     ```
 You are ready to run `PeakPo`.
