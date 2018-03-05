@@ -7,7 +7,7 @@ We update `PeakPo` occasionally (or quite frequently particularly during Shim gr
 2. Run the following command.  Don't forget to put a period separated from a space in the following command.
 
   ```
-  $ git clone https://github.com/SHDShim/PeakPo .
+  git clone https://github.com/SHDShim/PeakPo .
   ```
 
 ## Less fancy way
