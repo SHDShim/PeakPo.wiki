@@ -2,7 +2,9 @@
 
 [[https://github.com/SHDShim/peakpo-v7/raw/master/screenshots_for_wiki/Waterfall.png]]
 
-The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  The sidebar has controllers (buttons, checkboxes, and inputs) for the plot.  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you can grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation mode.
+The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  The sidebar has controllers (toolbar, buttons, checkboxes, and inputs) for the plot.  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  
+
+In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you can grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation mode.
 
 ## Tabs in the sidebar
 
@@ -28,7 +30,7 @@ The `PeakPo` user interface consists of a plot window (left) and a sidebar (righ
 
 - __PeakFit__: This tab contains three sub tabs to conduct peak fitting.
 
-- __Info__: This tab provides information on `PeakPo`.
+- __Config__: This tab provides menus for changing configurations.
 
 ## Toolbar for the plot
 
@@ -38,13 +40,17 @@ The `PeakPo` user interface consists of a plot window (left) and a sidebar (righ
 
 `PeakPo` provides basic plot control through some functions provided by `matplotlib`.  Detailed information on the navigator toolbar supported by the icons above can be found in [this website](https://matplotlib.org/users/navigation_toolbar.html?highlight=navigator).
 
-`PeakPo` adds two more icons in the toolbar.  By pushing the `Z` icon (zoom out), users can view the entire two theta range of the diffraction patterns and images.  The `S` icon is for quick save of the sessions.
-
 The three numbers shown in the toolbar are the two theta, intensity, and d-spacing at the current cursor location.
 
 The `Pan` and `Zoom` icons let you change the behavior of mouse.  If any of these are selected (in blue), you cannot read the position.  If you want to escape from these modes, you need to click the icon in blue once more.  
 
 If you hold `y` key while you draw `zoom` box in the `Zoom` mode, you will fix the x range the same while you only change the y axis.
+
+## Toolbar
+
+[figure for toolbar]
+
+`PeakPo` provides its own toolbar for frequently used functions.  From the left, "zoom out", "save session", "open previous file", "add current pattern to waterfall list", "open next file", "increase pressure", "decrease pressure", "increase temperature", "set temperature to 300 K", and "decrease temperature".  The step size for file navigation, pressure change, and temperature change are all read directly from step size spin boxes.  
 
 ## Plot control box
 
