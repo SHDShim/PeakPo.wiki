@@ -1,8 +1,5 @@
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake_integration.png]]
 
-
-## Change the contrast of cake image
-
 In the `Gray scale` box of the `Cake2` tab, you can find the sliders to control the intensities for the white and black colors in the `cake` image. 
 
 To adjust for a new image, first click the `Reset` button.  It will show a new max. value in the box above.  The number is the maximum intensity found in your diffraction image.
