@@ -8,7 +8,7 @@ Background subtraction is a convenient feature but also you need to be careful. 
 
 ## Background parameters
 
-The parameters used for background subtraction can be found in the `Bkgn` tab.  If you leave mouse pointer more than 1 s within a widget, it will show tooltips (balloon help).  The numbers in the parenthesis in the label are the recommended values.
+The parameters used for background subtraction can be found in the `Bkgn` tab.  If you leave mouse pointer more than 1 s within a widget, it will show tooltips (balloon help).  The numbers in the parenthesis in the label are the recommended values: N Points = 20, N Order = 10, N Iteration = 20.
 
 ## Presentation of background fitting result
 
