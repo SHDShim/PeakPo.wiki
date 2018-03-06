@@ -1,10 +1,12 @@
-## Open a poni file
-
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake.png]]
 
-Cake image is the unrolled diffraction image.  Therefore it is not truly raw data but contains important information which cannot be obtained just from a diffraction pattern.  
+Cake image is the unrolled diffraction image.  It is not a raw data image but contains important information which cannot be obtained from a diffraction pattern.  
 
-`PeakPo` plots a `cake` image of your base pattern directly above the base pattern, assisting accurate peak identification.  In order to process a `tif` image file to a `cake` image, `PeakPo` needs to know the calibration parameters.  Therefore, a `poni` file should be provided first.
+`PeakPo` plots a `cake` image of your base pattern directly above the base pattern, assisting accurate peak identification.  
+
+## Open a poni file
+
+In order to process a `tif` image file to a `cake` image, `PeakPo` needs to know the calibration parameters.  Therefore, a `poni` file should be provided first.
 
 You may input a `poni` file by pressing the `Get PONI` push button in the `Cake` tab.
 
@@ -18,4 +20,4 @@ Under development.
 
 ## Change the vertical size of a cake image
 
-In the `View` box of the `Cake` tab, `PeakPo` provides a slide bar for the vertical size of the `cake` image.  You need to press the `Apply` button to apply the change to the plot.  
+In the `View` box of the `Cake` tab, `PeakPo` provides a slide bar for the vertical size of the `cake` image. 
