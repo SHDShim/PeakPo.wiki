@@ -8,7 +8,7 @@
 [Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)
 
 ### Introduction  
-[Overview](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)  
+[Data types and functions](https://github.com/SHDShim/PeakPo/wiki/Data-types-and-functions)  
 [Plot and sidebars](https://github.com/SHDShim/peakpo/wiki/User-interface)  
 [Toolbars](https://github.com/SHDShim/PeakPo/wiki/Toolbars)
 
