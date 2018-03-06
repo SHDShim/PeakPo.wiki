@@ -1,5 +1,5 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
-[Update log](https://github.com/SHDShim/PeakPo/wiki/Update-history)
+[Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)
 
 ### Setup  
 [Install with Python](https://github.com/SHDShim/peakpo/wiki/Installation)  
