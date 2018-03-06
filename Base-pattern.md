@@ -28,4 +28,4 @@ This behavior can be controlled.  What if you need to force `PeakPo` to regenera
 
 ## Pressure and temperature
 
-`PeakPo` provides inputs for pressure and temperature in this tab.  The steps can be changed using the radio button.  I provide two shortcut push buttons to reference conditions.
+`PeakPo` provides inputs for pressure and temperature in this tab.  The large spin boxes are for the pressure and temperature values.  The small spin boxes below the large spin boxes are for the steps.  The little push buttons near the step spin boxes are the shortcut button for frequently used steps. 
