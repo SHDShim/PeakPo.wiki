@@ -12,16 +12,9 @@ You may input a `poni` file by pressing the `Get PONI` push button in the `Cake`
 
 `PeakPo` assumes that your `tif` file has the same file name as your base pattern file (only difference is the file extension) and exists in the same folder where the base pattern is located.  Therefore, it won't ask you to find the `tif` file.  As soon as a `poni` file is provided, `PeakPo` processes the related `tif` to a `cake` image.  `PeakPo` does not plot raw `tif` image.  
 
-
 ## Mask cake image
 
 Under development.
-
-## Make a chi file for an azimuthal angle range
-
-Sometimes you have a few diffraction spots from a course grained polycrystalline samples.  Although they are intense locally in the `cake` image, if you have only a few of them, the integration for the entire azimuthal angle range is not ideal because those peaks will become very weak in the 1D pattern. In this case, it is desirable to integrate for a narrow azimuthal angle range where the diffraction spots exist.  
-
-`PeakPo` provides a push button, called `Write CHI from current azimuthal range`, in the `Cake` tab for this.  First, you should zoom in the area in the `cake` image.  Then you can press the button.  In this case, `PeakPo` reads azimuthal angle range from the zoom in image you made, but integrates over the entire two theta range.
 
 ## Change the vertical size of a cake image
 
