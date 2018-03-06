@@ -52,43 +52,39 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     source activate py36pkpo
     ```
 
-3. Install the `anaconda` meta-package.  
+## Install packages in the `py36pkpo` environment
+
+1. Install the `anaconda` meta-package.  
 
     ```
     conda install anaconda
     ```
 
-__(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1 and pyqt5.
+    __(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1 and pyqt5.
 
-4. Add `conda-forge` channel.
+2. Add `conda-forge` channel.
 
     ```
     conda config --add channels conda-forge
     ```
 
-5. Install `pytheos`, `periodictable`, and `qdarkstyle`.
+3. Install `pytheos`, `periodictable`, `qdarkstyle`, and `pyfai`.
 
     ```
-    pip install pytheos, periodictable, qdarkstyle
+    pip install pytheos, periodictable, qdarkstyle, pyfai
     ```
+    (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`
 
-6. Install `pyfai`
-
-    ```
-    pip install pyfai
-    ```
-
- (2017/09/16 I have an error, when I try 'conda install -c cprescher pyfai'
-
-7. Install `pymatgen`:
+4. Install `pymatgen`:
 
     ```
     conda install -c matsci pymatgen
     ```
 
-8. Run the following line.
+5. Run the following line.
 
     ```
     conda install lmfit, uncertainties, dill, pyopencl
     ```
+
 You are ready to run `PeakPo`.
