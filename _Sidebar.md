@@ -4,7 +4,7 @@
 
 ### Setup
 
-[Install](https://github.com/SHDShim/peakpo/wiki/Installation)
+[Install with Python](https://github.com/SHDShim/peakpo/wiki/Installation)
 
 [Update](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)
 
@@ -15,7 +15,9 @@
 ### Introduction
 [Overview](https://github.com/SHDShim/peakpo/wiki/Overview-for-PeakPo)
 
-[User interface](https://github.com/SHDShim/peakpo/wiki/User-interface)
+[Plot and sidebars](https://github.com/SHDShim/peakpo/wiki/User-interface)
+
+[Toolbars](https://github.com/SHDShim/PeakPo/wiki/Toolbars)
 
 ### Diffraction patterns
 [Base pattern](https://github.com/SHDShim/peakpo/wiki/Base-pattern)
