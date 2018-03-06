@@ -19,7 +19,7 @@
 
 ### Diffraction images (Cake) 
 [Setup](https://github.com/SHDShim/peakpo/wiki/Cake-image)  
-[Control gray scale](https://github.com/SHDShim/PeakPo/wiki/Cake,-control-gray-scale)  
+[Control gray scale](https://github.com/SHDShim/PeakPo/wiki/Control-gray-scale)  
 [Azimuthal integration](https://github.com/SHDShim/PeakPo/wiki/Azimuthal-integration)
 
 ### JCPDS  
