@@ -1,3 +1,5 @@
+[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake_integration.png]]
+
 ## Azimuthal integration
 
 For spotty diffraction patterns, it is useful to integrate diffraction image for azimuthal ranges where spots are more clear.  For weak peaks, if you integrate over the entire azimuthal range, these weak diffraction lines cannot be clearly resolved in 1D diffraction pattern.
