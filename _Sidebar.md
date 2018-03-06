@@ -22,7 +22,7 @@
 [Control gray scale](https://github.com/SHDShim/PeakPo/wiki/Control-gray-scale)  
 [Azimuthal integration](https://github.com/SHDShim/PeakPo/wiki/Azimuthal-integration)
 
-### JCPDS  
+### Phase identification  
 [JCPDSs](https://github.com/SHDShim/PeakPo/wiki/JCPDSs)  
 [JCPDS, control the view](https://github.com/SHDShim/PeakPo/wiki/JCPDS,-control-the-view)  
 [Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)  
