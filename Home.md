@@ -12,20 +12,18 @@ The key functions include:
 
 - Adjustment of axial ratios to match diffraction peak positions
 
-- Visual (manual) unit-cell parameter fitting
+- Visual unit-cell parameter fitting
 
 - Peak fitting
 
 ## About this Wiki
 
-- This wiki is to provide introduction on basic functionality of `PeakPo` together with installation and execution of the software.
-
-- The screen shots in this wiki may not be up-to-date, but should still guide you enough about the user interface.  
+- This wiki is to provide introduction on basic functions available in `PeakPo`, together with installation and execution of the software.
 
 ## Comments, recommendations, and bug report
 
 - Please feel free to [email me](<mailto:shdshim@gmail.com>) comments, recommendations, and bug report.
 
-- `PeakPo` sometimes issues error message.  You may copy the error message text and email to me, I am happy to try to fix them. 
+- When you report bugs or errors to me, please send me the error messages as well. 
 
-- Also feel free to email me, if you want to see wiki on particular subjects on `PeakPo`.
+- Feel free to email me, if you want to see wiki on particular subjects on `PeakPo`.
