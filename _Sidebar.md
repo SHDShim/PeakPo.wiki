@@ -29,6 +29,8 @@
 ### Diffraction images
 [Cake image](https://github.com/SHDShim/peakpo/wiki/Cake-image)
 
+[Cake, control gray scale](https://github.com/SHDShim/PeakPo/wiki/Cake,-control-gray-scale)
+
 [Selective integration](https://github.com/SHDShim/PeakPo/wiki/Merge-chi-files)
 
 ### JCPDS
