@@ -8,6 +8,8 @@ For spotty diffraction patterns, it is useful to integrate diffraction image for
 
 Sometimes you have a few diffraction spots from a course grained polycrystalline samples.  Although they are intense locally in the `cake` image, if you have only a few of them, the integration for the entire azimuthal angle range is not ideal because those peaks will become very weak in the 1D pattern. In this case, it is desirable to integrate for the azimuthal angle ranges where the diffraction spots exist.  
 
+<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Cake_integration_menu.png" width=400>
+
 ## Selecting azimuthal ranges
 
 1. Activate zoom mode and choose an area for the azimuthal integration.  It will zoom in to the area.  
@@ -37,4 +39,3 @@ If you have too many areas to choose for integration but much smaller area to ex
 Once you are finished in choosing areas, click the `Integrate` button for integration.  It will produce a new CHI file.  It will also ask you if you want to add the new CHI file in the waterfall list.
 
 __(Note)__ I strongly recommend to maintain `your_original_chi_filename.process_info.chi` format for any processed data from an original chi file.  If you do so, later when you open these files and make them to base pattern, `PeakPo` will still open the correct image file: `your_original_chi_filename.tif` for example.
-
