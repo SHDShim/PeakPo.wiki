@@ -4,6 +4,8 @@ X-ray patterns measured through diamond-anvil cell often have very intense backg
 
 Background subtraction is a convenient feature but also you need to be careful.  Because of this concern, default setting for the `Bg sub` checkbox in the `Plot control` box in the `Main` tab is uncheck.  
 
+[[https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Background_parameters.png]]{ width=50% }
+
 ## Background parameters
 
 The parameters used for background subtraction can be found in the `Bkgn` tab.  If you leave mouse pointer more than 1 s within a widget, it will show tooltips (balloon help).  The numbers in the parenthesis in the label are the recommended values.
