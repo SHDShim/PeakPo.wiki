@@ -1,8 +1,8 @@
-Although I provide executables (see [install without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)), the best way to run `PeakPo` is to install `Python` and run with it. We have tested `PeakPo` in both Windows and Mac OS X. We did not test for Linux, but it should be fine.
+The best way to run `PeakPo` is to install `Python` and run with it. We also provide executables (see [install without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)), but they could be slower.
 
 ## Install Python
 
-We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Please download Python version 3.5 or higher for your OS.  Installation should be straightforward with their graphical installer.
+We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Download Python version 3.5 or higher for your OS.
 
 ## Download the latest version (less stable but with more features)
 
@@ -16,7 +16,7 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
     git clone https://github.com/SHDShim/PeakPo .
     ```
 
-(Note) Don't forget the period at the end of the line above.
+    (Note) Don't forget the period at the end of the line above.
 
 ## Download a stable version
 
