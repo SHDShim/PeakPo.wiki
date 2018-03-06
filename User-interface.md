@@ -48,7 +48,7 @@ If you hold `y` key while you draw `zoom` box in the `Zoom` mode, you will fix t
 
 ## Toolbar
 
-[figure for toolbar]
+[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/toolbar.png]]
 
 `PeakPo` provides its own toolbar for frequently used functions.  From the left, "zoom out", "save session", "open previous file", "add current pattern to waterfall list", "open next file", "increase pressure", "decrease pressure", "increase temperature", "set temperature to 300 K", and "decrease temperature".  The step size for file navigation, pressure change, and temperature change are all read directly from step size spin boxes.  
 
