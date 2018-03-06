@@ -26,7 +26,11 @@
 [JCPDSs](https://github.com/SHDShim/PeakPo/wiki/JCPDSs)  
 [JCPDS, control the view](https://github.com/SHDShim/PeakPo/wiki/JCPDS,-control-the-view)  
 [Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)  
-[Visual unit-cell fitting](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)
+
+### Visual unit-cell fitting
+[Tweak](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)  
+[Ucfit](https://github.com/SHDShim/PeakPo/wiki/Visual-unit-cell-fitting:-Ucfit)
+[More tools]()
 
 ### Peak fitting  
 [Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)
