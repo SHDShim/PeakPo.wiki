@@ -3,8 +3,10 @@
 
 ## Change the contrast of cake image
 
-In the `View` box of the `Cake` tab, you can find the sliders to control the intensities for the white and black colors in the `cake` image. Sometimes a few intense diffraction spots can dominate the intensity distribution of a `cake` image.  In this case, the gray scale changes a lot with small changes in the horizontal sliders.  In order to prevent this issue, `PeakPo` provides two sliders for the black side of the `cake` image: `coarse` and `fine` controls.  
+In the `Gray scale` box of the `Cake2` tab, you can find the sliders to control the intensities for the white and black colors in the `cake` image. 
 
-You cannot invert the gray scale, meaning that you cannot assign the white color to the high intensity.  Black is always for the high intensity.  
+To adjust for a new image, first click the `Reset` button.  It will show a new max. value in the box above.  The number is the maximum intensity found in your diffraction image.
 
-In order to apply the changes you made, you need to press the `Apply` push button in the box.
+Then, adjust the `Scale` slider until you see some diffraction peaks.  After then, you can adjust the `Max` slider to fine tune the view.  You rarely need to control the `Min` slider, but sometimes it allow you to reveal weak features in the cake image.
+
+Once you find optimal scale setup, you may not want to press the `Reset` button.  When you open other files in your dataset with similar measurement conditions, the scale will remain still pretty good for your cake view.
