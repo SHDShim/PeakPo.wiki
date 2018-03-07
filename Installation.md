@@ -61,6 +61,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     ```
 
     __(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1 and pyqt5.
+    __(Warning)__ 2018/03/07, `PeakPo` has issues with matplotlib version >= 2.2.  Stay with matplotlib 2.1.x
 
 2. Add `conda-forge` channel.
 
@@ -71,7 +72,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 3. Install `pytheos`, `periodictable`, `qdarkstyle`, and `pyfai`.
 
     ```
-    pip install pytheos, periodictable, qdarkstyle, pyfai
+    pip install pytheos periodictable qdarkstyle pyfai
     ```
     (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`
 
@@ -84,7 +85,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 5. Run the following line.
 
     ```
-    conda install lmfit, uncertainties, dill, pyopencl
+    conda install lmfit uncertainties dill pyopencl
     ```
 
 You are ready to run `PeakPo`.
