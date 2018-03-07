@@ -3,6 +3,7 @@
 
 ### Setup  
 [Install PeakPo with Python](https://github.com/SHDShim/peakpo/wiki/Installation)  
+[Dependency issues](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
 [Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)  
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
 [Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)
