@@ -67,7 +67,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 
     ```
     conda config --add channels conda-forge 
-    conda config --add channels conda-forge matsci
+    conda config --add channels matsci
     ```
 
 3. Install `pytheos`, `periodictable`, `qdarkstyle`, and `pyfai`.
@@ -75,7 +75,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     ```
     pip install pytheos periodictable qdarkstyle pyfai
     ```
-    (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`
+    (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`  
     (2018/03/07) The issue above still not resolved.
 
 4. Run the following line.
