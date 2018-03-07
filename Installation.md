@@ -66,7 +66,8 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 2. Add `conda-forge` channel.
 
     ```
-    conda config --add channels conda-forge
+    conda config --add channels conda-forge 
+    conda config --add channels conda-forge matsci
     ```
 
 3. Install `pytheos`, `periodictable`, `qdarkstyle`, and `pyfai`.
@@ -75,17 +76,12 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     pip install pytheos periodictable qdarkstyle pyfai
     ```
     (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`
+    (2018/03/07) The issue above still not resolved.
 
-4. Install `pymatgen`:
-
-    ```
-    conda install -c matsci pymatgen
-    ```
-
-5. Run the following line.
+4. Run the following line.
 
     ```
-    conda install lmfit uncertainties dill pyopencl
+    conda install lmfit uncertainties dill pyopencl pymatgen
     ```
 
 You are ready to run `PeakPo`.
