@@ -2,7 +2,7 @@ The best way to run `PeakPo` is to install `Python` and run with it. We also pro
 
 ## Install Python
 
-We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Download Python version 3.5 or higher for your OS.
+We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Download Python version 3.6 for your OS.
 
 ## Download the latest version (less stable but with more features)
 
@@ -28,14 +28,14 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
-`Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6.  But you may do the same for `Python` 3.5.
+`Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6. 
 
 Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 
 1. Create a `conda` environment for `PeakPo` named `py36pkpo`:
 
     ```
-    conda create --name py36pkpo python=3.6
+    conda create --name py36pkpo python=3.6 anaconda
     ```
 
 2. Switch to the environment:
