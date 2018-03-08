@@ -74,7 +74,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     conda config --add channels matsci
     ```
 
-3. Install `pytheos`, `periodictable`, `qdarkstyle`, and `pyfai`.
+3. Run the following line.
 
     ```
     pip install pytheos periodictable qdarkstyle pyfai
