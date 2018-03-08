@@ -61,7 +61,11 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     ```
 
     __(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1 and pyqt5.
-    __(Warning)__ 2018/03/07, `PeakPo` has issues with matplotlib version >= 2.2.  Stay with matplotlib 2.1.x
+    __(Warning)__ 2018/03/07, `PeakPo` has issues with matplotlib version >= 2.2.  Stay with matplotlib 2.1.x.  To make sure you can do the following.
+
+    ```
+    conda install matplotlib=2.1
+    ```
 
 2. Add `conda-forge` channel.
 
