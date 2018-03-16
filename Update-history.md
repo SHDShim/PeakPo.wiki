@@ -1,3 +1,8 @@
+### 2018/03/16, version 7.7.17: 
+
+* Add load/save for cake gray scale.  The info is saved in *.cakeformat file.
+* Output P,T values in the peakfit.xls files.  We recommend *.dpp to be saved before xls save, because P,T in dpp is saved in xls.
+
 ### 2018/03/04, version 7.7.16: 
 
 * Add shortcut icons for frequently used functions.  
