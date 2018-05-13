@@ -6,7 +6,7 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 ## Download PeakPo - the latest version (less stable but with more features)
 
-1. Make a folder to install `PeakPo`, such as `peakpo-7.7.16`.
+1. Make a folder to install `PeakPo`, such as `peakpo-[version_number]`.
 
 2. Open a terminal and navigate to the folder.
 
@@ -60,12 +60,12 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     conda install anaconda
     ```
 
-    __(Warning)__ From version 7.7.10, `PeakPo` works only with matplotlib version >= 2.1 and pyqt5.
-    __(Warning)__ 2018/03/07, `PeakPo` has issues with matplotlib version >= 2.2.  Stay with matplotlib 2.1.x.  To make sure you can do the following.
-
+    __(Warning)__ Versions between 7.7.10 and 7.7.19, `PeakPo` works only with matplotlib version = 2.1 and pyqt5.
     ```
     conda install matplotlib=2.1
     ```
+    __(Warning)__ Versions above 7.7.20 work only with matplotlib version 2.2.x
+
 
 2. Add `conda-forge` channel.
 
@@ -77,7 +77,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 3. Run the following line.
 
     ```
-    pip install pytheos periodictable qdarkstyle pyfai
+    pip install pytheos periodictable qdarkstyle pyfai pyopencl
     ```
     (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`  
     (2018/03/07) The issue above still not resolved.
