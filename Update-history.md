@@ -1,3 +1,18 @@
+### 2018/05/13, version 7.7.20a:
+
+* First version with matplotlib 2.2 support.
+
+* This version will not work with matplotlib 2.1.  Therefore, upgrade of your matplotlib needed.
+
+### 2018/05/13, version 7.7.19:
+
+* Last version with matplotlib 2.1 support.
+* Add warning message for bad jcpds files and ignore them.
+* Add "save twk jcpds" function.
+* Improve output information, adding tweak v0, unit cell parameter information.
+* Add checkbox to control the behavior of 1 bar calculation.
+* Change default behavior for 1 bar to calculation rather than table viewing.
+
 ### 2018/03/16, version 7.7.17: 
 
 * Add load/save for cake gray scale.  The info is saved in *.cakeformat file.
