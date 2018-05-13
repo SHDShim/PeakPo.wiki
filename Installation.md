@@ -85,7 +85,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 4. Run the following line.
 
     ```
-    conda install lmfit uncertainties dill pyopencl pymatgen
+    conda install lmfit uncertainties dill pymatgen
     ```
 
 You are ready to run `PeakPo`.
