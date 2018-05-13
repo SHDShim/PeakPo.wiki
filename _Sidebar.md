@@ -30,7 +30,7 @@
 
 ### Visual unit-cell fitting
 [Tweak](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)  
-[Save Tweak to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Save-tweak-results-to-JCPDS)
+[Save Tweak to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Save-tweak-results-to-JCPDS)  
 [Ucfit](https://github.com/SHDShim/PeakPo/wiki/Visual-unit-cell-fitting:-Ucfit)  
 [Ucfit to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Convert-Ucfit-result-to-JCPDS)
 
