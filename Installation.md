@@ -60,10 +60,8 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     conda install anaconda
     ```
 
-    __(Warning)__ Versions between 7.7.10 and 7.7.19, `PeakPo` works only with matplotlib version = 2.1 and pyqt5.
-    ```
-    conda install matplotlib=2.1
-    ```
+    __(Warning)__ Versions between 7.7.10 and 7.7.19, `PeakPo` works only with matplotlib version = 2.1 and pyqt5.  In this case you should do: `conda install matplotlib=2.1`
+
     __(Warning)__ Versions above 7.7.20 work only with matplotlib version 2.2.x
 
 
