@@ -111,6 +111,14 @@ A few useful commands for customization.
     conda install your_package=0.10.10
     ```
 
+## Problems and fixes
+
+(2019/02/15) It appears that some MacOS 10.14 has issues that creates the following error.  This error seems to cause crash for the resize and change colors etc.  This website (https://github.com/sqweek/dialog/issues/24) basically said this is Apple's side, so we just have to wait.
+
+```
+objc[47008]: Class FIFinderSyncExtensionHost is implemented in both /System/Library/PrivateFrameworks/FinderKit.framework/Versions/A/FinderKit (0x7fff9f905210) and /System/Library/PrivateFrameworks/FileProvider.framework/OverrideBundles/FinderSyncCollaborationFileProviderOverride.bundle/Contents/MacOS/FinderSyncCollaborationFileProviderOverride (0x12db19dc8). One of the two will be used. Which one is undefined.
+```
+
 (2019/02/15) We noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.
 
 Here is a simple fix.  Basically we want the window size fixed.  Go and open ./peakpo/view/qtd.py.  Make the following change in line 18.
