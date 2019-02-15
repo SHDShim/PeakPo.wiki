@@ -75,7 +75,7 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 3. Run the following line.
 
     ```
-    pip install pytheos periodictable qdarkstyle pyfai==0.15.0 pyopencl
+    pip install pytheos periodictable qdarkstyle pyfai==0.15.0 pyopencl --user
     ```
 
 
@@ -99,6 +99,16 @@ A few useful commands for customization.
 2. To see what is installed through pip.
     ```
     pip freeze
+    ```
+
+3. To install specific version for pip.
+    ```
+    pip install your_package==0.10.10 --user
+    ```
+
+4. To install specific version for conda.
+    ```
+    conda install your_package=0.10.10
     ```
 
 (2019/02/15) We noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.
