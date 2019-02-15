@@ -75,10 +75,12 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 3. Run the following line.
 
     ```
-    pip install pytheos periodictable qdarkstyle pyfai pyopencl
+    pip install pytheos periodictable qdarkstyle pyfai==0.15.0 pyopencl
     ```
     (2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`  
     (2018/03/07) The issue above still not resolved.
+    (2019/02/14) Do not upgrade pyfai, if you have old dpp files.  The dpp is version dependent particularly for pyfai.  This is a nasty problem.  I should address this better in the future.
+
 
 4. Run the following line.
 
