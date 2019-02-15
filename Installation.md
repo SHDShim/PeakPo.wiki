@@ -118,6 +118,8 @@ Here is a simple fix.  Basically we want the window size fixed.  Go and open ./p
 ```
 #MainWindow.resize(QtCore.QSize(sizeObject.width()-50, sizeObject.height()-50)) #931, 750
 MainWindow.setFixedSize(QtCore.QSize(sizeObject.width()-50, sizeObject.height()-50)) #931, 750
+#MainWindow.setMinimumSize(QtCore.QSize(10, 750)) #0, 750
+#MainWindow.setMaximumSize(QtCore.QSize(16777215, 16777215))
 ```
 
 
