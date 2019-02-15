@@ -1,31 +1,5 @@
 The best way to run `PeakPo` is to install `Python` and run with it. We also provide executables (see [install without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)), but they could be slower.
 
-## Some tips for problems
-
-A few useful commands for customization.
-
-1. To see what is installed in your conda environment.
-    ```
-    conda list
-    ```
-
-2. To see what is installed through pip.
-    ```
-    pip freeze
-    ```
-
-(2019/02/15) We noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.
-
-(2019/02/14) Do not upgrade pyfai and Stick with version 0.15.0, if you have old dpp files.  The dpp is version dependent particularly for pyfai.  This is a nasty problem.  I should address this better in the future.  
-
-```
-pip install pyfai==0.15.0 --user
-```
-
-(2018/03/07) The issue below still not resolved.  
-
-(2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`  
-
 ## Install Python
 
 We recommend to install [Anaconda distribution of Python](https://www.continuum.io/downloads), which is free for academic use. Download Python version 3.6 for your OS.
@@ -112,3 +86,29 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
     ```
 
 You are ready to run `PeakPo`.
+
+## Some tips for problems
+
+A few useful commands for customization.
+
+1. To see what is installed in your conda environment.
+    ```
+    conda list
+    ```
+
+2. To see what is installed through pip.
+    ```
+    pip freeze
+    ```
+
+(2019/02/15) We noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.
+
+(2019/02/14) Do not upgrade pyfai and Stick with version 0.15.0, if you have old dpp files.  The dpp is version dependent particularly for pyfai.  This is a nasty problem.  I should address this better in the future.  
+
+```
+pip install pyfai==0.15.0 --user
+```
+
+(2018/03/07) The issue below still not resolved.  
+
+(2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`  
