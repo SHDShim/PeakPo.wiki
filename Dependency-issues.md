@@ -1,6 +1,6 @@
 ## Problems and fixes
 
-2019/02/15   
+### 2019/02/15   
 * For version 7.7.20, it appears that some MacOS 10.14 has issues that creates the following error.  This error seems to cause crash for the resize and change colors etc.  This website (https://github.com/sqweek/dialog/issues/24) basically said this is on Apple's side, so we just have to wait.  
 
 * However, if you use the `yml` file provided with the package (see the installation instruction) to make a conda environment for `PeakPo`, you will not have this problem.
@@ -9,7 +9,7 @@
 objc[47008]: Class FIFinderSyncExtensionHost is implemented in both /System/Library/PrivateFrameworks/FinderKit.framework/Versions/A/FinderKit (0x7fff9f905210) and /System/Library/PrivateFrameworks/FileProvider.framework/OverrideBundles/FinderSyncCollaborationFileProviderOverride.bundle/Contents/MacOS/FinderSyncCollaborationFileProviderOverride (0x12db19dc8). One of the two will be used. Which one is undefined.
 ```
 
-* 2019/02/14
+2019/02/14
 
 * For version 7.7.20, we noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.  
 
