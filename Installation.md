@@ -41,11 +41,19 @@ cd [some_location]/peakpo_7_7_20/environments
 ls
 ``` 
 
+
 3. Create an environment for `PeakPo`. 
 
 ```
 conda env create -f [environment_filename].yml
 ```
+
+For example, run the following in the command line at the `environments` folder.
+
+```
+conda env create -f pkpo-7.7.21-macosx-14.10.3-slim.yml
+```
+
 
 You are ready to run `PeakPo`.
 
@@ -110,4 +118,3 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     ```
 
 You are ready to run `PeakPo`.
-
