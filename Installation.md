@@ -111,32 +111,3 @@ A few useful commands for customization.
     conda install your_package=0.10.10
     ```
 
-## Problems and fixes
-
-(2019/02/15) It appears that some MacOS 10.14 has issues that creates the following error.  This error seems to cause crash for the resize and change colors etc.  This website (https://github.com/sqweek/dialog/issues/24) basically said this is Apple's side, so we just have to wait.
-
-```
-objc[47008]: Class FIFinderSyncExtensionHost is implemented in both /System/Library/PrivateFrameworks/FinderKit.framework/Versions/A/FinderKit (0x7fff9f905210) and /System/Library/PrivateFrameworks/FileProvider.framework/OverrideBundles/FinderSyncCollaborationFileProviderOverride.bundle/Contents/MacOS/FinderSyncCollaborationFileProviderOverride (0x12db19dc8). One of the two will be used. Which one is undefined.
-```
-
-(2019/02/15) We noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.
-
-Here is a simple fix.  Basically we want the window size fixed.  Go and open ./peakpo/view/qtd.py.  Make the following change in line 18.
-
-```
-#MainWindow.resize(QtCore.QSize(sizeObject.width()-50, sizeObject.height()-50)) #931, 750
-MainWindow.setFixedSize(QtCore.QSize(sizeObject.width()-50, sizeObject.height()-50)) #931, 750
-#MainWindow.setMinimumSize(QtCore.QSize(10, 750)) #0, 750
-#MainWindow.setMaximumSize(QtCore.QSize(16777215, 16777215))
-```
-
-
-(2019/02/14) Do not upgrade pyfai and Stick with version 0.15.0, if you have old dpp files.  The dpp is version dependent particularly for pyfai.  This is a nasty problem.  I should address this better in the future.  
-
-```
-pip install pyfai==0.15.0 --user
-```
-
-(2018/03/07) The issue below still not resolved.  
-
-(2017/09/16) Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`  
