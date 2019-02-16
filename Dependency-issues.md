@@ -6,7 +6,10 @@
 * However, if you use the `yml` file provided with the package (see the installation instruction) to make a conda environment for `PeakPo`, you will not have this problem.
 
 ```
-objc[47008]: Class FIFinderSyncExtensionHost is implemented in both /System/Library/PrivateFrameworks/FinderKit.framework/Versions/A/FinderKit (0x7fff9f905210) and /System/Library/PrivateFrameworks/FileProvider.framework/OverrideBundles/FinderSyncCollaborationFileProviderOverride.bundle/Contents/MacOS/FinderSyncCollaborationFileProviderOverride (0x12db19dc8). One of the two will be used. Which one is undefined.
+objc[47008]: Class FIFinderSyncExtensionHost is implemented in both
+/System/Library/PrivateFrameworks/FinderKit.framework/Versions/A/FinderKit (0x7fff9f905210) and 
+/System/Library/PrivateFrameworks/FileProvider.framework/OverrideBundles/FinderSyncCollaborationFileProviderOverride.bundle/Contents/MacOS/FinderSyncCollaborationFileProviderOverride (0x12db19dc8). 
+One of the two will be used. Which one is undefined.
 ```
 
 #### 2019/02/14
