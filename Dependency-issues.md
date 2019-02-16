@@ -88,3 +88,17 @@ or
 ```
 pip uninstall package_name
 ```
+
+#### Create an environment from a `yml` file
+
+```
+conda env create -f environment.yml
+```
+
+#### Create a `yml` file for duplicating environment setup
+
+```
+conda env export > environment.yml
+```
+
+You may edit environment.yml file to change name of the environment and the version restrictions for modules.
