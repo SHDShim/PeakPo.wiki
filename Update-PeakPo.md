@@ -2,7 +2,7 @@ We update `PeakPo` occasionally (or quite frequently particularly during Shim gr
 
 ## Simple way
 
-1. Open Terminal.app and go to the folder you want to install `PeakPo`.  I would recommend to maintain multiple versions as they do not take much space.  I would make '~/Python/PeakPo/version_7_7_8' for example.
+1. Open Terminal.app and go to the folder you want to install `PeakPo`.  I would recommend to maintain multiple versions as they do not take much space.  I would make '~/Python/PeakPo/version_7_7_21' for example.
 
 2. Run the following command.  Don't forget to put a period separated from a space in the following command.
 
