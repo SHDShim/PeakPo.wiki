@@ -24,7 +24,7 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 2.  Under a folder you want to install `PeakPo`, unzip the downloaded file.
 
-## Create a conda environment for PeakPo using yml file
+## Create a conda environment for PeakPo using yml file -- Recommended
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
@@ -50,7 +50,7 @@ conda env create -f [environment_filename].yml
 You are ready to run `PeakPo`.
 
 
-## Create a conda environment for PeakPo
+## Create a conda environment for PeakPo manually -- For experts
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
