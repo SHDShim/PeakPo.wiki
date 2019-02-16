@@ -43,4 +43,30 @@ pip install pyfai==0.15.0 --user
 
 #### 2017/09/16  
 
-* Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`.    
+* Do not use `conda` to install `pyfai`.  I had an error for `conda install -c cprescher pyfai`.   
+
+
+
+## Some useful commands to remember 
+
+A few useful commands for customization.
+
+#### To see what is installed in your conda environment.
+    ```
+    conda list
+    ```
+
+#### To see what is installed through pip.
+    ```
+    pip freeze
+    ```
+
+#### To install specific version for pip.
+    ```
+    pip install your_package==0.10.10 --user
+    ```
+
+#### To install specific version for conda.
+    ```
+    conda install your_package=0.10.10
+    ``` 
