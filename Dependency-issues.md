@@ -12,6 +12,19 @@ objc[47008]: Class FIFinderSyncExtensionHost is implemented in both
 One of the two will be used. Which one is undefined.
 ```
 
+* For version 7.7.20 or higher, do not try to fix the problem below.  Just live with it for now.  It is not harmful.  If you update h5py, it will break your environment and PeakPo will not work.
+
+```
+/Users/DanShim/anaconda/envs/peakpo7720/lib/python3.6/site-packages/h5py/__init__.py:34: FutureWarning: Conversion of the second argument of issubdtype from `float` to `np.floating` is deprecated. 
+In future, it will be treated as `np.float64 == np.dtype(float).type`. from ._conv import register_converters as _register_converters
+```
+
+* For version 7.7.20, ignore the warning below.  It is because of Mojave, if you use macOS.  There is nothing we can do for now.  It is not harmful at the moment.
+
+```
+WARNING:pyFAI.opencl.common:Unable to import pyOpenCl. Please install it from: http://pypi.python.org/pypi/pyopencl
+```
+
 #### 2019/02/14
 
 * For version 7.7.20, we noticed segfault 11 error for three MacOS machines with different OS versions so far when the main window is resized.  I have a customized version to get around this problem.  It could be related to recent updates as other old installations are fine.  
