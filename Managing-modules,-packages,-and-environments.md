@@ -1,4 +1,4 @@
-## Some useful commands to remember for managing environment
+## Some useful commands
 
 A few useful commands for customization.
 
