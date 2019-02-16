@@ -57,20 +57,34 @@ A few useful commands for customization.
 conda list
 ```
 
-#### To see a list of modules installed through pip.
+or
 
 ```
 pip freeze
 ```
 
-#### To install a specific version of a module for pip.
+Note that `conda list` also shows modules installed with `pip`.
+
+#### To install a specific version of a module
 
 ```
 pip install your_package==0.10.10 --user
 ```
 
-#### To install a specific version of a module for conda.
+or
 
 ```
 conda install your_package=0.10.10
 ``` 
+
+#### To remove a package
+
+```
+conda remove package_name
+```
+
+or 
+
+```
+pip uninstall package_name
+```
