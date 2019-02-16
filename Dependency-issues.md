@@ -95,7 +95,7 @@ pip uninstall package_name
 conda env create -f environment.yml
 ```
 
-#### Create a `yml` file for duplicating environment setup
+#### Create a `yml` file from current environment for duplicating environment setup
 
 ```
 conda env export > environment.yml
