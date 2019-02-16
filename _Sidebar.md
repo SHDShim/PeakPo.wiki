@@ -6,7 +6,8 @@
 [Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
-[Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)
+[Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)  
+[Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
 ### Introduction  
 [Data types and functions](https://github.com/SHDShim/PeakPo/wiki/Data-types-and-functions)  
