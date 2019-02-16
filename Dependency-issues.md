@@ -105,3 +105,15 @@ conda env export > environment.yml
 ```
 
 You may edit environment.yml file to change name of the environment and the version restrictions for modules.
+
+#### Force pip install
+
+```
+pip install <packagename> --upgrade --no-deps --force-reinstall --user
+```
+
+#### Force recompile pip
+
+```
+pip install <packagename> --user --force-reinstall --ignore-installed --no-binary :all: 
+```
