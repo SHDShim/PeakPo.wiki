@@ -51,22 +51,26 @@ pip install pyfai==0.15.0 --user
 
 A few useful commands for customization.
 
-#### To see what is installed in your conda environment.
-    ```
-    conda list
-    ```
+#### To see a list of modules installed in your conda environment.
 
-#### To see what is installed through pip.
-    ```
-    pip freeze
-    ```
+```
+conda list
+```
 
-#### To install specific version for pip.
-    ```
-    pip install your_package==0.10.10 --user
-    ```
+#### To see a list of modules installed through pip.
 
-#### To install specific version for conda.
-    ```
-    conda install your_package=0.10.10
-    ``` 
+```
+pip freeze
+```
+
+#### To install a specific version of a module for pip.
+
+```
+pip install your_package==0.10.10 --user
+```
+
+#### To install a specific version of a module for conda.
+
+```
+conda install your_package=0.10.10
+``` 
