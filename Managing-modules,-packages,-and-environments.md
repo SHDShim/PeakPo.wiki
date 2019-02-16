@@ -19,37 +19,37 @@ Note that `conda list` also shows modules installed with `pip`.
 #### To install a specific version of a module
 
 ```
-pip install your_package==0.10.10 --user
+pip install [your_package]==0.10.10 --user
 ```
 
 or
 
 ```
-conda install your_package=0.10.10
+conda install [your_package]=0.10.10
 ``` 
 
 #### To remove a package
 
 ```
-conda remove package_name
+conda remove [package_name]
 ```
 
 or 
 
 ```
-pip uninstall package_name
+pip uninstall [package_name]
 ```
 
 #### Create an environment from a `yml` file
 
 ```
-conda env create -f environment.yml
+conda env create -f [file_name].yml
 ```
 
 #### Create a `yml` file from current environment for duplicating environment setup
 
 ```
-conda env export > environment.yml
+conda env export > [file_name].yml
 ```
 
 You may edit environment.yml file to change name of the environment and the version restrictions for modules.
@@ -57,11 +57,11 @@ You may edit environment.yml file to change name of the environment and the vers
 #### Force pip install
 
 ```
-pip install <packagename> --upgrade --no-deps --force-reinstall --user
+pip install [packagename] --upgrade --no-deps --force-reinstall --user
 ```
 
 #### Force recompile pip
 
 ```
-pip install <packagename> --user --force-reinstall --ignore-installed --no-binary :all: 
+pip install [packagename] --user --force-reinstall --ignore-installed --no-binary :all: 
 ```
