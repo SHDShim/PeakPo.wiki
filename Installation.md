@@ -87,27 +87,4 @@ Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 
 You are ready to run `PeakPo`.
 
-## Some tips for problems
-
-A few useful commands for customization.
-
-1. To see what is installed in your conda environment.
-    ```
-    conda list
-    ```
-
-2. To see what is installed through pip.
-    ```
-    pip freeze
-    ```
-
-3. To install specific version for pip.
-    ```
-    pip install your_package==0.10.10 --user
-    ```
-
-4. To install specific version for conda.
-    ```
-    conda install your_package=0.10.10
-    ```
 
