@@ -2,15 +2,19 @@
 
 1. Open `Terminal.app` or `Anaconda Prompt`.
 
-2. Activate the environment for PeakPo, for example, py36pkpo.
+2. Activate the environment for PeakPo:
 
     ```
-    conda activate py36pkpo
+    conda activate [peakpo_environment]
     ```
 
 ## Run PeakPo
 
-1. Change directory to the `peakpo` folder.  If you installed `PeakPo` in `/MyFolder/PeakPo-7.7.16/`, for example, navigate to the folder and then find subfolder `peakpo` in `Terminal.app` or `Anaconda Prompt`.  In other words, you should be in `/MyFolder/PeakPo-7.7.16/peakpo/`.
+1. Go to the `peakpo` folder.  
+
+    ```
+    cd [peakpo_folder]/peakpo
+    ```
 
 2. Run:
 
@@ -28,7 +32,13 @@
 
 1. Find the `peakpo.command` file in the `PeakPo-v7` folder, and copy and paste the file in your applications folder.
 
-2. Open the `peakpo.command` file in a text editor and check if the paths in the file matches with your folder structures. 
+2. Open the `peakpo.command` file in a text editor and type the following three lines.
+
+    ```
+    conda activate [peakpo_environment]
+    cd [peakpo_folder]/peakpo
+    python -m peakpo
+    ```
 
 3. Double click the file and you will see `PeakPo` running.
 
@@ -39,5 +49,3 @@
     ```
 
 Now try step 3 again.  It should work.
-
-The `peakpo.command` file assumes that you have `PeakPo` in `~/Python/PeakPo-v7/peakpo`.  If not, you should either move `PeakPo` in the same path or you should modify the second line of the `peakpo.command` script.
