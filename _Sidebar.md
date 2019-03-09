@@ -3,7 +3,7 @@
 
 ### Setup  
 [Quick Installation](https://github.com/SHDShim/peakpo/wiki/Installation)  
-[Expert Installation]()  
+[Expert Installation](https://github.com/SHDShim/PeakPo/wiki/Installation-for-experts)  
 [Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
