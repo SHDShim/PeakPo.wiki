@@ -2,18 +2,10 @@
 
 1. Open `Terminal.app` or `Anaconda Prompt`.
 
-2. Activate the `py36pkpo` environment.
-
-    For Mac and Linux:
+2. Activate the environment for PeakPo, for example, py36pkpo.
 
     ```
-    source activate py36pkpo
-    ```
-
-    For Windows:
-
-    ```
-    activate py36pkpo
+    conda activate py36pkpo
     ```
 
 ## Run PeakPo
