@@ -2,7 +2,8 @@
 [Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)
 
 ### Setup  
-[Install PeakPo with Python](https://github.com/SHDShim/peakpo/wiki/Installation)  
+[Quick Installation](https://github.com/SHDShim/peakpo/wiki/Installation)  
+[Expert Installation]()  
 [Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
 [Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
