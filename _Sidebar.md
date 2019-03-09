@@ -1,14 +1,18 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
 [Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)
 
-### Setup  
+### Installation  
 [Quick Installation](https://github.com/SHDShim/peakpo/wiki/Installation)  
 [Expert Installation](https://github.com/SHDShim/PeakPo/wiki/Installation-for-experts)  
+[Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)  
 [Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
-[Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
-[Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)  
 [Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
+
+### How to run PeakPo
+
+[Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
+
 
 ### Introduction  
 [Data types and functions](https://github.com/SHDShim/PeakPo/wiki/Data-types-and-functions)  
