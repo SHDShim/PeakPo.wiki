@@ -6,11 +6,23 @@ We recommend to install [Anaconda distribution of Python](https://www.continuum.
 
 ## Download PeakPo
 
-1. Make a folder to install `PeakPo`, such as `peakpo-[version_number]`.
+1. Open Terminal.app or anaconda prompt.
 
-2. Open a terminal and navigate to the folder.
+2. Go to a folder to install peakpo files.
 
-3. In the terminal window, copy, paste, and hit the `return` key for the line below.
+    ```
+    cd [path_for_peakpo_folder]
+    ```
+
+3. Make a folder to install `PeakPo`:
+
+    ```
+    mkdir [peakpo-version_number]
+
+    cd [peakpo-version_number]
+    ```
+
+4. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
     ```
     git clone https://github.com/SHDShim/PeakPo .
@@ -24,26 +36,25 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 1. Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).  
 
-2. Go to the `peakpo-[version_number]/environments` folder for `yml` files.
+2. Go to the `[peakpo-version_number]/environments` folder for `yml` files.
 
-```
-cd [some_location]/peakpo-[version_number]/environments
+    ```
+    cd [some_location]/[peakpo-version_number]/environments
 
-ls
-``` 
+    ls
+    ``` 
 
 
 3. Create an environment for `PeakPo`. 
 
-```
-conda env create -f [environment_filename].yml
-```
+    ```
+    conda env create -f [environment_filename].yml
+    ```
 
-For example, run the following in the command line at the `environments` folder.
+    For example, run the following in the command line at the `environments` folder.
 
-```
-conda env create -f pkpo-7.7.21-macosx-14.10.3.yml
-```
-
+    ```
+    conda env create -f pkpo-7.7.21-macosx-14.10.3.yml
+    ```
 
 You are ready to run `PeakPo`.
