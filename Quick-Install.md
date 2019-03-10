@@ -6,13 +6,16 @@ We recommend to install Anaconda or Miniconda distribution of python from [here]
 
 ## Download PeakPo
 
-1. Open Terminal.app or anaconda prompt.
+1. Open `Terminal` (MacOS or Linux) or `Anaconda Prompt` (Windows).
 
-2. Go to a folder to install peakpo files.
+2. Go to a folder where you will install the `PeakPo` files.
 
     ```
     cd [path_for_peakpo_folder]
     ```
+
+    For example, [path_for_peakpo_folder] can be: `home/python/`
+
 
 3. Make a folder to install `PeakPo`:
 
@@ -22,6 +25,8 @@ We recommend to install Anaconda or Miniconda distribution of python from [here]
     cd [peakpo-version_number]
     ```
 
+    For example, [peakpo-version_number] can be peakpo-7.7.22.
+
 4. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
     ```
@@ -30,11 +35,11 @@ We recommend to install Anaconda or Miniconda distribution of python from [here]
 
     (Note) Don't forget the period at the end of the line above.
 
-## Create a conda environment for PeakPo using yml file -- Recommended
+## Create a conda environment for PeakPo
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
-1. Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).  
+1. Open `Terminal` (MacOS or Linux) or `Anaconda Prompt` (Windows).  
 
 2. Go to the `[peakpo-version_number]/environments` folder for `yml` files.
 
@@ -45,16 +50,10 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     ``` 
 
 
-3. Create an environment for `PeakPo`. 
+3. Create an environment for `PeakPo` by: 
 
     ```
     conda env create -f [environment_filename].yml
-    ```
-
-    For example, run the following in the command line at the `environments` folder.
-
-    ```
-    conda env create -f pkpo-7.7.21-macosx-14.10.3.yml
     ```
 
 You are ready to run `PeakPo`.
