@@ -48,14 +48,14 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 6. Install some necessary packages
 
     ```
-    pip install pytheos periodictable qdarkstyle pyfai==0.15.0 pyopencl --user
+    pip install pytheos periodictable qdarkstyle --user
     ```
 
 
 7. Install some necessary packages
 
     ```
-    conda install lmfit uncertainties dill pymatgen
+    conda install lmfit uncertainties dill pymatgen pyfai fabio
     ```
 
 You are ready to run `PeakPo`.
