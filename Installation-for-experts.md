@@ -1,5 +1,5 @@
 
-## Create a conda environment for PeakPo manually -- For experts
+## Create a conda environment for PeakPo manually
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
