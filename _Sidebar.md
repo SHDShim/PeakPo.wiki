@@ -1,5 +1,5 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
-[Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)
+[Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
 
 ### Installation  
