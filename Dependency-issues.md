@@ -1,5 +1,15 @@
 ## Problems and fixes
 
+#### 2019/03/11
+* I found that the updated versions of pyFAI, fabio, qdarkstyle, pyqt5 (version 5.9) all fine with PeakPo.  However, `dill` is a huge problem now.  If you have a lot of `dpp` files saved previously, please stay with dill version 0.2.6.  For example, if you update your dill to 0.2.8.2, you won't be able to read old `dpp` files made with `dill 0.2.6.`.
+
+* To get around this problem you can create two environments: one with dill 0.2.6 and the other with dill 0.2.8.0 and the switch between these two depending on dpp version.  A useful command for this is:
+
+```
+conda install dill==0.2.6 # This forces installation of particular version in your conda environment.
+```
+
+
 #### 2019/02/15   
 * For version 7.7.20, it appears that some MacOS 10.14 has issues that creates the following error.  This error seems to cause crash for the resize and change colors etc.  This website (https://github.com/sqweek/dialog/issues/24) basically said this is on Apple's side, so we just have to wait.  
 
