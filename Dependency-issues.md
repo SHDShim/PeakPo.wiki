@@ -1,5 +1,9 @@
 ## Problems and fixes
 
+#### 2019/04/12
+
+* The `dpp` compatibility issue is likely from `pyfai`, not `dill`.
+
 #### 2019/03/11
 
 * Versions of `dill`, `pyfai`, and `fabio` are problem for now.  
