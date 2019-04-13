@@ -2,7 +2,17 @@
 
 #### 2019/04/12
 
-* The `dpp` compatibility issue is likely from `pyfai`, not `dill`.
+* The `dpp` compatibility issue is from `pyfai`.  `pyfai` has a change between version 0.15.0 and 0.17.0, which makes the problem.  So if you have an old `dpp` you cannot read, do the following.
+
+```
+conda create --name <env-name-for-old-pyfai> --clone <your-current-peakpo-environment-name>
+
+conda activate <env-name-for-old-pyfai>
+
+conda install pyfai==0.15
+```
+
+* In conclusion, you just need to have two environments, one with `pyfai 0.15.0` and the other with `pyfai 0.17.0` or higher.
 
 #### 2019/03/11
 
