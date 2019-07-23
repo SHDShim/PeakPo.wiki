@@ -49,7 +49,7 @@ conda env create -f [file_name].yml
 #### Create a `yml` file from current environment for duplicating environment setup
 
 ```
-conda env export > [file_name].yml
+conda env export --no-builds > [file_name].yml
 ```
 
 You may edit environment.yml file to change name of the environment and the version restrictions for modules.
