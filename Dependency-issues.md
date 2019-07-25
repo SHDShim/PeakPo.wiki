@@ -3,9 +3,10 @@
 #### 2019/07/22
 
 * Some combination of incompatible variants found for the conda environment for PeakPo
-  * found from Huawei Chen's version (very old): `dill` 0.2.8.2, `pyfai` 0.14.2, `fabio` 0.4.0, I will call it `peakpo2017`.
-  * found from Shim (env=`peakpo7721`): `dill` 0.2.6, `pyfai` 0.14.2, `fabio` 0.4.0, I will call it `peakpo2018`.  
-  * found from Shim (env=`peakpo7721-new`): `dill` 0.2.9, `pyfai` 0.17.0, `fabio` 0.8.0, I will call it `peakpo2019`. 
+  * found from Huawei Chen's version (very old): `dill` 0.2.8.2, `pyfai` 0.14.2, I will call it `peakpo2017`.
+  * found from Shim (env=`peakpo7721`): `dill` 0.2.6, `pyfai` 0.14.2, I will call it `peakpo2018`.  
+  * found from Shim (env=`peakpo7721-new`): `dill` 0.2.9, `pyfai` 0.17.0, I will call it `peakpo2019`.  
+  * `fabio` version does not seem to matter.
 
 
 * Seg fault 11 issue in Mac
