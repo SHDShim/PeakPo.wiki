@@ -1,5 +1,19 @@
 ## Problems and fixes
 
+#### 2019/07/22
+
+* Some combination of incompatible variants found for the conda environment for PeakPo
+  * found from Huawei Chen's version (very old): `dill` 0.2.8.2, `pyfai` 0.14.2, `fabio` 0.4.0, I will call it `peakpo2017`.
+  * found from Shim (env=`peakpo7721`): `dill` 0.2.6, `pyfai` 0.14.2, `fabio` 0.4.0, I will call it `peakpo2018`.  
+  * found from Shim (env=`peakpo7721-new`): `dill` 0.2.9, `pyfai` 0.17.0, `fabio` 0.8.0, I will call it `peakpo2019`. 
+
+
+* Seg fault 11 issue in Mac
+
+  * `qdarkstyle` causes crash if version is higher than: 2.7  
+  * `pyqt` should be version 5.6.0, not higher  
+  * `qt` should be version 5.6.2, not higher
+
 #### 2019/04/12
 
 * The `dpp` compatibility issue is from `pyfai`.  `pyfai` has a change between version 0.15.0 and 0.17.0, which makes the problem.  So if you have an old `dpp` you cannot read, do the following.
