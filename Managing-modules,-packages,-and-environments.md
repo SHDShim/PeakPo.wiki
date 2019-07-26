@@ -52,6 +52,12 @@ conda env create -f [file_name].yml
 conda env export --no-builds > [file_name].yml
 ```
 
+#### Remove an environment
+
+```
+conda remove --name [env_name] --all
+```
+
 You may edit environment.yml file to change name of the environment and the version restrictions for modules.
 
 #### Force pip install
