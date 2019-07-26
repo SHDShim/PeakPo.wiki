@@ -5,7 +5,7 @@
 * Some combination of incompatible variants found for the conda environment for PeakPo
   * found from Huawei Chen's version (very old): `dill` 0.2.8.2, `pyfai` 0.14.2, I will call it `peakpo2017`.
   * found from Shim (env=`peakpo7721`): `dill` 0.2.6, `pyfai` 0.14.2, I will call it `peakpo2018`.  
-  * found from Shim (env=`peakpo7721-new`): `dill` 0.2.9, `pyfai` 0.17.0, I will call it `peakpo2019`.  
+  * found from Shim (env=`peakpo7721-new`): `dill` 0.2.9 or later, `pyfai` 0.17.0 or later, I will call it `peakpo2019`.  
   * `fabio` version does not seem to matter.
 
 * To enable `PeakPo` dpp files in `jupyter`, I need to have `pyzmq` version higher than 17 and `tornado` higher than 5.  This is not compatible with `PyQt` requirement for `PeakPo`.  So I will create `j-peakpo201x` environments for those. 
