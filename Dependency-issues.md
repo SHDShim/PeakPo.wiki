@@ -2,7 +2,8 @@
 
 #### 2019/07/23
 
-* `matplotlib 3.1` seems to break down the helvetica font support for pdf output.
+* `matplotlib 3.1` seems to break down the helvetica font support for pdf output.  
+  * I found a solution for this.  This is because of the problem in `~/.matplotlib/fontlist-310.json`.  Make sure the folder under `./matplotlib/mpl-data/fonts/ttf` is linked to Helvetica font information in the json file.
 
 #### 2019/07/22
 
