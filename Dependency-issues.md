@@ -8,6 +8,8 @@
   * found from Shim (env=`peakpo7721-new`): `dill` 0.2.9, `pyfai` 0.17.0, I will call it `peakpo2019`.  
   * `fabio` version does not seem to matter.
 
+* To enable `PeakPo` dpp files in `jupyter`, I need to have `pyzmq` version higher than 17 and `tornado` higher than 5.  This is not compatible with `PyQt` requirement for `PeakPo`.  So I will create `j-peakpo201x` environments for those. 
+
 
 * Seg fault 11 issue in Mac
 
