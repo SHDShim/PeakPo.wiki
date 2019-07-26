@@ -1,5 +1,9 @@
 ## Problems and fixes
 
+#### 2019/07/23
+
+* `matplotlib 3.1` seems to break down the helvetica font support for pdf output.
+
 #### 2019/07/22
 
 * Some combination of incompatible variants found for the conda environment for PeakPo
