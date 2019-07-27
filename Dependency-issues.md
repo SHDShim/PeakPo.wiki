@@ -5,6 +5,8 @@
 * `matplotlib 3.1` seems to break down the helvetica font support for pdf output.  
   * I found a solution for this.  This is because of the problem in `~/.matplotlib/fontlist-310.json`.  Make sure the folder under `./matplotlib/mpl-data/fonts/ttf` is linked to Helvetica font information in the json file.
 
+* `numpy 1.6.x` seems to have problem in mac installation.  I had to install using `pip` when it does not work.
+
 #### 2019/07/22
 
 * Some combination of incompatible variants found for the conda environment for PeakPo
@@ -19,8 +21,8 @@
 * Seg fault 11 issue in Mac
 
   * `qdarkstyle` causes crash if version is higher than: 2.7  
-  * `pyqt` should be version 5.6.0, not higher  
-  * `qt` should be version 5.6.2, not higher
+  * `pyqt` should be version 5.6.0, not higher.  
+  * `qt` should be version 5.6.2, not higher.
 
 #### 2019/04/12
 
