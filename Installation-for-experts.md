@@ -27,7 +27,6 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
     ```
     conda install pyqt=5.6.0 
-    conda install qdarkstyle=2.3
     conda install matplotlib uncertainties pymatgen 
     conda install lmfit periodictable fabio xlwt
     conda install pyfai dill 
@@ -37,6 +36,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
     ```
     pip install pytheos --user
+    pip install qdarkstyle==2.3.1 --user
     ```
 
 
