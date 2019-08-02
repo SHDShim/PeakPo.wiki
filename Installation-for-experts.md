@@ -13,6 +13,8 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     conda create --name py36pkpo python=3.6.5
     ```
 
+* python < 3.5 does not work with `pymatgen`
+
 3. Switch to the environment:
 
     ```
