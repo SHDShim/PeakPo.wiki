@@ -7,10 +7,10 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 1. Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
 
-2. Create a `conda` environment for `PeakPo`, for example `py36pkpo`:
+2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
     ```
-    conda create --name py36pkpo python=3.6.6
+    conda create --name pkpo python=3.6.6
     ```
 
 * python < 3.5 does not work with `pymatgen`
@@ -18,7 +18,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 3. Switch to the environment:
 
     ```
-    conda activate py36pkpo
+    conda activate pkpo
     ```
 
     __(Warning)__ Versions between 7.7.10 and 7.7.19, `PeakPo` works only with matplotlib version = 2.1 and pyqt5.  In this case you should do: `conda install matplotlib=2.1`
@@ -27,35 +27,38 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 5. Install some necessary packages
 
+    (a) for mac osx
+
     ```
-    conda install pyqt=5.6.0 
-    conda install tk=8.6.7 #only for mac osx
-    conda install matplotlib uncertainties pymatgen
-    conda install lmfit periodictable fabio xlwt qdarkstyle
+    conda install tk=8.6.7
     ```
 
-* If you have `dpp` files made in 2017 or before (pkpo2017):
+    (b) for all os's
+
+    ````
+    conda install pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle
+    ```
+
+    (c1) If you have `dpp` files made in 2017 or before (pkpo2017):
     ```
     conda install pyfai=0.14.2 dill=0.2.8.2
     ```
 
-* If you have `dpp` files made in 2018 (pkpo2018):
+    (c2) If you have `dpp` files made in 2018 (pkpo2018):
     ```
     conda install pyfai=0.14.2 dill=0.2.6
     ```
 
-* If you have `dpp` files made in 2019 or later (pkpo2019):
+    (c3) If you have `dpp` files made in 2019 or later (pkpo2019):
     ```
     conda install pyfai dill
     ```
 
-6. Install some necessary packages
+    (d) for all os's
 
     ```
     pip install pytheos --user
     ```
-
-
 
 You are ready to run `PeakPo`.
 
