@@ -40,16 +40,19 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     ```
 
     (c1) If you have `dpp` files made in 2017 or before (pkpo2017):
+
     ```
     conda install pyfai=0.14.2 dill=0.2.8.2
     ```
 
     (c2) If you have `dpp` files made in 2018 (pkpo2018):
+
     ```
     conda install pyfai=0.14.2 dill=0.2.6
     ```
 
     (c3) If you have `dpp` files made in 2019 or later (pkpo2019):
+
     ```
     conda install pyfai dill
     ```
