@@ -28,8 +28,8 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 5. Install some necessary packages
 
     ```
-    conda install tk=8.6.7
     conda install pyqt=5.6.0 
+    conda install tk=8.6.7 #only for mac osx
     conda install matplotlib uncertainties pymatgen 
     conda install lmfit periodictable fabio xlwt
     conda install pyfai dill 
