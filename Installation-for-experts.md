@@ -30,16 +30,29 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     ```
     conda install pyqt=5.6.0 
     conda install tk=8.6.7 #only for mac osx
-    conda install matplotlib uncertainties pymatgen 
-    conda install lmfit periodictable fabio xlwt
-    conda install pyfai dill 
+    conda install matplotlib uncertainties pymatgen
+    conda install lmfit periodictable fabio xlwt qdarkstyle
+    ```
+
+* If you have `dpp` files made in 2017 or before (pkpo2017):
+    ```
+    conda install pyfai=0.14.2 dill=0.2.8.2
+    ```
+
+* If you have `dpp` files made in 2018 (pkpo2018):
+    ```
+    conda install pyfai=0.14.2 dill=0.2.6
+    ```
+
+* If you have `dpp` files made in 2019 or later (pkpo2019):
+    ```
+    conda install pyfai dill
     ```
 
 6. Install some necessary packages
 
     ```
     pip install pytheos --user
-    pip install qdarkstyle==2.3.1 --user
     ```
 
 
