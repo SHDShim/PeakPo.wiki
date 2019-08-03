@@ -9,8 +9,16 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
+    (a) For macos (because of the segmentation fault 11 found for `tk > 8.6.7`.
+
     ```
     conda create --name pkpo python=3.6.6
+    ```
+
+    (b) For windows or linux:
+
+    ```
+    conda create --name pkpo python=3
     ```
 
 * python < 3.5 does not work with `pymatgen`
