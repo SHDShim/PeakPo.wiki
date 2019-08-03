@@ -35,7 +35,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
     (b) for all os's
 
-    ````
+    ```
     conda install pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle
     ```
 
