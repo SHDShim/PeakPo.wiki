@@ -1,3 +1,9 @@
+### 2019/08/01, version 7.7.24:
+
+* Fix long-standing Jlist ordering issue.
+
+* Complete compact conda env setups for macos.
+
 ### 2018/05/13, version 7.7.20a:
 
 * First version with matplotlib 2.2 support.
