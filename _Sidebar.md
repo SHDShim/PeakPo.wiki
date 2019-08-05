@@ -1,6 +1,7 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
 [Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
+[FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
 
 ### Installation  
 [Quick Installation](https://github.com/SHDShim/PeakPo/wiki/Quick-Install)  
@@ -46,6 +47,3 @@
 
 ### Analysis results  
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
-
-### Others  
-[FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
