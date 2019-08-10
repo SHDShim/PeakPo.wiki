@@ -1,5 +1,9 @@
 ## Problems and fixes
 
+#### 2019/08/10
+
+* Segmentation fault 11 issue by resizing the window come from `tk`.  I tested up to version 8.6.8 and they are all fine.  The problem comes from version 8.6.9.
+
 #### 2019/07/23
 
 * `matplotlib 3.1` seems to break down the helvetica font support for pdf output.  
