@@ -9,7 +9,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
-    (a) For macos (because of the segmentation fault 11 found for `tk > 8.6.7`.
+    (a) For macos (because of the segmentation fault 11 found for `tk == 8.6.9`.
 
     ```
     conda create --name pkpo python=3.6.6
@@ -35,10 +35,10 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 5. Install some necessary packages
 
-    (a) for mac osx
+    (a) for mac osx only
 
     ```
-    conda install tk=8.6.7
+    conda install tk=8.6.8
     ```
 
     (b) for all os's
