@@ -1,5 +1,3 @@
-## Some useful commands
-
 A few useful commands for customization.
 
 #### To see a list of modules installed in your conda environment.
