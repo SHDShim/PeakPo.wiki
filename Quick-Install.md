@@ -1,5 +1,3 @@
-The best way to run `PeakPo` is to install `Python` and run with it. 
-
 ## Install Anaconda Python
 
 We recommend to install Anaconda or Miniconda distribution of python from [here](https://www.anaconda.com).
@@ -14,7 +12,7 @@ We recommend to install Anaconda or Miniconda distribution of python from [here]
     cd [path_for_peakpo_folder]
     ```
 
-    For example, [path_for_peakpo_folder] can be: `home/python/`
+    For example, [path_for_peakpo_folder] can be: `home/Desktop/`
 
 
 3. Make a folder to install `PeakPo`:
@@ -25,7 +23,7 @@ We recommend to install Anaconda or Miniconda distribution of python from [here]
     cd [peakpo-version_number]
     ```
 
-    For example, [peakpo-version_number] can be peakpo-7.7.22.
+    For example, [peakpo-version_number] can be peakpo-7.7.22
 
 4. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
