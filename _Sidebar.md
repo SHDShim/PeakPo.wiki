@@ -4,11 +4,10 @@
 [FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
 
 ### Installation  
-[Update](https://github.com/SHDShim/PeakPo/wiki/Update_PeakPo)  
+[Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [Quick Installation](https://github.com/SHDShim/PeakPo/wiki/Quick-Install)  
 [Expert Installation](https://github.com/SHDShim/PeakPo/wiki/Installation-for-experts)  
 [Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)  
-[Update PeakPo](https://github.com/SHDShim/peakpo/wiki/Update-PeakPo)  
 [Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
 ### How to run PeakPo
