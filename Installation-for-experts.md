@@ -38,31 +38,31 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     (a) for mac osx only
 
     ```
-    conda install tk=8.6.8
+    conda install -c conda-forge tk=8.6.8
     ```
 
     (b) for all os's
 
     ```
-    conda install pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle
+    conda install -c conda-forge pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle
     ```
 
     (c1) If you have `dpp` files made in 2017 or before (pkpo2017):
 
     ```
-    conda install pyfai=0.14.2 dill=0.2.8.2
+    conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
     ```
 
     (c2) If you have `dpp` files made in 2018 (pkpo2018):
 
     ```
-    conda install pyfai=0.14.2 dill=0.2.6
+    conda install -c conda-forge pyfai=0.14.2 dill=0.2.6
     ```
 
     (c3) If you have `dpp` files made in 2019 or later (pkpo2019):
 
     ```
-    conda install pyfai dill
+    conda install -c conda-forge pyfai dill
     ```
 
     (d) for all os's
