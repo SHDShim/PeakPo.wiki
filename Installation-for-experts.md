@@ -53,10 +53,22 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
     ```
 
+    If the command above returns error not finding any of these old version:
+
+    ```
+    pip install pyfai=0.14.2 dill=0.2.8.2 --user 
+    ```
+
     (c2) If you have `dpp` files made in 2018 (pkpo2018):
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.6
+    ```
+
+    If the command above returns error not finding any of these old version:
+
+    ```
+    pip install pyfai=0.14.2 dill=0.2.6 --user 
     ```
 
     (c3) If you have `dpp` files made in 2019 or later (pkpo2019):
