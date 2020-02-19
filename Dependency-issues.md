@@ -2,7 +2,7 @@
 
 #### 2020/02/19
 
-* Segmentation fault 11 issue by resizing the window come from `tk`.  I tested up to version 8.6.8 and they are all fine.  The problem comes from version 8.6.9.  It seems that 8.6.10 may not have this issue anymore
+* Segmentation fault 11 issue by resizing the window come from `tk`.  I tested up to version `tk 8.6.8` and they are all fine.  The problem comes from `tk 8.6.9`.  It seems that `tk 8.6.10` may not have this issue anymore
 
 * `qdarkstyle 2.8` has an issue with resizing the shortcut pushbutton icons at the top.  For now stay with `2.7`.  I tested this issue with newer version `pyqt 5.12.3`.  But it did not fix the problem.
 
