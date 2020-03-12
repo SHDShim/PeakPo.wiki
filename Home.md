@@ -10,11 +10,12 @@ The key functions include:
 
 - Overlay of expected peak positions for candidate phases at given pressures and temperatures
 
-- Adjustment of axial ratios to match diffraction peak positions
-
-- Visual unit-cell parameter fitting
+- Visual adjustment of axial ratios to match diffraction peak positions
 
 - Peak fitting
+
+- Unit-cell parameter fitting
+
 
 ## About this Wiki
 
