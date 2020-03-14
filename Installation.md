@@ -91,8 +91,29 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
 
 You are ready to run `PeakPo`.
 
+
 ## Download PeakPo - a stable version
 
 1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.  
 
 2.  Under a folder you want to install `PeakPo`, unzip the downloaded file.
+
+## Run PeakPo
+
+1. Go to the `peakpo` folder.  
+
+    ```
+    cd [peakpo_folder]/peakpo
+    ```
+
+2. Run:
+
+    ```
+    python -m peakpo
+    ```
+
+    In a very rare case, you might have to do `sudo`:
+
+    ```
+    sudo python -m peakpo
+    ```
