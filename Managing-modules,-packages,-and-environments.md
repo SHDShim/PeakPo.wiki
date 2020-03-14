@@ -1,5 +1,11 @@
 A few useful commands for customization.
 
+#### For quick check of version numbers of a package (in this example, for dill) in your conda environment.
+
+```
+conda list dill
+```
+
 #### To see a list of modules installed in your conda environment.
 
 ```
