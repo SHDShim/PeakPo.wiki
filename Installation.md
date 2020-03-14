@@ -1,15 +1,19 @@
-
-## Create a conda environment for PeakPo manually
+## Install Anaconda distribution of python
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
+Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS.
+
+
+## Create a conda environment
+
 `Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6. 
 
-1. Open `Terminal.app` (for Mac) or `Anaconda Prompt` (for Windows).
+1. Run `Terminal.app` (for Mac) or `Anaconda powershell` (for Windows).  All the commands below should be typed and run in the app.
 
 2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
-    (a) For macos (because of the segmentation fault 11 found for `tk == 8.6.9`.
+    (a) For macos (because of the segmentation fault 11 found for `tk == 8.6.9`).
 
     ```
     conda create --name pkpo python=3.6.6
@@ -23,7 +27,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
 * python < 3.5 does not work with `pymatgen`
 
-3. Switch to the environment:
+3. Switch to the new environment (in this example `pkpo`):
 
     ```
     conda activate pkpo
@@ -33,7 +37,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
     __(Warning)__ Versions above 7.7.20 work only with matplotlib version 2.2.x
 
-5. Install some necessary packages
+5. Install some necessary packages.
 
     (a) for mac osx only
 
@@ -44,10 +48,18 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     (b) for all os's
 
     ```
-    conda install -c conda-forge pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle
+    conda install -c conda-forge pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle=2.7 statsmodels=0.10
     ```
 
-    (c1) If you have `dpp` files made in 2017 or before (pkpo2017):
+    (c) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo2019`):
+
+    ```
+    conda install -c conda-forge pyfai dill
+    ```
+
+    If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create different environments with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
+
+    (c1) If you have `dpp` files made in 2017 or before, create environment `pkpo2017` using step 2 above and then install the packages below in the environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
@@ -59,7 +71,7 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
     pip install pyfai=0.14.2 dill=0.2.8.2 --user 
     ```
 
-    (c2) If you have `dpp` files made in 2018 (pkpo2018):
+    (c2) If you have `dpp` files made in 2018 or before, create environment `pkpo2018` using step 2 above and then install the packages below in the environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.6
@@ -69,12 +81,6 @@ __(Note)__ If you previously installed `PeakPo`, you may already have this setup
 
     ```
     pip install pyfai=0.14.2 dill=0.2.6 --user 
-    ```
-
-    (c3) If you have `dpp` files made in 2019 or later (pkpo2019):
-
-    ```
-    conda install -c conda-forge pyfai dill
     ```
 
     (d) for all os's
