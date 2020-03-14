@@ -5,7 +5,7 @@
 
 ### Installation  
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
-[Installation](https://github.com/SHDShim/PeakPo/wiki/Installation-for-experts)  
+[Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
 [Install PeakPo without Python](https://github.com/SHDShim/PeakPo/wiki/PeakPo-executables)  
 [Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
