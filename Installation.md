@@ -2,7 +2,7 @@
 
 __(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
 
-Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS.
+Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
 
 
 ## Create a conda environment
