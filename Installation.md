@@ -94,9 +94,33 @@ You are ready to run `PeakPo`.
 
 ## Download PeakPo
 
-1. Download zipped file from the [github releases](https://github.com/SHDShim/peakpo/releases).  Choose the latest stable version from the website.  
+1. Go to a folder where you will install the `PeakPo` files.
 
-2.  Under a folder you want to install `PeakPo`, unzip the downloaded file.
+    ```
+    cd [path_for_peakpo_folder]
+    ```
+
+    For example, [path_for_peakpo_folder] can be: `home/Desktop/`
+
+
+2. Make a folder to install `PeakPo`:
+
+    ```
+    mkdir [peakpo-version_number]
+
+    cd [peakpo-version_number]
+    ```
+
+    For example, [peakpo-version_number] can be peakpo-7.7.30
+
+5. In the terminal window, copy, paste, and hit the `return` key for the line below.
+
+    ```
+    git clone https://github.com/SHDShim/PeakPo .
+    ```
+
+    (Note) Don't forget the period at the end of the line above.
+
 
 ## Run PeakPo
 
@@ -117,3 +141,5 @@ You are ready to run `PeakPo`.
     ```
     sudo python -m peakpo
     ```
+
+    Most common error at this step is you are in a wrong folder.  Please find a folder that has `PeakPo.py`.
