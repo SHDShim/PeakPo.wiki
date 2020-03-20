@@ -4,8 +4,8 @@
 [FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
 
 ### Installation  
-[Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
+[Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
 ### How to run PeakPo
