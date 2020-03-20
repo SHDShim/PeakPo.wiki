@@ -1,3 +1,7 @@
+### 2020/03/18, version 7.7.30:
+
+* Major update including unit-cell fitting function with other minor improvements.  
+
 ### 2019/08/01, version 7.7.24:
 
 * Fix long-standing Jlist ordering issue.
