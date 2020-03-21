@@ -1,11 +1,11 @@
-## Install Anaconda distribution of python
+### Step 1. Install Anaconda distribution of python
 
-__(Note)__ If you previously installed `PeakPo`, you may already have this setup and therefore you may skip.
+If you previously installed `PeakPo`, you may already have this setup and therefore you may skip `Step 1` and `Step 2` and go to `Step 3` just for an update.  If you need to create a new environment, you may start from `Step 2`.
 
 Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
 
 
-## Create a conda environment
+### Step 2. Create a conda environment
 
 `Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6. 
 
@@ -25,7 +25,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
     conda create --name pkpo python=3
     ```
 
-* python < 3.5 does not work with `pymatgen`
+    Avoid Python version < 3.5, because they do not work with `pymatgen`.
 
 3. Switch to the new environment (in this example `pkpo`):
 
@@ -33,9 +33,9 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
     conda activate pkpo
     ```
 
-    __(Warning)__ Versions between 7.7.10 and 7.7.19, `PeakPo` works only with matplotlib version = 2.1 and pyqt5.  In this case you should do: `conda install matplotlib=2.1`
+    __(Warning)__ `PeakPo` versions between 7.7.10 and 7.7.19, `PeakPo` works only with `matplotlib` version = 2.1 and `PyQt5`.  In this case you should do: `conda install matplotlib=2.1`.
 
-    __(Warning)__ Versions above 7.7.20 work only with matplotlib version 2.2.x
+    __(Warning)__ `PeakPo` versions above 7.7.20 work only with `matplotlib` version 2.2.x.  `PeakPo` versions above 7.7.24 work only with `matplotlib` version 3 or higher.
 
 5. Install some necessary packages.
 
@@ -45,7 +45,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
     conda install -c conda-forge tk=8.6.8
     ```
 
-    (b) for all os's
+    (b) for mac osx, windows, and linux
 
     ```
     conda install -c conda-forge pyqt matplotlib uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle=2.7 statsmodels=0.10
@@ -92,7 +92,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
 You are ready to run `PeakPo`.
 
 
-## Download PeakPo
+### Step 3. Download PeakPo
 
 1. Go to a folder where you will install the `PeakPo` files.
 
@@ -122,7 +122,7 @@ You are ready to run `PeakPo`.
     (Note) Don't forget the period at the end of the line above.
 
 
-## Run PeakPo
+### Step 4. Run PeakPo
 
 1. Go to the `peakpo` folder.  
 
