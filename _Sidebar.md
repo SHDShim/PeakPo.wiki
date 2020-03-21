@@ -46,5 +46,5 @@
 ### Analysis results  
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
 
-## Configuration
+### Configuration
 [Configuration](https://github.com/SHDShim/PeakPo/wiki/Configuration)  
