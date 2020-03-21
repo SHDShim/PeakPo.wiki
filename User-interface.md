@@ -4,7 +4,7 @@
 
 The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  The sidebar has controllers (toolbar, buttons, checkboxes, and inputs) for the plot.  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  
 
-In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you can grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation mode.
+In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation.
 
 ## Tabs in the sidebar
 
@@ -20,15 +20,10 @@ In addition, between the plot window and the sidebar, you may find a thin vertic
 
 - __JCPDS__: You can create a `jcpds` list in this tab and control plots of `jcpds`.
 
-- __UCFit__: You can conduct visual unit-cell parameter fitting.
-
-- __Output__: This tab has an output box for various information available in `PeakPo`.
+- __UCFit__: You can conduct unit-cell parameter fitting using the peak fitting results (see PeakFit tab).
 
 - __Bkgn__: You can control the two theta range and fit parameters for the background subtraction.
-
-- __Utils__: This tab contains configuration controls and tools.
 
 - __PeakFit__: This tab contains three sub tabs to conduct peak fitting.
 
 - __Config__: This tab provides menus for changing configurations.
-
