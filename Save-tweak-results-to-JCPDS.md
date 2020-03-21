@@ -10,4 +10,4 @@ Sometimes you have a new phase in your diffraction pattern.  Then EOS and crysta
 
 In order to distinguish tweaked JCPDS file, `PeakPo` will add a new comment to the `*-twk.jcpds` files, showing the original JCPDS file name and the diffraction pattern file number where the tweak was made.  So at least you can trace the origin of the tweak.  
 
-Note that you can also see the contents of the JCPDS files using the `Output` function.
+Note that you can also see the contents of the JCPDS files by clicking `Show` button in the `JCPDS2` tab.
