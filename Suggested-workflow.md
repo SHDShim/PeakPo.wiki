@@ -1,8 +1,8 @@
-`PeakPo` provides tools to conduct accurate phase identification, peak assignments, and unit-cell fitting.  They are distributed over different taps in `PeakPo`.  However, you can maximize their capabilities by following the workflow below.
+`PeakPo` provides tools to conduct phase identification, peak assignments, and unit-cell fitting.  They are distributed over different taps in `PeakPo`.  However, you can maximize their capabilities by following the workflow below.
 
 ### Step 1. JCPDS tweak
 
-Try to achieve the best alignment between the expected peak positions from JCPDS and your observed lines by tweaking the b/a, c/a, and V0 in the `JCPDS2` tab.  This is the most critical step for the successful unit-cell fitting in `PeakPo`.
+Try to achieve the best alignment between the expected peak positions from JCPDS and your observed lines by tweaking the b/a, c/a, and V0 in the `JCPDS2` tab.  If your JCPDS bars and the observed peak positions are within 0.3 degrees, you did good job.   This is the most critical step for the successful unit-cell fitting in `PeakPo`.
 
 ### Step 2. Peak fitting 
 
