@@ -37,12 +37,10 @@
 [Suggested workflow]()  
 [Tweak](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)  
 [Save Tweak to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Save-tweak-results-to-JCPDS)  
-[Get Tweak result](https://github.com/SHDShim/PeakPo/wiki/Get-Tweak-results)  
+[Get Tweak result](https://github.com/SHDShim/PeakPo/wiki/Get-Tweak-results)    
+[Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)  
 [Ucfit](https://github.com/SHDShim/PeakPo/wiki/Visual-unit-cell-fitting:-Ucfit)  
 [Ucfit to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Convert-Ucfit-result-to-JCPDS)
-
-### Peak fitting  
-[Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)
 
 ### Analysis results  
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
