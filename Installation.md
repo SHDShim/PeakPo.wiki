@@ -59,7 +59,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
 
     If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create different environments with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
 
-    (c1) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using step 2 above and then install the packages below in the new environment.
+    (c1) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using Step 2-2 above and then install the packages below in the new environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
@@ -127,7 +127,7 @@ You are ready to run `PeakPo`.
 1. Go to the `peakpo` folder.  
 
     ```
-    cd [peakpo_folder]/peakpo
+    cd [peakpo-version_number]/peakpo
     ```
 
 2. Run:
