@@ -88,7 +88,11 @@ dfBetas: normalized residual
 4  2.0  1.0  0.0  13.083539  1.813873 -1.024926e-12
 5  2.0  1.0  1.0  15.932403  1.491100  2.680150e+00
 6  2.0  2.0  0.0  16.564225  1.434599 -1.222060e+00
+```
 
+The output ends with the following fit statistics from `LMFIT` package for the unit-cell fitting.
+
+```
 Non-linear fit statistics 
 [[Fit Statistics]]
     # fitting method   = leastsq
