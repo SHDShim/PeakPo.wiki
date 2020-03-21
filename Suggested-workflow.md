@@ -12,4 +12,4 @@ Once you have a good tweaks, the information can be carried over to peak fitting
 
 ### 3. Unit-cell fitting
 
-Once you finish the two steps above, you can now provide complete information to unit-cell fitting function in `PeakPo`.  In UCFit, you can decide which peaks to include and which peaks to exclude.  Also, you get advanced statistics of fitting.  
+Once you finish the two steps above, you can now provide complete information to unit-cell fitting function in `PeakPo`.  In UCFit, you can decide which peaks to include and which peaks to exclude.  Also, you get advanced statistics of fitting.  This information is particularly useful to identify error sources in unit-cell fitting.  
