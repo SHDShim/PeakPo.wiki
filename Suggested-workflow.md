@@ -1,5 +1,3 @@
-## General workflow for accurate unit-cell fitting
-
 `PeakPo` provides tools to conduct accurate phase identification, peak assignments, and unit-cell fitting.  They are distributed over different taps in `PeakPo`.  However, you can maximize their capabilities by following the workflow below.
 
 ### Step 1. JCPDS tweak
