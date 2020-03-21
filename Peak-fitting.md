@@ -1,26 +1,26 @@
-The `PeakFit` tab consists of three sub tabs: `Sections`, `Peaks`, and `Config`.
+Once you explain most of the peaks found in your diffraction pattern in `JCPDS Twk` then you are ready to conduct peak fitting.  The function can be found in the `PeakFit` tab.  The `PeakFit` tab consists of three sub tabs: `Sections`, `Peaks`, and `Config`.
 
 ## Setup a fit section
 
 It is challenging and slow to fit the entire angular range of a diffraction pattern in once.  In `PeakPo`, I recommend to divide your diffraction pattern into 5-10 or even more sections and then conduct fitting individually.  
 
-`PeakPo` has `Sections` where you define angular ranges for conducting peak fitting.  It is normally good idea to include 1-5 lines per section.  It is also important to make sure that peaks are sufficiently away from the edges of a section. The pattern below shows a good example.
-
-To select a section, activate `zoom` mode by clicking the magnifying lens shape icon in the `matplotlib` toolbar (top left).  Then you can draw a red dashed rectangle for a fit section.  Then a zoom-in view of the selected area will appear as below.
+It is normally good idea to include 1-5 lines per section.  It is also important to make sure that peaks are sufficiently away from the edges of a section. The pattern below shows a good example.
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit1.png]]
+
+To select a section, activate the `zoom` mode by clicking the magnifying lens shape icon in the `matplotlib` toolbar (top left).  Then you can draw a red dashed rectangle for an angular range to fit.  Then a zoom-in view of the selected area will appear as above.
 
 Once you are happy with the section setup, you can go to the `Peaks` subtab in the `PeakFit` tab and then click the `Set` button.  Now you can see the table area becomes pink, ready for peak position inputs.
 
 ## Import starting peak positions from JCPDS Tweak
 
-The next step is to input starting values for peak position. The real strength of `PeakPo` is to be able to use the tweak information for the starting values of peak fitting.  Click the `From jlist` button, you will see many vertical dashed lines showing up and many lines of information showing up in the pink table area.  You may find that Miller indices and phase names are successfully populated in the fit starting value table.  
+The next step is to input starting values for peak position. The real strength of `PeakPo` is to be able to use the tweak information for the starting values of peak fitting.  Click the `From jlist` button, you will see many vertical dashed lines showing up and many new rows showing up in the pink table area.  You may find that Miller indices and phase names are successfully populated in the table.  
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit3.png]]
 
-Sometimes you may have some extra lines from unknown phases.  In this case, you may manually provide starting values for peak positions. Click the `From mouse` button. In the 1D pattern graph, click the positions of unidentified lines.  When you left click you will see dashed vertical line showing up in the graph. At the same time you will find a row added to the pink excel table area with hkl = 000.    To remove lines, you do right click at the peak position.   
+Sometimes you may have some extra lines from unknown phases.  In this case, you may manually provide starting values for peak positions. Click the `From mouse` button. In the 1D pattern graph, click the positions of unidentified lines.  When you left click you will see a dashed vertical line showing up in the graph. At the same time you will find a row added to the pink table area with hkl = 000.  To remove a line, you do right click at the peak position.   
 
-Note that if your `zoom` button in the matplotlib toolbar is at `pressed` state (darkened), then the manual mouse input would not work.  In this case, you have to click the `zoom` icon button first to release the state to mouse input.
+Note that if your `zoom` button in the `matplotlib` toolbar is at `pressed` state (darkened), then the manual mouse input would not work.  In this case, you have to click the `zoom` icon button once more to release the state to mouse input.
 
 [[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit2.png]]
 
@@ -30,15 +30,15 @@ As shown below, some JCPDS predicted lines do not exist with sufficient intensit
 
 ## Configure starting values and conditions for fitting
 
-A potential problem you can run into for the situation like above figure, is that, for example, the weak line at 10.75 degrees would be very difficult to fit for `PeakPo` because numerical side of the code would just try decrease residue wherever they exist.  To prevent such behavior, the `Config` subtab in the `PeakFit` tab provide some controls for the peak fitting process.
+A weak line at 10.75 degrees in the figure above would be very difficult to fit because the optimization code would just try decrease residue wherever they exist.  To prevent such behavior, the `Config` subtab in the `PeakFit` tab provides some controls for the peak fitting process.
 
-`Center range` defines angular range where peak position should exist from the starting value.  If you have done very nice tweak, a smaller value for this would give you tight control.  In general, 0.3 degree works fine.
+In the `Config` sub tab, `Center range` defines angular range where peak position should exist from the starting value.  For example, 0.3 means the peak position change will be limited to +/-0.3 degrees from the starting value during the peak fitting.  If you have done very nice tweak, a smaller value for this would give you tight control.  In general, 0.3 degree works fine.
 
-`Initial FWHM` defines initial values for peak widths.  
+In the `Config` sub tab, `Initial FWHM` defines initial values for peak widths.  The default value is optimized for synchrotron data.  
 
-`Max FWHM` defines maximum value of peak widths.  This prevents a situation where peak fitting function tries to fit broad left over features after background subtraction.  
+In the `Config` sub tab, `Max FWHM` defines maximum value of peak widths.  This prevents a situation where peak fitting function tries to fit broad background features left after after background subtraction.  
 
-In the `Config` tab, you can also control order of polynomial background function.  Note that this background is different from the background you define in the `Bkgn` tab.  This function is normally to remove small background residues after subtracting background from the `Bkgn` function.  
+In the `Config` tab, you can also control order of polynomial background function.  Note that this background is different from the background you define in the `Bkgn` tab.  This function is normally to remove small background residue after subtracting background from the `Bkgn` function.  
 
 Another important feature in the `Config` tab is the `Vary` checkboxes.  Each check box is assigned to a peak parameter, such as amplitude, center, FWHM, or n_L.  You can fix some parameters during peak fitting if necessary.  For unstable peak fitting, this provides a very powerful handle on the problem.
 
