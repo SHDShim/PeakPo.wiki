@@ -39,7 +39,7 @@
 [Save Tweak to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Save-tweak-results-to-JCPDS)  
 [Get Tweak result](https://github.com/SHDShim/PeakPo/wiki/Get-Tweak-results)    
 [Peak fitting](https://github.com/SHDShim/peakpo/wiki/Peak-fitting)  
-[Ucfit](https://github.com/SHDShim/PeakPo/wiki/Visual-unit-cell-fitting:-Ucfit)  
+[Unit-cell fitting](https://github.com/SHDShim/PeakPo/wiki/Visual-unit-cell-fitting:-Ucfit)  
 
 ### Analysis results  
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)
