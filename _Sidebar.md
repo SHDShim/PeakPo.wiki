@@ -33,7 +33,8 @@
 [JCPDS, control the view](https://github.com/SHDShim/PeakPo/wiki/JCPDS,-control-the-view)  
 [Make a jcpds from cif](https://github.com/SHDShim/peakpo/wiki/Make-JCPDS-from-CIF)  
 
-### Visual unit-cell fitting
+### Unit-cell fitting
+[Suggested workflow]()  
 [Tweak](https://github.com/SHDShim/peakpo/wiki/Visual-unit-cell-fitting)  
 [Save Tweak to JCPDS](https://github.com/SHDShim/PeakPo/wiki/Save-tweak-results-to-JCPDS)  
 [Get Tweak result](https://github.com/SHDShim/PeakPo/wiki/Get-Tweak-results)  
