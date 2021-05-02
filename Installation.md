@@ -2,7 +2,7 @@
 
 If you previously installed `PeakPo`, you may already have this setup and therefore you may skip `Step 1` and `Step 2` and go to `Step 3` just for an update.  If you need to create a new environment, you may start from `Step 2`.
 
-Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
+Download `Python` 3.8 (version 3.9 not tested) from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
 
 
 ### Step 2. Create a conda environment
