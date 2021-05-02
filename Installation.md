@@ -45,33 +45,35 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
 
     __(2021/05/01)__ I remove the restriction on macos for `tk=8.6.8`.  Version higher than that in `python=3.6` used to cause segment fault.  Now with `tk=8.6.10` and `python=3.8`, I found no problem anymore.
 
+    At this point we have three difference choices for versions of `pyfai` and `dill`.
+
+    (a) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo`), the above works the best.
+
     ```
     conda install -c conda-forge pyfai dill
     ```
 
-    If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo`), the above works the best.
+    If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create different environments with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
 
-    However, if you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create different environments with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
-
-    (a) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using Step 2-2 above and then install the packages below in the new environment.
+    (b) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using Step 2-2 above and then install the packages below in the new environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
     ```
 
-    If the command above returns an error not finding any of these old version:
+    If the command above returns an error not finding any of these old versions:
 
     ```
     pip install pyfai=0.14.2 dill=0.2.8.2 --user 
     ```
 
-    (b) If you have `dpp` files made in 2018 or before, create an environment `pkpo2018` using step 2 above and then install the packages below in the new environment.
+    (c) If you have `dpp` files made in 2018 or before, create an environment `pkpo2018` using step 2 above and then install the packages below in the new environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.6
     ```
 
-    If the command above returns error not finding any of these old version:
+    If the command above returns error not finding any of these old versions:
 
     ```
     pip install pyfai=0.14.2 dill=0.2.6 --user 
@@ -101,7 +103,7 @@ You are ready to run `PeakPo`.
 
     For example, [peakpo-version_number] can be peakpo-7.7.30
 
-5. In the terminal window, copy, paste, and hit the `return` key for the line below.
+3. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
     ```
     git clone https://github.com/SHDShim/PeakPo .
