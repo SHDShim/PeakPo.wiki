@@ -135,3 +135,14 @@ You are ready to run `PeakPo`.
     ```
 
     Most common error at this step is you are in a wrong folder.  Please find a folder that has `PeakPo.py`.
+
+### If you want to run peakpo more conveniently
+
+1. For macos, insert the following line in `.bash_profile` file.
+
+    ```
+    alias peakpo="cd [path to peakpo.py in peakpo directory]; python -m peakpo"
+    ```
+
+2. For windows, insert the following line in `autoexec.bat` file.
+
