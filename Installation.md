@@ -84,24 +84,20 @@ You are ready to run `PeakPo`.
 
 ### Step 3. Download PeakPo
 
-1. Go to a folder where you will install the `PeakPo` files.
+1. Go to a folder where you will install the `PeakPo` files.  For example,
 
     ```
-    cd [path_for_peakpo_folder]
+    cd ~
+    mkdir Python
+    cd Python
     ```
-
-    For example, [path_for_peakpo_folder] can be: `home/Desktop/`
-
 
 2. Make a folder to install `PeakPo`:
 
     ```
-    mkdir [peakpo-version_number]
-
-    cd [peakpo-version_number]
+    mkdir PeakPo-7.7.31
+    cd PeakPo-7.7.31
     ```
-
-    For example, [peakpo-version_number] can be peakpo-7.7.30
 
 3. In the terminal window, copy, paste, and hit the `return` key for the line below.
 
@@ -117,7 +113,7 @@ You are ready to run `PeakPo`.
 1. Go to the `peakpo` folder.  
 
     ```
-    cd [peakpo-version_number]/peakpo
+    cd ~/Python/PeakPo-7.7.31/peakpo
     ```
 
 2. Run:
@@ -141,7 +137,7 @@ You are ready to run `PeakPo`.
 1. For macos, insert the following line in `.bash_profile` file.
 
     ```
-    alias peakpo="cd [path to peakpo.py in peakpo directory]; python -m peakpo"
+    alias peakpo="cd ~/Python/PeakPo-7.7.31/peakpo; python -m peakpo"
     ```
 
 2. For windows, insert the following line in `autoexec.bat` file.
