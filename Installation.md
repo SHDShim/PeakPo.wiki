@@ -148,4 +148,4 @@ You are ready to run `PeakPo`.
 
 ### If you want to run PeakPo more conveniently from desktop
 
-For windows and macos, you can download a script file from [this github page](https://github.com/SHDShim/PeakPo/tree/master/shortcuts), and modify for your path and environment setup.  You can place this file in your desktop for example for quick access.
+For windows and macos, you can download a script file from [this github page](https://github.com/SHDShim/PeakPo/tree/master/shortcuts).  Then open the file with a text editor and modify for your path and environment setup.  You can place this file in your desktop for example and double click for quick access.
