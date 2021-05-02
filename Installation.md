@@ -136,7 +136,7 @@ You are ready to run `PeakPo`.
 
     Most common error at this step is you are in a wrong folder.  Please find a folder that has `PeakPo.py`.
 
-### If you want to run peakpo more conveniently
+### If you want to run PeakPo more conveniently from command line
 
 1. For macos, insert the following line in `.bash_profile` file.
 
@@ -146,3 +146,6 @@ You are ready to run `PeakPo`.
 
 2. For windows, insert the following line in `autoexec.bat` file.
 
+### If you want to run PeakPo more conveniently from desktop
+
+For windows and macos, you can download a script file from [this github page](https://github.com/SHDShim/PeakPo/tree/master/shortcuts), and modify for your path and environment setup.  You can place this file in your desktop for example for quick access.
