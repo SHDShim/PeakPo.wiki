@@ -1,3 +1,7 @@
+## Desktop shortcut
+
+For windows and macos, you can download a script file from [this github page](https://github.com/SHDShim/PeakPo/tree/master/shortcuts), and modify for your path and environment setup.  You can place this file in your desktop for example for quick access.
+
 ## Activate PeakPo environment
 
 1. Open `Terminal.app` or `Anaconda Prompt`.
@@ -27,7 +31,3 @@
     ```
     sudo python -m peakpo
     ```
-
-## Shortcut
-
-For windows and macos, you can download a script file from [this github page](https://github.com/SHDShim/PeakPo/tree/master/shortcuts), and modify for your path and environment setup.  You can place this file in your desktop for example for quick access.
