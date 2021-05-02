@@ -13,17 +13,11 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
 
 2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
-    (a) For macos (because of the segmentation fault 11 found for `tk == 8.6.9`).
-
     ```
-    conda create --name pkpo python=3.6.6
+    conda create --name pkpo python=3.8
     ```
-
-    (b) For windows or linux:
-
-    ```
-    conda create --name pkpo python=3
-    ```
+    (2021/05/01) For macos, we used to recommend: `conda create --name pkpo python=3.6.6` because of the segmentation fault 11 found for `tk == 8.6.9` for that OS.  
+    However, it appears that `3.8` is fine for macos.
 
     Avoid Python version < 3.5, because they do not work with `pymatgen`.
 
@@ -39,24 +33,19 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
 
 5. Install some necessary packages.
 
-    (a) for mac osx only
-
-    ```
-    conda install -c conda-forge tk=8.6.8
-    ```
-
-    (b) for mac osx, windows, and linux
+    (a) for mac osx, windows, and linux
 
     ```
     conda install -c conda-forge pyqt uncertainties pymatgen lmfit periodictable fabio xlwt
 
     conda install -c conda-forge matplotlib=3.3 qdarkstyle=2.7 statsmodels=0.10
     ```
-    If the command above fails, try to install modules one by one rather than once.  For example, `conda install -c conda-forge pyqt`, etc.
-    `matplotlib >= 3.4` seems to have an incompatibility issue with PeakPo (2021/05/01).
+    __(2021/05/01)__ If the command above fails, try to install modules one by one rather than once.  For example, `conda install -c conda-forge pyqt`, etc.
+    `matplotlib >= 3.4` seems to have an incompatibility issue with PeakPo.
 
+    __(2021/05/01)__ I remove the restriction on macos for `tk=8.6.8`.  Version higher than that in `python=3.6` used to cause segment fault.  Now with `tk=8.6.10` and `python=3.8`, I found no problem anymore.
 
-    (c) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo2019`):
+    (b) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo2019`):
 
     ```
     conda install -c conda-forge pyfai dill
@@ -64,7 +53,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
 
     If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create different environments with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
 
-    (c1) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using Step 2-2 above and then install the packages below in the new environment.
+    (b1) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using Step 2-2 above and then install the packages below in the new environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
@@ -76,7 +65,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
     pip install pyfai=0.14.2 dill=0.2.8.2 --user 
     ```
 
-    (c2) If you have `dpp` files made in 2018 or before, create an environment `pkpo2018` using step 2 above and then install the packages below in the new environment.
+    (b2) If you have `dpp` files made in 2018 or before, create an environment `pkpo2018` using step 2 above and then install the packages below in the new environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.6
@@ -88,7 +77,7 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
     pip install pyfai=0.14.2 dill=0.2.6 --user 
     ```
 
-    (d) for all os's
+    (c) for all os's
 
     ```
     pip install pytheos --user
