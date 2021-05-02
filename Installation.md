@@ -50,8 +50,8 @@ Download `Python` 3.6 or higher from [https://www.anaconda.com/distribution/](ht
     ```
     conda install -c conda-forge pyqt matplotlib=3.3 uncertainties pymatgen lmfit periodictable fabio xlwt qdarkstyle=2.7 statsmodels=0.10
     ```
-    If the command above fails, try to install modules one by one rather than once.
-    matplotlib >= 3.4 has some incompatibility issue for version 7.7.31 (2021/05/01).
+    If the command above fails, try to install modules one by one rather than once.  For example, `conda install -c conda-forge pyqt`, etc.
+    `matplotlib >= 3.4` seems to have an incompatibility issue with PeakPo (2021/05/01).
 
 
     (c) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo2019`):
