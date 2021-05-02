@@ -7,7 +7,7 @@ Download `Python` 3.8 (version 3.9 not tested) from [https://www.anaconda.com/di
 
 ### Step 2. Create a conda environment
 
-`Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  This example is for `Python` 3.6. 
+`Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  
 
 1. Run `Terminal.app` (for Mac) or `Anaconda powershell` (for Windows).  All the commands below should be typed and run in the app.
 
