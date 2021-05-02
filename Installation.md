@@ -36,15 +36,14 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
     conda install -c conda-forge pyqt uncertainties pymatgen lmfit periodictable fabio xlwt
 
     conda install -c conda-forge matplotlib=3.3 qdarkstyle=2.7 statsmodels=0.10
+
+    pip install pytheos --user
     ```
+
     __(2021/05/01)__ If the command above fails, try to install modules one by one rather than once.  For example, `conda install -c conda-forge pyqt`, etc.
     `matplotlib >= 3.4` seems to have an incompatibility issue with PeakPo.
 
     __(2021/05/01)__ I remove the restriction on macos for `tk=8.6.8`.  Version higher than that in `python=3.6` used to cause segment fault.  Now with `tk=8.6.10` and `python=3.8`, I found no problem anymore.
-
-    ```
-    pip install pytheos --user
-    ```
 
     ```
     conda install -c conda-forge pyfai dill
