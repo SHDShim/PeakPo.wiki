@@ -1,6 +1,6 @@
 ### Step 1. Install Anaconda distribution of python
 
-If you previously installed `PeakPo`, you may already have this setup and therefore you may skip `Step 1` and `Step 2` and go to `Step 3` just for an update.  If you need to create a new environment, you may start from `Step 2`.
+If you previously installed `PeakPo`, you may already have this setup and therefore you may skip Step 1 and Step 2, and go to Step 3 just for an update.  If you need to create a new environment, you may start from Step 2.
 
 Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
 
@@ -9,7 +9,7 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
 
 `Conda` in Anaconda distribution provides you with virtual environment functionality: [see here for detail](https://conda.io/docs/using/envs.html).  We will make a virtual environment for `PeakPo`.  
 
-1. Run `Terminal.app` (for Mac) or `Anaconda powershell` (for Windows).  All the commands below should be typed and run in the app.
+1. Run `Terminal.app` (for Mac) or `Anaconda powershell` (for Windows).  All the commands below should be typed or copied to the terminal.
 
 2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
@@ -41,9 +41,9 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
     ```
 
     __(2021/05/01)__ If the command above fails, try to install modules one by one rather than once.  For example, `conda install -c conda-forge pyqt`, etc.
-    `matplotlib >= 3.4` seems to have an incompatibility issue with PeakPo.
+    __(2021/05/01)__ `matplotlib >= 3.4` has an incompatibility issue with `PeakPo`.
 
-    __(2021/05/01)__ I remove the restriction on macos for `tk=8.6.8`.  Version higher than that in `python=3.6` used to cause segment fault.  Now with `tk=8.6.10` and `python=3.8`, I found no problem anymore.
+    __(2021/05/01)__ I remove the restriction on macos for `tk=8.6.8`.  A version higher than that in `python=3.6` used to cause segment fault.  Now with `tk=8.6.10` and `python=3.8`, I found no problem anymore.
 
     At this point we have three difference choices for versions of `pyfai` and `dill`.
 
@@ -53,9 +53,9 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
     conda install -c conda-forge pyfai dill
     ```
 
-    If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create different environments with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
+    If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create a different environment with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
 
-    (b) If you have `dpp` files made in 2017 or before, create an environment `pkpo2017` using Step 2-2 above and then install the packages below in the new environment.
+    (b) If you have `dpp` files made in 2017 or before, go back to step 2-2 above and create an environment `pkpo2017`. Then install the packages below in the `pkpo2017` environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.8.2
@@ -67,7 +67,7 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
     pip install pyfai=0.14.2 dill=0.2.8.2 --user 
     ```
 
-    (c) If you have `dpp` files made in 2018 or before, create an environment `pkpo2018` using step 2 above and then install the packages below in the new environment.
+    (c) If you have `dpp` files made in 2018 or before, go back to step 2-2 above and create an environment `pkpo2018`. Then install the packages below in the `pkpo2018` environment.
 
     ```
     conda install -c conda-forge pyfai=0.14.2 dill=0.2.6
