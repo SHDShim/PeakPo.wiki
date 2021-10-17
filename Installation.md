@@ -107,6 +107,10 @@ You are ready to run `PeakPo`.
 
     __(Note)__ Don't forget the period at the end of the line above.
 
+    __(Note for Big Sur)__ You need to insert the following line in the beginning of `.bash_profile` file.
+    ```
+    export QT_MAC_WANTS_LAYER=1
+    ```
 
 ### Step 4. Run PeakPo
 
