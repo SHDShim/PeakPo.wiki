@@ -90,7 +90,11 @@ You are ready to run `PeakPo`.
 
     ```
     cd ~
+    ```
+    ```
     mkdir Python
+    ```
+    ```
     cd Python
     ```
 
@@ -98,6 +102,8 @@ You are ready to run `PeakPo`.
 
     ```
     mkdir PeakPo-7.7.31
+    ```
+    ```
     cd PeakPo-7.7.31
     ```
 
