@@ -34,9 +34,11 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
 
     ```
     conda install -c conda-forge pyqt uncertainties pymatgen lmfit periodictable fabio xlwt
-
+    ```
+    ```
     conda install -c conda-forge matplotlib=3.3 qdarkstyle=2.7 statsmodels=0.10
-
+    ```
+    ```
     pip install pytheos --user
     ```
 
