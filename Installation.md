@@ -128,11 +128,12 @@ You are ready to run `PeakPo`.
     cd ~/Python/PeakPo-7.7.31/peakpo
     ```
 
-2. Run:
+2. Run the following commands in Terminal:
 
     ```
     conda activate pkpo
-
+    ```
+    ```
     python -m peakpo
     ```
 
