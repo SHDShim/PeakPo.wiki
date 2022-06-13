@@ -1,3 +1,10 @@
+## Executables
+
+Download for your OS from [here](https://drive.google.com/drive/folders/0B0kkQLbYpQDYfnlZZ09wcXltTjhRUDMydkx4R3o4TTUxcXlsTHJHOGlsNXo1ZkJUZ2JlWFk?resourcekey=0-Y-yblW6lsAIfbyA8qKrUmQ&usp=sharing) and install.
+
+
+## Run in Anaconda
+
 ### Step 1. Install Anaconda distribution of python
 
 If you previously installed `PeakPo`, you may already have this setup and therefore you may skip Step 1 and Step 2, and go to Step 3 just for an update.  If you need to create a new environment, you may start from Step 2.
