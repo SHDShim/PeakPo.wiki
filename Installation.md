@@ -49,7 +49,7 @@ Download `Python 3.6` (version 3.9 not tested) from [https://www.anaconda.com/di
 
     At this point we have three difference choices for versions of `pyfai` and `dill`.
 
-    (a) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo`), the above works the best.
+    (a) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo`), execute the following and then go to Step 3.
 
     ```
     conda install -c conda-forge pyfai=0.20.0 dill=0.3.4
