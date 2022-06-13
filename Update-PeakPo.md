@@ -1,3 +1,5 @@
+This is only for the case you install in Anaconda.  If you install executables, you just have to download again installer and install new version.
+
 ## Update PeakPo
 
 1. Open `Terminal` (MacOS or Linux) or `Anaconda Prompt` (Windows).
