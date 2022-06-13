@@ -43,7 +43,7 @@ Download `Python 3.6` (version 3.9 not tested) from [https://www.anaconda.com/di
     ```
 
     __(2021/05/01)__ If the command above fails, try to install modules one by one rather than once.  For example, `conda install -c conda-forge pyqt`, etc.
-    __(2021/05/01)__ `matplotlib >= 3.4` has an incompatibility issue with `PeakPo`.
+    __(2021/05/01)__ `matplotlib >= 3.3` has an incompatibility issue with `PeakPo`.
 
     __(2021/05/01)__ I remove the restriction on macos for `tk=8.6.8`.  A version higher than that in `python=3.6` used to cause segment fault.  Now with `tk=8.6.10` and `python=3.8`, I found no problem anymore.
 
