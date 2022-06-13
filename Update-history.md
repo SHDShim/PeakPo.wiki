@@ -1,3 +1,7 @@
+### 2022/06/13, version 7.7.34:
+
+* From this version, python modules will be fixed for a while and emphasize more on executables to avoid version issues involving python modules.
+
 ### 2020/03/18, version 7.7.30:
 
 * Major update including unit-cell fitting function with other minor improvements.  
