@@ -2,7 +2,7 @@
 
 If you previously installed `PeakPo`, you may already have this setup and therefore you may skip Step 1 and Step 2, and go to Step 3 just for an update.  If you need to create a new environment, you may start from Step 2.
 
-Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
+Download `Python 3.6` (version 3.9 not tested) from [https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/) for your OS and install.  The installation should be straightforward.  
 
 
 ### Step 2. Create a conda environment
@@ -14,7 +14,7 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
 2. Create a `conda` environment for `PeakPo`, for example `pkpo`:
 
     ```
-    conda create --name pkpo python=3.8
+    conda create --name pkpo python=3.6
     ```
     __(2021/05/01)__ For macos, we used to recommend: `conda create --name pkpo python=3.6.6` because of the segmentation fault 11 found for `tk == 8.6.9` for macos.  However, it appears that `Python 3.8` is fine for macos.
 
@@ -33,10 +33,10 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
 5. Install some necessary packages.
 
     ```
-    conda install -c conda-forge pyqt uncertainties pymatgen lmfit periodictable fabio xlwt
+    conda install -c conda-forge scipy=1.4 pyqt=5.9.2 uncertainties pymatgen=2020.12.31 lmfit periodictable fabio=0.12.0 xlwt
     ```
     ```
-    conda install -c conda-forge matplotlib=3.3 qdarkstyle=2.7 statsmodels=0.10
+    conda install -c conda-forge matplotlib=3.2 statsmodels=0.10
     ```
     ```
     pip install pytheos --user
@@ -52,7 +52,7 @@ Download `Python 3.8` (version 3.9 not tested) from [https://www.anaconda.com/di
     (a) If you have never used `PeakPo` before or your `dpp` files made in 2019 or later (environment `pkpo`), the above works the best.
 
     ```
-    conda install -c conda-forge pyfai dill
+    conda install -c conda-forge pyfai=0.20.0 dill=0.3.4
     ```
 
     If you have old `dpp` files, these files may not open properly with the environment created here.  In this case, I suggest to create a different environment with different versions of `pyfai` and `dill`.  In this case, by changing the environment you can still open old `dpp` files.
