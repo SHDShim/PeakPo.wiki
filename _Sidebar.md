@@ -8,7 +8,7 @@
 [FBS](https://github.com/SHDShim/PeakPo/wiki/FBS)  
 [APS setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
-[Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
+[Manage environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
 ### How to run PeakPo
 
