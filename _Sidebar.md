@@ -12,7 +12,7 @@
 
 ### How to run PeakPo
 
-[Run PeakPo](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
+[Run PeakPo in python](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
 
 
 ### Introduction  
