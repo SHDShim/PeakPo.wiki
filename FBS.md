@@ -18,11 +18,6 @@ Install fbs
 pip install fbs
 ```
 
-
-```
-pip install scipy==1.5.4 numpy==1.17 fabio==0.12.0 dill==0.3.4 pyFAI==0.20.0 matplotlib==3.2.0 statsmodels==0.10
-```
-
 ```
 pip install pymatgen==2020.12.31
 ```
@@ -32,9 +27,8 @@ If `certifi` error:
 pip install pymatgen==2020.12.31  --ignore-installed certifi
 ```
 
- 
 ```
-pip install lmfit periodictable xlwt pytheos
+pip install PyQt5==5.9.2 scipy==1.5.4 numpy==1.17 fabio==0.12.0 dill==0.3.4 pyFAI==0.20.0 matplotlib==3.2.0 statsmodels==0.10 lmfit periodictable xlwt pytheos
 ```
 
 ### Windows with official python distribution
