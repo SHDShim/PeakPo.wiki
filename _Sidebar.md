@@ -5,7 +5,7 @@
 
 ### Installation  
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
-[Setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
+[APS setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
