@@ -1,7 +1,20 @@
 ## FBS setup
 
+### Mac with anaconda
 
-### Windows
+Create a new environment
+```
+conda create --name pkpo2022fbs python=3.6
+```
+
+Install pip
+```
+conda install pip
+```
+
+
+
+### Windows with official python distribution
 
 These were installed with official python distribution with virtual environment instructed in `fbs` tutorial.
 
