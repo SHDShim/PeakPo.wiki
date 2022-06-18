@@ -1,5 +1,3 @@
-# APS 13BMD/IDD PeakPo setup
-
 To have the same setup as APS 13IDD/BMD as of June 2022.
 
 ```
