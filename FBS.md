@@ -12,7 +12,24 @@ Install pip
 conda install pip
 ```
 
+Install fbs
 
+```
+pip install fbs
+```
+
+
+```
+pip install scipy==1.5.4 numpy==1.17 fabio==0.12.0 dill==0.3.4 pyFAI==0.20.0 matplotlib==3.2.0 statsmodels==0.10
+```
+
+```
+conda install -c conda-forge pymatgen=2020.12.31
+```
+ 
+```
+pip install conda-forge lmfit periodictable xlwt pytheos
+```
 
 ### Windows with official python distribution
 
