@@ -5,7 +5,7 @@
 
 ### Installation  
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
-[Manage environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments) | [FBS setup](https://github.com/SHDShim/PeakPo/wiki/FBS) | [APS setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
+[Environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments) | [FBS setup](https://github.com/SHDShim/PeakPo/wiki/FBS) | [APS setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [PeakPo with Jupyter](https://github.com/SHDShim/PeakPo/wiki/PeakPo-with-Jupyter)
 
