@@ -5,7 +5,7 @@
 
 ### Installation  
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
-[Other environment setups](https://github.com/SHDShim/PeakPo/wiki/APS-13IDD-BMD-environment)  
+[Setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [Managing modules and environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments)
 
