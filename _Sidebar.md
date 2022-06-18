@@ -45,7 +45,8 @@
 ### Analysis results  
 [Session](https://github.com/SHDShim/PeakPo/wiki/Session)  
 [Output files](https://github.com/SHDShim/PeakPo/wiki/Outputs-in--param-folders)  
-[Publication-ready Cake plot](https://github.com/SHDShim/PeakPo/wiki/Use-PeakPo-to-make-pub-ready-cake-plot)
+[Publication-ready Cake plot](https://github.com/SHDShim/PeakPo/wiki/Use-PeakPo-to-make-pub-ready-cake-plot)  
+[Illustrator-ready PeakPo plot](https://github.com/SHDShim/PeakPo/wiki/Illustrator-ready-PDF-output)
 
 ### Configuration
 [Configuration](https://github.com/SHDShim/PeakPo/wiki/Configuration)  
