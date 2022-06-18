@@ -1,5 +1,7 @@
 ### How to add/remove a kernel in Jupyter from a conda environment
 
+The setup below will allow you to register the PeakPo python environment in Jupyter.  Then you can read `*.dpp` files directly from Jupyter and generate plots.
+
 #### How to add a kernel
 
 ```
