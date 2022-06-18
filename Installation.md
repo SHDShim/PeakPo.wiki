@@ -3,9 +3,9 @@
 Download for your OS from [here](https://drive.google.com/drive/folders/0B0kkQLbYpQDYfnlZZ09wcXltTjhRUDMydkx4R3o4TTUxcXlsTHJHOGlsNXo1ZkJUZ2JlWFk?resourcekey=0-Y-yblW6lsAIfbyA8qKrUmQ&usp=sharing) and install.
 
 
-## Run in Anaconda
+## Run in Anaconda (expert only)
 
-This is perhaps much harder to setup PeakPo unless you are familiar with Anaconda or Miniconda.  
+This is a much harder method to install `PeakPo` unless you are familiar with Anaconda or Miniconda.  
 
 ### Step 1. Install Anaconda distribution of python
 
