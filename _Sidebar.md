@@ -45,7 +45,8 @@
 [Unit-cell fitting](https://github.com/SHDShim/PeakPo/wiki/Unit-cell-parameter-fitting)  
 
 ### Analysis results  
-[Session](https://github.com/SHDShim/PeakPo/wiki/Session)
+[Session](https://github.com/SHDShim/PeakPo/wiki/Session)  
+[Output files in PARAM folders](https://github.com/SHDShim/PeakPo/wiki/Outputs-in--param-folders)
 
 ### Configuration
 [Configuration](https://github.com/SHDShim/PeakPo/wiki/Configuration)  
