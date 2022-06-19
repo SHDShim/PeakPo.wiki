@@ -1,7 +1,5 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
 [FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)  
-
-### Installation   
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
 
 ### Introduction  
