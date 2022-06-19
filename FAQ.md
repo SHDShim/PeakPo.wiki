@@ -2,6 +2,7 @@
 
 This is because of the incompatibility between different versions of `dill` and `pyfai` which are key modules for saving/loading information in `dpp` files.  
 
+**If you use downloaded/installed PeakPo from google drive:** Please contact me (shdshim@gmail.com).  I can compile a right PeakPo version for you.
 
 **If you are familiar with python and anaconda:** To mitigate the problem, I recommend to create different `conda` environments with different versions of `dill` and `pyfai` and switch between them in case you find incompatibility.  Please use them for making new environments with different combinations of `pyfai` and `dill`.  The instruction is available in the `Installation` page of this Wiki.
 
