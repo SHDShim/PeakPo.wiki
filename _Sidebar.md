@@ -6,9 +6,6 @@
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [PeakPo with Jupyter](https://github.com/SHDShim/PeakPo/wiki/PeakPo-with-Jupyter)
 
-### How to run PeakPo  
-[Run PeakPo in python](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
-
 ### Introduction  
 [Data types and functions](https://github.com/SHDShim/PeakPo/wiki/Data-types-and-functions)  
 [Plot and sidebars](https://github.com/SHDShim/peakpo/wiki/User-interface)  
@@ -48,6 +45,7 @@
 
 ### For experts
 
+[Run PeakPo in python](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
 [Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
 [Environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments) | [FBS setup](https://github.com/SHDShim/PeakPo/wiki/FBS) | [APS setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
