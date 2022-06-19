@@ -3,7 +3,6 @@
 
 ### Installation   
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
-[Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [PeakPo with Jupyter](https://github.com/SHDShim/PeakPo/wiki/PeakPo-with-Jupyter)
 
 ### Introduction  
@@ -45,6 +44,7 @@
 
 ### For experts
 [Install in anaconda](https://github.com/SHDShim/PeakPo/wiki/Install-in-anaconda)  
+[Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [Run PeakPo in python](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
 [Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
