@@ -1,16 +1,14 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
 [FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)  
 
-### Installation  
+### Installation   
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
 [Environments](https://github.com/SHDShim/PeakPo/wiki/Managing-modules,-packages,-and-environments) | [FBS setup](https://github.com/SHDShim/PeakPo/wiki/FBS) | [APS setups](https://github.com/SHDShim/PeakPo/wiki/Collection-of-setups)  
 [Update](https://github.com/SHDShim/PeakPo/wiki/Update-PeakPo)  
 [PeakPo with Jupyter](https://github.com/SHDShim/PeakPo/wiki/PeakPo-with-Jupyter)
 
-### How to run PeakPo
-
+### How to run PeakPo  
 [Run PeakPo in python](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
-
 
 ### Introduction  
 [Data types and functions](https://github.com/SHDShim/PeakPo/wiki/Data-types-and-functions)  
