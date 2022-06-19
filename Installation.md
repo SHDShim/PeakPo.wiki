@@ -25,7 +25,8 @@ Download `Python 3.6` (version 3.9 not tested) from [https://www.anaconda.com/di
     ```bash
     conda create --name pkpo python=3.6
     ```
-    __(2021/05/01)__ For macos, we used to recommend: `conda create --name pkpo python=3.6.6` because of the segmentation fault 11 found for `tk == 8.6.9` for macos.  However, it appears that `Python 3.8` is fine for macos.
+    __(2022/06/22)__ For MacOS, any versions of `python 3.6` works.
+    __(2021/05/01)__ For MacOS, we used to recommend: `conda create --name pkpo python=3.6.6` because of the segmentation fault 11 found for `tk == 8.6.9` for MacOS.  However, it appears that `Python 3.8` is fine for macos.
 
     Avoid `Python < 3.5`, because they do not work with `pymatgen`.
 
