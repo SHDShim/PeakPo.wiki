@@ -3,7 +3,7 @@
 This is because of the incompatibility between different versions of `dill` and `pyfai` which are key modules for saving/loading information in `dpp` files.  
 
 
-*If you are familiar with python and anaconda:* To mitigate the problem, I recommend to create different `conda` environments with different versions of `dill` and `pyfai` and switch between them in case you find incompatibility.  Please use them for making new environments with different combinations of `pyfai` and `dill`.  The instruction is available in the `Installation` page of this Wiki.
+**If you are familiar with python and anaconda:** To mitigate the problem, I recommend to create different `conda` environments with different versions of `dill` and `pyfai` and switch between them in case you find incompatibility.  Please use them for making new environments with different combinations of `pyfai` and `dill`.  The instruction is available in the `Installation` page of this Wiki.
 
 ### PeakPo does not remember the changes in background ROI in the process tab when I open a new base pattern.  Can I fix this?
 
