@@ -44,7 +44,7 @@
 [Configuration](https://github.com/SHDShim/PeakPo/wiki/Configuration)  
 
 ### For experts
-
+[Install in anaconda](https://github.com/SHDShim/PeakPo/wiki/Install-in-anaconda)  
 [Run PeakPo in python](https://github.com/SHDShim/peakpo/wiki/Run-PeakPo)  
 [Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
 [Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
