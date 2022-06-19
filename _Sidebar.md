@@ -1,7 +1,4 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
-[Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
-[Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
-[FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
 
 ### Installation  
 [Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
@@ -50,3 +47,9 @@
 
 ### Configuration
 [Configuration](https://github.com/SHDShim/PeakPo/wiki/Configuration)  
+
+### For experts
+
+[Update history](https://github.com/SHDShim/PeakPo/wiki/Update-history)  
+[Issues and Suggestions](https://github.com/SHDShim/PeakPo/wiki/Dependency-issues)  
+[FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)
