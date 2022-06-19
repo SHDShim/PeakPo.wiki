@@ -8,7 +8,7 @@ The minimum requirement for `PeakPo` is 1D diffraction patterns in the `chi` for
 
 - __`poni` file__  This is the calibration file you make in `DIOPTAS`.  
 
-- __`jcpds` files__ Diffraction peak position files.  Some files are provided in my [JCODS GitHub repo](https://github.com/SHDShim/JCPDS).
+- __`jcpds` files__ Diffraction peak position files.  Some files are provided in my [JCODS GitHub repo](https://github.com/SHDShim/JCPDS).  You can also make JCPDS files using [JCPDSTools](https://github.com/SHDShim/JCPDSTools) software.  Link for the JCPDSTools executables can be found in the JCPDSTools GitHub page.
 
 ## Where to save data files
 
