@@ -6,7 +6,7 @@ Try to achieve the best alignment between the expected peak positions from JCPDS
 
 ### Step 2. Peak fitting 
 
-Once you have good tweaks, the information can be carried over to peak fitting.  As you will see, you can use the tweaked peak positions as starting values for peak fitting.  Additional benefit here is that Miller indices will be also stored during peak fitting.  This will be ultimately transferred to unit-cell fitting.  
+Once you have good tweaks, the information can be carried over to peak fitting.  As you will see, you can use the tweaked peak positions as starting values for peak fitting.  Additional benefit here is that Miller indices will be also stored during peak fitting.  This will be ultimately transferred to unit-cell fitting.  I strongly recommend to divide a pattern into 4-5 different angular ranges and then fit them separately as sections.  Then the fitting results will be much better and the fitting will be much faster.  The unit-cell fitting menu in PeakPo allow you to collect peak fitting results from different sections and then use them together for unit-cell fitting.
 
 ### Step 3. Unit-cell fitting
 
