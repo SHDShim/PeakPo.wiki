@@ -1,5 +1,11 @@
 Once you explain most of the peaks found in your diffraction pattern in `JCPDS Twk` then you are ready to conduct peak fitting.  The function can be found in the `PeakFit` tab.  The `PeakFit` tab consists of three sub tabs: `Sections`, `Peaks`, and `Config`.
 
+A few tips:
+
+- I strongly recommend to divide a pattern into 4-5 different angular ranges and then fit them separately as sections.  You do not want to have more than 10 peaks to fit simultaneously in one section for example.  This will make the fitting extremely slow and sometimes inaccurate.  
+-  The unit-cell fitting menu in PeakPo allow you to collect peak fitting results from different sections and then use them together for unit-cell fitting.  So it is completely fine to have peaks from different phases in a section.  It is also fine to have peaks from a phase in multiples of sections.  They will be all collected properly and fitting to single phases in PeakPo's unit-cell fitting menu.  
+- Don't be afraid of excluding very weak peaks at noise level.  They are going to make your unit-cell fitting worse.  
+
 ## Setup a fit section
 
 It is challenging and slow to fit the entire angular range of a diffraction pattern in once.  In `PeakPo`, I recommend to divide your diffraction pattern into 5-10 or even more sections and then conduct fitting individually.  
