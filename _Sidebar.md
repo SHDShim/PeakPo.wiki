@@ -1,6 +1,6 @@
 [Home](https://github.com/SHDShim/peakpo/wiki)  
 [FAQ](https://github.com/SHDShim/PeakPo/wiki/FAQ)  
-[Installation](https://github.com/SHDShim/PeakPo/wiki/Installation)  
+[Installation and Update](https://github.com/SHDShim/PeakPo/wiki/Installation-and-Update)  
 
 ### Introduction  
 [Data types and functions](https://github.com/SHDShim/PeakPo/wiki/Data-types-and-functions)  
