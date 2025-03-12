@@ -4,7 +4,7 @@
 
 `PeakPo` enables you to identify phases at different pressures and temperatures.  Key information to provide as a user is `JCPDS` files.  `PeakPo` collects user input of `JCPDS` files and make a `jlist`.  `JCPDS` files can be added to the `jlist` by pressing the `+` button in the `Selected` box of the `JCPDS` tab.  
 
-<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Jlist_tweak_menu.png" width=500>
+<img src="https://www.dropbox.com/scl/fi/yjmgnvjo3dwmqumj6rnk7/Jlist_tweak_menu.png?rlkey=mufaphazbvedt5bnouo6bj5vr&raw=1" width=500>
 
 ## Control a jlist
 
