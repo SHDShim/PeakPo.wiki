@@ -6,7 +6,7 @@ When you have a multi-phase sample, the peak overlap becomes a serious problem i
 
 In the `JCPDS` tab, the excel style table allows you to change the b/a and c/a ratios, as well as other parameters.  By adjusting these two values, you can improve the match between the predicted peak positions from JCPDS and the observed positions.  You may also tweak V0, which will move all the peaks to the same direction.
 
-<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Jlist_tweak_list.png" width=600>
+<img src="https://www.dropbox.com/scl/fi/ct8aqnttdmclvw5415xa5/Jlist_tweak_list.png?rlkey=pt4o1gf3hkdqi2491ydm9wpw1&raw=1" width=600>
 
 In a `tweak` fitting, the volume is always fixed to the value predicted from EOS at the pressure and temperature conditions you have.  So you can think of this as a constrained visual unit-cell fitting.
 
