@@ -4,7 +4,7 @@ A __base pattern__ is an 1D diffraction pattern in the `chi` format.  A base pat
 
 ## Open a base pattern
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Main.png]]
+<img src="https://www.dropbox.com/scl/fi/kcuiq7dmdnelwy2nzeii9/Main.png?rlkey=wctnowc3056db9l6n0x5utgp4&raw=1" width=800>
 
 You may set a base pattern by opening a `chi` file using the `Open` push button in the `base pattern` box of the `Main` tab.  As discussed earlier, it is the best if you have the `chi`, `tif`, and `poni` files all in one folder.
 
