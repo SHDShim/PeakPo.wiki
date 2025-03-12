@@ -22,17 +22,17 @@ Once you are happy with the section setup, you can go to the `Peaks` subtab in t
 
 The next step is to input starting values for peak position. The real strength of `PeakPo` is to be able to use the tweak information for the starting values of peak fitting.  Click the `From jlist` button, you will see many vertical dashed lines showing up and many new rows showing up in the pink table area.  You may find that Miller indices and phase names are successfully populated in the table.  
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit3.png]]
+<img src="https://www.dropbox.com/scl/fi/w87fbbtvpf8k32zn9s48t/PeakFit3.png?rlkey=v5a2u0jwbni6jn4p6pdw4b6jk&raw=1" width=800>
 
 Sometimes you may have some extra lines from unknown phases.  In this case, you may manually provide starting values for peak positions. Click the `From mouse` button. In the 1D pattern graph, click the positions of unidentified lines.  When you left click you will see a dashed vertical line showing up in the graph. At the same time you will find a row added to the pink table area with hkl = 000.  To remove a line, you do right click at the peak position.   
 
 Note that if your `zoom` button in the `matplotlib` toolbar is at `pressed` state (darkened), then the manual mouse input would not work.  In this case, you have to click the `zoom` icon button once more to release the state to mouse input.
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit2.png]]
+<img src="https://www.dropbox.com/scl/fi/vzju9yr254k7egdruxiwe/PeakFit2.png?rlkey=tq0zo2aj9i2o4l7mhlmnunmsi&raw=1" width=800>
 
 As shown below, some JCPDS predicted lines do not exist with sufficient intensity in your diffraction pattern, likely because they are weak lines.  In this case, you can delete those lines by moving your mouse cursor near to those peaks and do right click.
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit4.png]]
+<img src="https://www.dropbox.com/scl/fi/8or9ra9xa8ieba6k0jkw9/PeakFit4.png?rlkey=52tiyygtyvnnosjp5s7zcojxu&raw=1" width=800>
 
 ## Configure starting values and conditions for fitting
 
@@ -48,13 +48,13 @@ In the `Config` tab, you can also control order of polynomial background functio
 
 Another important feature in the `Config` tab is the `Vary` checkboxes.  Each check box is assigned to a peak parameter, such as amplitude, center, FWHM, or n_L.  You can fix some parameters during peak fitting if necessary.  For unstable peak fitting, this provides a very powerful handle on the problem.
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit5.png]]
+<img src="https://www.dropbox.com/scl/fi/8or9ra9xa8ieba6k0jkw9/PeakFit4.png?rlkey=52tiyygtyvnnosjp5s7zcojxu&raw=1" width=800>
 
 ## Conduct fitting and save the results
 
 Now you are ready to perform fitting.  You just have to go back to the `Peaks` subtab and click the `Fit` button.
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit6.png]]
+<img src="https://www.dropbox.com/scl/fi/gu0lu4q00b1k9bcug26k0/PeakFit6.png?rlkey=amsukopx4ysu9ywz96mkq9e1x&raw=1" width=800>
 
 After sometime (typically a few second), you will see red pattern appearing on top of white pattern.  The red pattern is the calculated diffraction pattern after peak fitting.  Now your pink area table shows the fit result.
 
@@ -64,7 +64,7 @@ Once you are happy with the result, then click the `Save` button.  Once you clic
 
 Now, if you click the disk-shaped `Save` icon in the `PeakPo` toolbar (top right), the table area becomes white, which means the information is now saved in the `dpp` file.  
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit7.png]]
+<img src="https://www.dropbox.com/scl/fi/t8vqd7zzxqm6nq4aiym5w/PeakFit7.png?rlkey=bg9wipecn96kqjv451f19axnz&raw=1" width=800>
 
 ## Some tips
 
