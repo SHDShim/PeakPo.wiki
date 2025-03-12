@@ -10,8 +10,8 @@ Download and install Anaconda or Miniconda for your operating system from the of
 **For macOS users:**  
 - The PyQt version used in this release is supported only on Intel-based Macs.  
 - If you are using an Apple Silicon Mac (M1/M2/M3), you need to run Terminal in Rosetta mode and install the Intel version of Anaconda/Miniconda.  
-  See instructions in this Google Slide:  
-  🔗 [Rosetta Installation Guide](https://docs.google.com/presentation/d/11nTraMvenpO7E3Cg7NAH2Qa4UpTwjJVcexdU-CPNE9Q/edit?usp=sharing)
+  See instructions in this website:  
+  🔗 [Rosetta Installation Guide](https://taylorreiter.github.io/2022-04-05-Managing-multiple-architecture-specific-installations-of-conda-on-apple-M1/)
 
 ---
 
