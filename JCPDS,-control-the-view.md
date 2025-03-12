@@ -1,4 +1,4 @@
-<img src="https://www.dropbox.com/scl/fi/murf7z0k81b8lmw5ybfjz/Jlist.png?rlkey=bolouvcoko3v1bwfodi3ct8ft&raw=1" width=600>
+<img src="https://www.dropbox.com/scl/fi/murf7z0k81b8lmw5ybfjz/Jlist.png?rlkey=bolouvcoko3v1bwfodi3ct8ft&raw=1" width=900>
 
 ## Control JCPDS vertical bars
 
