@@ -1,4 +1,4 @@
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake_integration.png]]
+<img src="https://www.dropbox.com/scl/fi/34y91x7jagii39it90cjf/Cake_integration.png?rlkey=3p40hpypi5m1qpt41xce2nc8r&raw=1" width=800>
 
 ## Azimuthal integration
 
