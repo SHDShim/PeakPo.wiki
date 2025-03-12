@@ -4,7 +4,7 @@ X-ray patterns measured through diamond-anvil cell often have very intense backg
 
 Background subtraction is a convenient feature but also you need to be careful.  Because of this concern, default setting for the `Bg sub` checkbox in the `Plot control` box in the `Main` tab is uncheck.  
 
-<img src="https://www.dropbox.com/scl/fi/lkx9ixuj85ze9hw4dnpyr/Background_parameters.png?rlkey=9zf1qukpact4m9g68yub9xshp&dl=0" width="400">
+<img src="https://www.dropbox.com/scl/fi/lkx9ixuj85ze9hw4dnpyr/Background_parameters.png?rlkey=9zf1qukpact4m9g68yub9xshp&raw=1" width="400">
 
 ## Background parameters
 
