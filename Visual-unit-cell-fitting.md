@@ -2,7 +2,7 @@ When you have a multi-phase sample, the peak overlap becomes a serious problem i
 
 ## Tweak in JCPDS
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Jlist_tweak.png]]
+<img src="https://www.dropbox.com/scl/fi/jaqfzlwpizr37zmyl0wvh/Jlist_tweak.png?rlkey=qhg5m4p2cfzss63zmiu8a47kw&raw=1" width=800>
 
 In the `JCPDS` tab, the excel style table allows you to change the b/a and c/a ratios, as well as other parameters.  By adjusting these two values, you can improve the match between the predicted peak positions from JCPDS and the observed positions.  You may also tweak V0, which will move all the peaks to the same direction.
 
