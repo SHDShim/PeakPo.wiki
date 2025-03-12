@@ -1,3 +1,7 @@
+# How to update
+
+If you have installed `PeakPo` before, you may conduct Step 2 below only.  Make sure you update paths in `peakpo.bat` or `peakpo.command` for the new version if you use those to run `PeakPo`. 
+
 # Installing PeakPo in Anaconda/Miniconda
 
 ## Step 1: Install Anaconda or Miniconda
