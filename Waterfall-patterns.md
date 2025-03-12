@@ -1,4 +1,4 @@
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Waterfall.png]]
+<img src="https://www.dropbox.com/scl/fi/bl2l1e24lq31b1l3bsgcb/Waterfall.png?rlkey=8sl51hfiyvakfgyjp9pss1zfb&raw=1" width=900>
 
 Often you need to compare your base pattern with other diffraction patterns.  For example, you want to compare how diffraction patterns have changed before and after heating.  You may also want to compare the diffraction patterns obtained for narrow azimuthal angle range.  
 
