@@ -2,7 +2,7 @@
 
 In the `Gray scale` box of the `Cake2` tab, you can find the sliders to control the intensities for the white and black colors in the `cake` image. 
 
-<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Cake_controlscale.png" width=400>
+<img src="https://www.dropbox.com/scl/fi/jsr8b0pq5v7notd7t3cr1/Cake_controlscale.png?rlkey=hyzi7jydzh9v39oss57684466&raw=1" width=400>
 
 To adjust for a new image, first click the `Reset` button.  It will show a new max. value in the box above.  The number is the maximum intensity found in your diffraction image.
 
