@@ -8,7 +8,7 @@ For spotty diffraction patterns, it is useful to integrate diffraction image for
 
 Sometimes you have a few diffraction spots from a course grained polycrystalline samples.  Although they are intense locally in the `cake` image, if you have only a few of them, the integration for the entire azimuthal angle range is not ideal because those peaks will become very weak in the 1D pattern. In this case, it is desirable to integrate for the azimuthal angle ranges where the diffraction spots exist.  
 
-<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Cake_integration_menu.png" width=400>
+<img src="https://www.dropbox.com/scl/fi/ilv9t9qwod8ymvycksu89/Cake_integration_menu.png?rlkey=fjf5660ao1knk83kk6iidasn1&raw=1" width=400>
 
 ## Selecting azimuthal ranges
 
