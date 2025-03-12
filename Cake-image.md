@@ -1,4 +1,4 @@
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Cake.png]]
+<img src="https://www.dropbox.com/scl/fi/p4w600eiek8he33zthtt5/Cake.png?rlkey=tb8ucn8l3lewuvsdhxh9rocdw&raw=1 width=800>
 
 Cake image is the unrolled diffraction image.  It is not a raw data image but contains important information which cannot be obtained from a diffraction pattern.  
 
