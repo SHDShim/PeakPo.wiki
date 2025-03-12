@@ -1,6 +1,6 @@
 ## Toolbar for the plot
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Icons.png]]
+<img src="https://www.dropbox.com/scl/fi/33mhnfo4pd4ywg67l9ndu/Icons.png?rlkey=qv14kex1rod3upncf2hpolbhv&raw=1" width=800>
 
 `PeakPo` makes plots using the `matplotlib` package.  Although slow, `matplotlib` provides high quality publication ready plots.  
 
