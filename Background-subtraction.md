@@ -1,4 +1,4 @@
-<img src="https://www.dropbox.com/scl/fi/e0wjjgu1feafr4u5xuwq9/Background.png?rlkey=h2qjhb1k4dnpml7od54cl5efu&raw=1" width="400">
+<img src="https://www.dropbox.com/scl/fi/e0wjjgu1feafr4u5xuwq9/Background.png?rlkey=h2qjhb1k4dnpml7od54cl5efu&raw=1" width="800">
 
 X-ray patterns measured through diamond-anvil cell often have very intense background.  `PeakPo` provides background subtraction function to reveal weak peaks better.  
 
