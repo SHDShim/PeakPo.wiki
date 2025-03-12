@@ -12,7 +12,7 @@ It is challenging and slow to fit the entire angular range of a diffraction patt
 
 It is normally good idea to include 1-5 lines per section.  It is also important to make sure that peaks are sufficiently away from the edges of a section. The pattern below shows a good example.
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PeakFit1.png]]
+<img src="https://www.dropbox.com/scl/fi/n53k93tss5eb3l60aek4a/PeakFit1.png?rlkey=9s2bwme8uxgsi1ccz9yjrgddd&raw=1" width=800>
 
 To select a section, activate the `zoom` mode by clicking the magnifying lens shape icon in the `matplotlib` toolbar (top left).  Then you can draw a red dashed rectangle for an angular range to fit.  Then a zoom-in view of the selected area will appear as above.
 
