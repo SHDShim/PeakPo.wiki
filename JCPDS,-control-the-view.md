@@ -1,4 +1,4 @@
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Jlist.png]]
+<img src="https://www.dropbox.com/scl/fi/murf7z0k81b8lmw5ybfjz/Jlist.png?rlkey=bolouvcoko3v1bwfodi3ct8ft&raw=1" width=600>
 
 ## Control JCPDS vertical bars
 
