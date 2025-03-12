@@ -18,7 +18,7 @@ For the `jcpds` files, I recommend to have them in a folder separate from data f
 
 ## What does it plot
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Waterfall.png]]
+<img src="https://www.dropbox.com/scl/fi/bl2l1e24lq31b1l3bsgcb/Waterfall.png?rlkey=8sl51hfiyvakfgyjp9pss1zfb&raw=1" width=800>
 
 `PeakPo` has the following plot components.
 
