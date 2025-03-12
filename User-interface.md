@@ -1,6 +1,6 @@
 ## Plot and sidebar
 
-[[https://github.com/SHDShim/peakpo-v7/raw/master/screenshots_for_wiki/Waterfall.png]]
+<img src="https://www.dropbox.com/scl/fi/bl2l1e24lq31b1l3bsgcb/Waterfall.png?rlkey=8sl51hfiyvakfgyjp9pss1zfb&raw=1" width=800>
 
 The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  The sidebar has controllers (toolbar, buttons, checkboxes, and inputs) for the plot.  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  
 
@@ -8,7 +8,7 @@ In addition, between the plot window and the sidebar, you may find a thin vertic
 
 ## Tabs in the sidebar
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Tabs.png]]
+<img src="https://www.dropbox.com/scl/fi/b1xpriwoeon68wj9ky71p/Tabs.png?rlkey=lkrdxys14sa3jvpem696vpy9e&raw=1" width=800>
 
 `PeakPo` has several tabs for different functions.
 
