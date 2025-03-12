@@ -1,4 +1,4 @@
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/Jlist_tweak.png]]
+<img src="https://www.dropbox.com/scl/fi/jaqfzlwpizr37zmyl0wvh/Jlist_tweak.png?rlkey=qhg5m4p2cfzss63zmiu8a47kw&raw=1" width=800>
 
 ## Make a jlist
 
