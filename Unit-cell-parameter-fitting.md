@@ -2,7 +2,7 @@
 
 Once you finish your peak fitting for all the peaks you have in diffraction pattern, you can go to the `UCFit` tab.  Click the `Collect` button.  You will find that your combo box is now filled with different phase names (they are from your JCPDS file names).  If you choose a phase in the combo box, the table below will be populated with the peak fitting results for the phase.
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/UCFit1.png]]
+<img src="https://www.dropbox.com/scl/fi/jmngbu6u01fd8pih4rdyl/UCFit1.png?rlkey=7a0q7bcauxdt2y720oi9mroy9&raw=1" width=800>
 
 Also, you need to make sure the crystal system is correctly read from your jcpds file.  The crystal system is shown in the second combo box in the `UCFit` tab.
 
