@@ -14,13 +14,13 @@ If you hold `y` key while you draw `zoom` box in the `Zoom` mode, you will fix t
 
 ## Toolbar for frequently used functions
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/toolbar.png]]
+<img src="https://www.dropbox.com/scl/fi/98gbxo6cy86io42nj9tv4/toolbar.png?rlkey=jwrto5zn41b08hiy0wflxl6u0&raw=1" width=800>
 
 `PeakPo` provides its own toolbar for frequently used functions.  From the left, "zoom out", "save session", "open previous file", "add current pattern to waterfall list", "open next file", "increase pressure", "decrease pressure", "increase temperature", "set temperature to 300 K", and "decrease temperature".  The step size for file navigation, pressure change, and temperature change are all read directly from the step size spin boxes in the main tab.  
 
 ## Plot control box
 
-[[https://github.com/SHDShim/peakpo-v7/blob/master/screenshots_for_wiki/PlotControl.png]]
+<img src="https://www.dropbox.com/scl/fi/t4skzw6w50xizojiffygd/PlotControl.png?rlkey=9k21ln7e48340p0sigr0yqvin&raw=1" width=800
 
 In the `Main` tab, `PeakPo` provides the `Plot control` box with several checkboxes.  These checkboxes provide shortcuts to control the plot.  
 
