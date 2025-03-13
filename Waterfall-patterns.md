@@ -4,7 +4,7 @@ Often you need to compare your base pattern with other diffraction patterns.  Fo
 
 `Peakpo` can plot your base patterns together with other diffraction patterns.  The functions are available in the `Waterfall` tab.  
 
-<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Waterfall_menu.png" width=500>
+<img src="https://www.dropbox.com/scl/fi/4tt9lotj5u3ny1vuz6u1b/Waterfall_menu.png?rlkey=x1za4wxicclx09354lzwy3obp&raw=1" width=500>
 
 ## Add waterfall patterns
 
