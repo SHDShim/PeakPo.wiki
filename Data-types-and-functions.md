@@ -4,15 +4,15 @@ The minimum requirement for `PeakPo` is 1D diffraction patterns in the `chi` for
 
 - __`chi` files__  For example, `chi` files integrated from `DIOPTAS`.
 
-- __`tif` or `mar345` files__  Diffraction images files.  Basically the raw data files.
+- __ Diffraction image files, such as `h5`, `tif`, or `mar345` files__  Basically the raw data files.
 
-- __`poni` file__  This is the calibration file you make in `DIOPTAS`.  
+- __`poni` file__  The calibration file from `DIOPTAS`.  
 
 - __`jcpds` files__ Diffraction peak position files.  Some files are provided in my [JCODS GitHub repo](https://github.com/SHDShim/JCPDS).  You can also make JCPDS files using [JCPDSTools](https://github.com/SHDShim/JCPDSTools) software.  Link for the JCPDSTools executables can be found in the JCPDSTools GitHub page.
 
 ## Where to save data files
 
-The best practice for `PeakPo` is to copy the `chi`, `tif`, and `poni` files of your dataset all in the same data folder.  This data folder can be located anywhere in your hard drive.  I strongly recommend __not__ to save any data files in the `PeakPo` folder because you do not want to mix the `PeakPo` files with your data files.  Note that you will overwrite files in the `PeakPo` folder when you update `PeakPo`.
+The best practice for `PeakPo` is to copy the diffraction image files and `chi` files in the same data folder.  This data folder can be located anywhere in your hard drive.  I strongly recommend __not__ to save any data files in the `PeakPo` folder because you do not want to mix the `PeakPo` files with your data files.  Note that you will overwrite files in the `PeakPo` folder when you update `PeakPo`.
 
 For the `jcpds` files, I recommend to have them in a folder separate from data files.  
 
