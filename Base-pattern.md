@@ -1,33 +1,33 @@
-## What is a base pattern?
+## What is a Base Pattern?
 
-A __base pattern__ is an 1D diffraction pattern in the `chi` format.  A base pattern is normally obtained from a software, such as `DIOPTAS`.  `PeakPo` requires users to have a base pattern.
+A **base pattern** is a 1D diffraction pattern in the `chi` format. It is typically obtained from software such as `DIOPTAS`. `PeakPo` requires users to have a base pattern file to perform further analysis.
 
-## Open a base pattern
+## Opening a Base Pattern
 
 <img src="https://www.dropbox.com/scl/fi/kcuiq7dmdnelwy2nzeii9/Main.png?rlkey=wctnowc3056db9l6n0x5utgp4&raw=1" width=800>
 
-You may set a base pattern by opening a `chi` file using the `Open` push button in the `base pattern` box of the `Main` tab.  As discussed earlier, it is the best if you have the `chi`, `tif`, and `poni` files all in one folder.
+To set a base pattern, click the `Open` button in the **base pattern** box of the `Main` tab and select a `chi` file. For optimal workflow, it's recommended to store the `chi`, `tif`, and `poni` files in the same folder.
 
-When you open a base pattern in this way, `PeakPo` sets the folder of the base pattern file as a working folder. 
+When you open a base pattern this way, `PeakPo` sets the folder containing the base pattern file as the working directory.
 
-## Navigate a large dataset
+## Navigating a Large Dataset
 
-Once you load a base pattern, you can navigate a large dataset by using the navigation buttons in the `base pattern` box of the `Main` tab.  The `step` spin box provides the step size for the forward and backward buttons (`<` and `>`).  
+Once a base pattern is loaded, you can easily navigate through a large dataset using the navigation buttons in the **base pattern** box of the `Main` tab. The `step` spin box defines the step size for the forward and backward navigation buttons (`<` and `>`).
 
-## Quick move to the latest diffraction pattern
+## Quickly Move to the Latest Diffraction Pattern
 
-`PeakPo` also provides push buttons to go to the first and last files of the dataset (`|<` and `>|`, respectively).  By using the radio buttons, you can sort the file name list by their time stamp or their name.  For example, with the `Time` radio button chosen, clicking the `>|` push button will open the latest XRD pattern in your folder.
+`PeakPo` also provides buttons to jump to the first and last files of the dataset (`|<` and `>|` buttons, respectively). Additionally, you can sort the file list by either file name or timestamp using the radio buttons. For example, selecting the `Time` radio button will allow you to quickly access the most recent XRD pattern by clicking the `>|` button.
 
-## Make PeakPo faster
+## Speeding Up `PeakPo`
 
-`PeakPo` can be quite slow because of the several factors.  `PeakPo` uses `Matplotlib` and it is not the fastest plotting package.  Background subtraction takes some time.  Making cake image takes time.  In order for faster navigation through a large dataset using `PeakPo`, it saves background and background subtracted 1D patterns and cake images in the `temporary-pkpo` folder.  The folder is a subfolder of the folder where you have `chi` and `tif` files.  
+`PeakPo` can be slow for several reasons, such as the use of `Matplotlib` for plotting (which isn't the fastest library) and the time it takes for background subtraction and cake image creation. To speed up navigation through large datasets, `PeakPo` saves background-subtracted 1D patterns and cake images in a `temporary-pkpo` folder. This folder is a subdirectory of the folder containing your `chi` and `tif` files.
 
-What this means is that when you open a `chi` file for the first time, `PeakPo` may feel slower, because it has to process for background subtraction and cake images, because they are not available in the temporary folder.  Once you view a `chi` file, `PeakPo` can find the processed data in the temporary folder and therefore become faster.  
+When you open a `chi` file for the first time, `PeakPo` may seem slower as it processes background subtraction and cake images, since these files aren't yet available in the temporary folder. However, once you've viewed a `chi` file, `PeakPo` can quickly access the preprocessed data from the temporary folder, resulting in faster performance.
 
-This behavior can be controlled.  What if you need to force `PeakPo` to regenerate the temporary files?  `PeakPo` provides options for these cases.  You may find some checkboxes in the `Temporary Files` box of the `Process` tab.  If you uncheck the boxes, you will force `PeakPo` to reprocess those.
+This behavior is customizable. If you need to force `PeakPo` to regenerate the temporary files, you can control this by unchecking specific boxes in the **Temporary Files** section of the **Process** tab. Unchecking these boxes will prompt `PeakPo` to reprocess the necessary files.
 
-## Pressure and temperature
+## Pressure and Temperature
 
 <img src="https://www.dropbox.com/scl/fi/cuu3lfakm3u87k87tr30d/Main_stepsize.png?rlkey=fn2z2ghe9pksmfhqqxb7xi1r0&raw=1" width=500>
 
-`PeakPo` provides inputs for pressure and temperature in this tab.  The large spin boxes are for the pressure and temperature values.  The small spin boxes below the large spin boxes are for the steps.  The little push buttons near the step spin boxes are the shortcut button for frequently used steps. 
+In the **Main** tab, `PeakPo` provides input fields for adjusting pressure and temperature. The large spin boxes are used to set the pressure and temperature values. The smaller spin boxes below them are for setting step sizes. The buttons next to the step spin boxes serve as shortcuts for frequently used step sizes.
