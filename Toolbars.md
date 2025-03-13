@@ -53,4 +53,4 @@ In the `Main` tab, `PeakPo` provides the `Plot Control` box with several checkbo
 
 - The **Bg sub** checkbox, when selected, shows the background-subtracted diffraction patterns. If unchecked, the raw diffraction pattern with the calculated background will be shown.
 
-- If **Vert. cursor** is checked, the mouse cursor will change to a red dashed vertical line, which extends from the 1D diffraction pattern to the 2D cake image. This allows for a direct comparison between the 1D and 2D features.
+- If **Vert. cursor** is checked, the mouse cursor will change to a red dashed vertical line, which extends from the 1D diffraction pattern to the 2D cake image. This helps for a direct comparison between the 1D and 2D features.
