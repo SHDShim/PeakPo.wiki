@@ -30,11 +30,11 @@ The horizontal slider in the **View** box of the **Waterfall** tab adjusts the g
 
 ## Making a Pattern in the Waterfall the Base Pattern
 
-Sometimes, it’s useful to swap one of the patterns in the waterfall with the base pattern. This is especially helpful if you want to quickly check the **cake** image of a waterfall pattern. To do this, first highlight the waterfall pattern you want to use as the base pattern, then press the `Set as base ptn` button. This will swap the highlighted waterfall pattern with your current base pattern.
+Sometimes, it is useful to swap one of the patterns in the waterfall with the base pattern. This is especially helpful if you want to quickly check the **cake** image of a waterfall pattern. To do this, first highlight the waterfall pattern you want to use as the base pattern, then press the `Set as base ptn` button. This will swap the highlighted waterfall pattern with your current base pattern.
 
 ## Waterfall of Diffraction Patterns with Different X-ray Energies
 
-When creating a waterfall plot from diffraction patterns measured with different X-ray energies, it’s useful to convert all the patterns to the same energy. You can do this by checking the `Convert to base pattern wavelength` checkbox in the **View** box.
+When creating a waterfall plot from diffraction patterns measured with different X-ray energies, it is useful to convert all the patterns to the same energy. You can do this by checking the `Convert to base pattern wavelength` checkbox in the **View** box.
 
 ## Normalizing Diffraction Intensities of Waterfall Patterns
 
