@@ -1,29 +1,29 @@
-## Plot and sidebar
+## Plot and Sidebar
 
 <img src="https://www.dropbox.com/scl/fi/bl2l1e24lq31b1l3bsgcb/Waterfall.png?rlkey=8sl51hfiyvakfgyjp9pss1zfb&raw=1" width=800>
 
-The `PeakPo` user interface consists of a plot window (left) and a sidebar (right).  The sidebar has controllers (toolbar, buttons, checkboxes, and inputs) for the plot.  By changing the size of the `PeakPo` window you can adjust the size of of the plot window and the sidebar.  
+The `PeakPo` user interface consists of two main sections: the plot window (on the left) and the sidebar (on the right). The sidebar contains various controllers, such as toolbars, buttons, checkboxes, and input fields, to interact with the plot.
 
-In addition, between the plot window and the sidebar, you may find a thin vertical line.  If you grab this line and move horizontally, you can adjust the size of the side bar relative to the plot window.  This is useful when you need to see entire JCPDS table.  You can even remove the side bar.  This can be used for presentation.
+You can adjust the size of both the plot window and the sidebar by resizing the `PeakPo` window. Additionally, you will notice a thin vertical line separating the plot window and the sidebar. By clicking and dragging this line horizontally, you can resize the sidebar relative to the plot window. This feature is particularly useful when you need to view the entire JCPDS table. You can even completely hide the sidebar, which is helpful for presentations.
 
-## Tabs in the sidebar
+## Tabs in the Sidebar
 
 <img src="https://www.dropbox.com/scl/fi/b1xpriwoeon68wj9ky71p/Tabs.png?rlkey=lkrdxys14sa3jvpem696vpy9e&raw=1" width=800>
 
-`PeakPo` has several tabs for different functions.
+`PeakPo` includes several tabs, each serving a specific function. Note that the tab structure has been updated for more efficient navigation, but the following tabs remain available in all recent versions of `PeakPo`:
 
-- __Main__: This tab has most commonly used functions with some quick plot controls. 
+- **Main**: This tab contains the most commonly used functions and quick plot controls.
 
-- __Waterfall__: You can make a list for waterfall patterns and control the waterfall plot in this tab.
+- **Waterfall**: In this tab, you can create a list of waterfall patterns and control their associated plots.
 
-- __Cake__: You can control cake image view in this tab.  It also provides tools to conduct selective integration.
+- **Cake**: This tab provides tools to control the cake image view and perform selective integration.
 
-- __JCPDS__: You can create a `jcpds` list in this tab and control plots of `jcpds`.
+- **JCPDS**: Use this tab to create a list of `JCPDS` files and control the associated plots.
 
-- __UCFit__: You can conduct unit-cell parameter fitting using the peak fitting results (see PeakFit tab).
+- **UCFit**: This tab allows you to perform unit-cell parameter fitting using peak fitting results (see the PeakFit tab).
 
-- __Bkgn__: You can control the two theta range and fit parameters for the background subtraction.
+- **Bkgn**: Here, you can control the 2-theta range and fit parameters for background subtraction.
 
-- __PeakFit__: This tab contains three sub tabs to conduct peak fitting.
+- **PeakFit**: This tab contains three sub-tabs that allow you to conduct peak fitting.
 
-- __Config__: This tab provides menus for changing configurations.
+- **Config**: This tab provides various menus for adjusting software configurations.
