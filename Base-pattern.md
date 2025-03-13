@@ -28,6 +28,6 @@ This behavior can be controlled.  What if you need to force `PeakPo` to regenera
 
 ## Pressure and temperature
 
-<img src="https://github.com/SHDShim/PeakPo/blob/master/screenshots_for_wiki/Main_stepsize.png" width=500>
+<img src="https://www.dropbox.com/scl/fi/cuu3lfakm3u87k87tr30d/Main_stepsize.png?rlkey=fn2z2ghe9pksmfhqqxb7xi1r0&raw=1" width=500>
 
 `PeakPo` provides inputs for pressure and temperature in this tab.  The large spin boxes are for the pressure and temperature values.  The small spin boxes below the large spin boxes are for the steps.  The little push buttons near the step spin boxes are the shortcut button for frequently used steps. 
