@@ -34,6 +34,6 @@ For the `jcpds` files, I suggest storing them in a folder separate from your dat
 
 - **Ucfit**: A tool that reads peak fitting results in `PeakPo` (see below) along with `JCPDS` data and performs unit-cell fitting. It provides advanced statistical analysis for improved unit-cell fitting, similar to the UnitCell program by T. J. B. Holland and S. A. T. Redfern (1997).
 
-- **Background**: Internally fitted results used to subtract backgrounds from diffraction patterns. While background subtraction is powerful and convenient, it's essential to avoid overfitting or underfitting the background, as this can lead to misinterpretation of peak positions or the existence of peaks. If you uncheck the `Bg sub` checkbox in the `Main` tab, `PeakPo` will display the fitted background as a dashed line for inspection.
+- **Background**: Internally fitted results used to subtract backgrounds from diffraction patterns. While background subtraction is powerful and convenient, it is essential to avoid overfitting or underfitting the background, as this can lead to misinterpretation of peak positions or the existence of peaks. If you uncheck the `Bg sub` checkbox in the `Main` tab, `PeakPo` will display the fitted background as a dashed line for inspection.
 
 - **Peak Fitting**: Allows you to perform least-squares fitting of diffraction peaks. This function can leverage `jlist` to find initial peak positions and assign Miller indices.
