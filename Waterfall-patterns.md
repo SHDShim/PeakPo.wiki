@@ -10,7 +10,7 @@ Often, you need to compare your base pattern with other diffraction patterns. Fo
 
 Click the `+` button in the **Selected** box of the **Waterfall** tab. A pop-up window will appear, allowing you to choose `chi` files to add to the waterfall plot.
 
-**It is highly recommended to store the `chi` files for the waterfall in the same directory as the base pattern.** This is especially important if you plan to share your analysis with others, such as when sharing `dpp` or `ppss` files.
+**If you are going to share your DPP files with others, it is highly recommended to store the `chi` files for the waterfall in the same directory as the base pattern.** 
 
 ## Editing Your Waterfall List
 
