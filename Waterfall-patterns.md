@@ -1,41 +1,41 @@
 <img src="https://www.dropbox.com/scl/fi/bl2l1e24lq31b1l3bsgcb/Waterfall.png?rlkey=8sl51hfiyvakfgyjp9pss1zfb&raw=1" width=900>
 
-Often you need to compare your base pattern with other diffraction patterns.  For example, you want to compare how diffraction patterns have changed before and after heating.  You may also want to compare the diffraction patterns obtained for narrow azimuthal angle range.  
+Often, you need to compare your base pattern with other diffraction patterns. For example, you may want to compare how diffraction patterns change before and after heating, or compare patterns obtained over a narrow azimuthal angle range.
 
-`Peakpo` can plot your base patterns together with other diffraction patterns.  The functions are available in the `Waterfall` tab.  
+`PeakPo` allows you to plot your base pattern alongside other diffraction patterns. These functions are available in the **Waterfall** tab.
 
 <img src="https://www.dropbox.com/scl/fi/4tt9lotj5u3ny1vuz6u1b/Waterfall_menu.png?rlkey=x1za4wxicclx09354lzwy3obp&raw=1" width=500>
 
-## Add waterfall patterns
+## Adding Waterfall Patterns
 
-Press the `+` push button in the `Selected` box of the `Waterfall` tab.  The pop-up window will allow you to choose `chi` files for waterfall.  
+Click the `+` button in the **Selected** box of the **Waterfall** tab. A pop-up window will appear, allowing you to choose `chi` files to add to the waterfall plot.
 
-__I strongly recommend you to place chi files to waterfall in the same directory as the base pattern, if possible.__  This is particularly important if you want to share your analysis in the `dpp` and `ppss` files with others.  
+**It is highly recommended to store the `chi` files for the waterfall in the same directory as the base pattern.** This is especially important if you plan to share your analysis with others, such as when sharing `dpp` or `ppss` files.
 
-## Edit your waterfall list
+## Editing Your Waterfall List
 
-Other buttons in the `Selected` box allow you to make changes in the list shown in the excel style box in the `Waterfall` tab.  You can remove, move up, and move down a diffraction file in the list.  To make these actions, you first have to highlight the row you want to make changes.
+Other buttons in the **Selected** box allow you to modify the list displayed in the Excel-style box in the **Waterfall** tab. You can remove, move up, or move down a diffraction file in the list. To perform these actions, first highlight the row you want to edit.
 
-The excel style list allow you to change the colors of individual waterfall patterns and their X-ray energies.  The checkboxes in the list allow you to show/unshow individual diffraction patterns in the list.
+The Excel-style list also lets you change the colors of individual waterfall patterns and their X-ray energies. The checkboxes in the list enable you to show or hide individual diffraction patterns.
 
-The `[X]` (check) and `[ ]` (uncheck) in the `All items` box allow you to select and deselect all the waterfall files in the excel style list in once, respectively.
+In the **All items** box, the `[X]` (check) and `[ ]` (uncheck) options allow you to select or deselect all waterfall files in the list at once.
 
-## Clean up your list
+## Cleaning Up Your List
 
-By pressing the `Clear` push button, you may erase the current waterfall list.
+To clear the current waterfall list, press the `Clear` button.
 
-## Control the gap between the patterns
+## Controlling the Gap Between Patterns
 
-The horizontal slider in the `View` box of the `Waterfall` tab changes the size of the gap between the patters in the waterfall plot.
+The horizontal slider in the **View** box of the **Waterfall** tab adjusts the gap between the patterns in the waterfall plot.
 
-## Make a pattern in the waterfall as base pattern
+## Making a Pattern in the Waterfall the Base Pattern
 
-Sometime it is useful to swap one of your patterns in waterfall with base pattern.  This is particularly useful if you want to quickly check the `cake` image of a waterfall pattern.  You should first highlight the waterfall pattern to make base pattern and press the `Set as a base ptn` push button.  This will swap the highlighted waterfall and your base pattern.
+Sometimes, it’s useful to swap one of the patterns in the waterfall with the base pattern. This is especially helpful if you want to quickly check the **cake** image of a waterfall pattern. To do this, first highlight the waterfall pattern you want to use as the base pattern, then press the `Set as base ptn` button. This will swap the highlighted waterfall pattern with your current base pattern.
 
-## Waterfall of diffraction patterns with different X-ray energies
+## Waterfall of Diffraction Patterns with Different X-ray Energies
 
-When you make waterfall from diffraction patterns measured with different X-ray energies, it is handy if you can convert the two theta of the diffraction patterns to the same energy.  This can be achieved by checking the `Convert to base pattern wavelength` check box in the `View` box.
+When creating a waterfall plot from diffraction patterns measured with different X-ray energies, it’s useful to convert all the patterns to the same energy. You can do this by checking the `Convert to base pattern wavelength` checkbox in the **View** box.
 
-## Normalize diffraction intensities of waterfall patterns
+## Normalizing Diffraction Intensities of Waterfall Patterns
 
-Some diffraction patterns may have very different intensity scales.  In this case, it is helpful to normalize the intensity, so that the different diffraction patterns in the waterfall can be scaled comparably.  This can be achieved by checking the `Intensity normalization` check box.
+If the diffraction patterns in the waterfall have significantly different intensity scales, it may be helpful to normalize the intensities so that they can be compared on the same scale. To do this, check the `Intensity normalization` checkbox.
