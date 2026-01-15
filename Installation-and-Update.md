@@ -12,12 +12,20 @@ conda activate pkpo2026
 python -m pip install --upgrade pip
 ```
 
+For Windows:
+
 ```zsh
 python -m pip install PyQt5==5.15.9 PyQt5-sip==12.12.2
 ```
 
+For MacOS:
+
+```zsh
+python -m pip install PyQt5==5.15.10 PyQt5-sip==12.17.2
+```
+
 ```bash
-python -m pip pytheos install dill fabio h5py hdf5plugin lmfit numpy pandas periodictable pillow pyfai pymatgen scipy statsmodels uncertainties xlwt ipython
+python -m pip install pytheos dill fabio h5py hdf5plugin lmfit numpy pandas periodictable pillow pyfai pymatgen scipy statsmodels uncertainties xlwt ipython
 ```
 
 `Pymatgen` requires a higher version of `Matplotlib`, which causes a segmentation fault. Therefore, I need to do the following to resolve this issue.
