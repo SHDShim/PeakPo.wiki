@@ -1,8 +1,45 @@
-# How to update
+# PeakPo 7.8.x installation
+
+```bash
+conda create -n pkpo2026 python=3.11 -y
+```
+
+```bash
+conda activate pkpo2026
+```
+
+```bash
+python -m pip install --upgrade pip
+```
+
+```zsh
+python -m pip install PyQt5==5.15.9 PyQt5-sip==12.12.2
+```
+
+```bash
+python -m pip pytheos install dill fabio h5py hdf5plugin lmfit numpy pandas periodictable pillow pyfai pymatgen scipy statsmodels uncertainties xlwt ipython
+```
+
+`Pymatgen` requires a higher version of `Matplotlib`, which causes a segmentation fault. Therefore, I need to do the following to resolve this issue.
+
+```zsh
+python -m pip uninstall matplotlib
+python -m pip install matplotlib==3.7.5
+```
+
+`PeakPo` never works with matplotlib other than 3.7.5.  So far pyqt5 5.15.10 is fine.  
+
+```
+pymatgen 2025.10.7 requires matplotlib>=3.8, but you have matplotlib 3.7.5 which is incompatible.
+```
+
+This error message above does not cause any major issue so far.
+
+# How to update (PeakPo 7.7.x)
 
 If you have installed `PeakPo` before, you may conduct Step 2 below only.  Make sure you update paths in `peakpo.bat` or `peakpo.command` for the new version if you use those to run `PeakPo`. 
 
-# Installing PeakPo in Anaconda/Miniconda
+# Installing PeakPo 7.7.x in Anaconda/Miniconda
 
 ## Step 1: Install Anaconda or Miniconda
 
