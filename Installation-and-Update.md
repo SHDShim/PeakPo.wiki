@@ -24,6 +24,8 @@ For MacOS:
 python -m pip install PyQt5==5.15.10 PyQt5-sip==12.17.2
 ```
 
+Now install all necessary modules (for both MacOS and WinOS from here to the end)
+
 ```bash
 python -m pip install pytheos dill fabio h5py hdf5plugin lmfit numpy pandas periodictable pillow pyfai pymatgen scipy statsmodels uncertainties xlwt ipython
 ```
