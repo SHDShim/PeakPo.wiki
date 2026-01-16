@@ -1,4 +1,4 @@
-# PeakPo 7.8.x installation
+# PeakPo 7.9.x installation
 
 ```bash
 conda create -n pkpo2026 python=3.11 -y
@@ -49,7 +49,7 @@ This error message above does not cause any major issue so far.
 
 If you have installed `PeakPo` before, you may conduct Step 2 below only.  Make sure you update paths in `peakpo.bat` or `peakpo.command` for the new version if you use those to run `PeakPo`. 
 
-# Installing PeakPo 7.7.x in Anaconda/Miniconda
+# Installing PeakPo 7.8.x in Anaconda/Miniconda
 
 ## Step 1: Install Anaconda or Miniconda
 
