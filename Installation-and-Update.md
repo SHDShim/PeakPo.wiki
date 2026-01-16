@@ -45,7 +45,7 @@ pymatgen 2025.10.7 requires matplotlib>=3.8, but you have matplotlib 3.7.5 which
 
 This error message above does not cause any major issue so far.
 
-# How to update (PeakPo 7.7.x)
+# How to update (PeakPo 7.8.x)
 
 If you have installed `PeakPo` before, you may conduct Step 2 below only.  Make sure you update paths in `peakpo.bat` or `peakpo.command` for the new version if you use those to run `PeakPo`. 
 
