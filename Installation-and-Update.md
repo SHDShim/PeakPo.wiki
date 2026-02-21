@@ -34,6 +34,9 @@ python -m pip install pytheos dill fabio h5py hdf5plugin lmfit numpy pandas peri
 
 ```zsh
 python -m pip uninstall matplotlib
+```
+
+```zsh
 python -m pip install matplotlib==3.7.5
 ```
 
